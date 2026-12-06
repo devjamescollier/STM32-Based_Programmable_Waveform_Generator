@@ -8815,7 +8815,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192"
 			(at 273.05 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8848,6 +8848,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C84256" (at 273.05 114.3 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "NCD0805R1" (at 273.05 114.3 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "f53dbeb3-0a39-4a86-8bfa-daa0bcb4fe36")
 		)
@@ -9375,7 +9381,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352"
 			(at 259.08 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9541,7 +9547,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17530.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706514447122432"
 			(at 81.28 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -9662,6 +9668,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C27204" (at 162.56 41.91 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "TLV2372IDR" (at 162.56 41.91 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "3"
 			(uuid "22b62fc0-2370-4838-8bf6-275cb3689219")
 		)
@@ -9740,7 +9752,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8785639247583477760"
 			(at 137.16 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -9762,6 +9774,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C49678" (at 137.16 181.61 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "CC0805KRX7R9BB104" (at 137.16 181.61 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "e9e9e9a3-86f0-4b3a-9c6d-fe3b0537d30b")
 		)
@@ -9899,7 +9917,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706707788304384"
 			(at 144.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9921,6 +9939,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C28636" (at 144.78 41.91 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F5600T5E" (at 144.78 41.91 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "b3c16057-3082-476c-8140-3e0db8641a2e")
 		)
@@ -10083,6 +10107,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C5456169" (at 200.66 129.54 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "STM32C031K6T6" (at 200.66 129.54 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "4"
 			(uuid "4e04c052-7370-47fb-8110-e974f3b3d5fb")
 		)
@@ -10231,7 +10261,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178540106887168"
 			(at 40.64 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10253,6 +10283,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C9807" (at 40.64 44.45 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "CL31A106KAHNNNE" (at 40.64 44.45 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "cf4c7e07-573b-4980-af75-c32892f4c21b")
 		)
@@ -10311,7 +10347,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192"
 			(at 273.05 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10344,6 +10380,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C84256" (at 273.05 97.79 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "NCD0805R1" (at 273.05 97.79 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "cfd38331-874f-459b-b011-005c393ec740")
 		)
@@ -10404,7 +10446,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8565918004061241344"
 			(at 13.97 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10426,6 +10468,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C93157" (at 19.05 180.34 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "B3F-1000" (at 19.05 180.34 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "e0337ea0-7d14-4443-9287-79ac7e43cf6d")
 		)
@@ -10485,7 +10533,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17810.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177529837465600"
 			(at 67.31 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10585,7 +10633,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424"
 			(at 113.03 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -10607,6 +10655,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C15850" (at 113.03 181.61 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "CL21A106KAYNNNE" (at 113.03 181.61 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "9bb0847f-42c4-447b-a9a3-eabd38d72d7d")
 		)
@@ -10745,7 +10799,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17530.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706514447122432"
 			(at 19.05 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -10870,6 +10924,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C67272" (at 119.38 71.12 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "IRLML0030TRPBF" (at 119.38 71.12 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "fd6f593e-a715-4b18-80e9-ebf1cda331e6")
 		)
@@ -10989,7 +11049,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n"
 			(at 154.94 182.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11011,7 +11071,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8785639247583477760"
 			(at 151.13 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -11033,6 +11093,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C49678" (at 151.13 181.61 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "CC0805KRX7R9BB104" (at 151.13 181.61 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "e719cc57-878f-4dca-8c96-27572ccd8f1d")
 		)
@@ -11118,6 +11184,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C67272" (at 119.38 48.26 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "IRLML0030TRPBF" (at 119.38 48.26 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "aee9eb4b-8675-48db-852a-d24f8f928ece")
 		)
@@ -12022,7 +12094,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/ldl1117.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893317665075200"
 			(at 46.99 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -12126,7 +12198,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1710.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706770736144384"
 			(at 64.77 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -12215,7 +12287,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706611944128512"
 			(at 96.52 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12237,6 +12309,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17673" (at 96.52 48.26 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F4701T5E" (at 96.52 48.26 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "77a6e6b2-f1ad-4d25-93a3-74528afccd33")
 		)
@@ -12295,7 +12373,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192"
 			(at 273.05 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -12328,6 +12406,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C84256" (at 273.05 36.83 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "NCD0805R1" (at 273.05 36.83 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "d29b11b8-b09b-4580-ac5a-003afa107b80")
 		)
@@ -12465,7 +12549,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706502699421696"
 			(at 34.29 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12487,6 +12571,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17514" (at 34.29 49.53 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F1004T5E" (at 34.29 49.53 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "7301c4d8-c722-4856-968f-c8f8932a0fc0")
 		)
@@ -12544,7 +12634,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706609121497088"
 			(at 50.8 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12566,6 +12656,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17720" (at 52.07 44.45 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F499JT5E" (at 52.07 44.45 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "8cc34118-9039-4780-87ad-8e06079587a1")
 		)
@@ -12780,7 +12876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352"
 			(at 259.08 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -12868,7 +12964,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8785639247583477760"
 			(at 124.46 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -12890,6 +12986,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C49678" (at 124.46 181.61 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "CC0805KRX7R9BB104" (at 124.46 181.61 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "9bb0847f-42c4-447b-a9a3-eabd38d72d7e")
 		)
@@ -13104,7 +13206,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192"
 			(at 273.05 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13137,6 +13239,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C84256" (at 273.05 53.34 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "NCD0805R1" (at 273.05 53.34 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "fbbab3e3-6f54-41f3-b8cc-44e4a1a24c26")
 		)
@@ -13195,7 +13303,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706637797543936"
 			(at 101.6 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -13217,6 +13325,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17772" (at 101.6 41.91 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F6801T5E" (at 101.6 41.91 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "5fe3a6f5-a28f-4abc-a78b-cf73dc5b70d4")
 		)
@@ -13431,7 +13545,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588890092073467904"
 			(at 22.86 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -13453,6 +13567,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C158012" (at 22.86 46.99 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "B2B-XH-A(LF)(SN)" (at 22.86 46.99 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "e769b4a3-0f5c-4e26-8e8f-d2f283788067")
 		)
@@ -13512,7 +13632,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706617560436736"
 			(at 85.09 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -13534,6 +13654,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C4382" (at 85.09 59.69 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F5601T5E" (at 85.09 59.69 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "593b9830-39f0-4501-873d-3a5f4d6246a1")
 		)
@@ -13594,7 +13720,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C9807.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178540106887168"
 			(at 73.66 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -13926,7 +14052,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17730.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177721966084096"
 			(at 144.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -14195,7 +14321,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352"
 			(at 259.08 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14461,7 +14587,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8565918004061241344"
 			(at 76.2 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -14483,6 +14609,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C93157" (at 81.28 180.34 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "B3F-1000" (at 81.28 180.34 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "29e22f74-77cc-4cd9-b4b6-6b8ec3c9aee2")
 		)
@@ -14619,7 +14751,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352"
 			(at 259.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -14941,7 +15073,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1740.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770988565012455424"
 			(at 96.52 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -15041,7 +15173,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C77063.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588907468591783936"
 			(at 137.16 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -15141,7 +15273,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1740.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770988565012455424"
 			(at 33.02 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -15508,6 +15640,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C623655" (at 198.12 39.37 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "MCP4901T-E/SN" (at 198.12 39.37 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "faedd4c4-12d8-419c-88f8-064231af2754")
 		)
@@ -15584,7 +15722,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770706766814289920"
 			(at 125.73 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -15606,6 +15744,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C492413" (at 125.73 100.33 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "PZ254R-11-05P" (at 125.73 100.33 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "5"
 			(uuid "5d04473a-462e-45e4-b0da-4c0e1d1bfa2d")
 		)
@@ -15675,7 +15819,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8565918004061241344"
 			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -15697,6 +15841,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C93157" (at 50.8 180.34 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "B3F-1000" (at 50.8 180.34 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "485a9dd7-335c-474b-979f-c1683f40a5d9")
 		)
@@ -15989,7 +16139,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352"
 			(at 259.08 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -16153,7 +16303,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192"
 			(at 273.05 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -16186,6 +16336,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C84256" (at 273.05 81.28 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "NCD0805R1" (at 273.05 81.28 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "62061626-3cf6-450d-b5a8-a4cb92546412")
 		)
@@ -16243,7 +16399,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C123790.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756679403588075520"
 			(at 107.95 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -16506,7 +16662,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C7187.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579713910142275584"
 			(at 22.86 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -16605,7 +16761,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C149504.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588884762697584640"
 			(at 102.87 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -16704,7 +16860,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C149504.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588884762697584640"
 			(at 102.87 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -16976,7 +17132,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17630.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706569889464320"
 			(at 25.4 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -17135,7 +17291,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17630.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706569889464320"
 			(at 87.63 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -17316,7 +17472,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17530.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706514447122432"
 			(at 184.15 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -17508,7 +17664,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C157608.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770990370660462592"
 			(at 67.31 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -17655,7 +17811,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C364279.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756679659637481472"
 			(at 36.83 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -17835,7 +17991,7 @@
 					)
 				)
     )
-    (property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
+    (property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707269996871680"
       (at 184.15 113.03 0)
       (hide yes)
       (show_name no)
@@ -17973,7 +18129,7 @@
 					)
 				)
     )
-    (property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
+    (property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707269996871680"
       (at 180.34 57.15 0)
       (hide yes)
       (show_name no)

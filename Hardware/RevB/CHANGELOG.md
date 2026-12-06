@@ -128,3 +128,12 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - R6, R10, R12, R13, R14: 220 Ω → **1 kΩ** 1 % 0805, LCSC **C17513** (UNI-ROYAL 0805W8F1001T5E, **Basic**, stock 44 597 805). LED current ≈ (3.3 − 2.0) V / 1 kΩ ≈ 1.3 mA.
 - Verify: ERC 0. Netlist diff with rename map (D2↔D3, R13↔R14) shows only KiCad auto-net renames `Net-(D2-A)` ↔ `Net-(D3-A)`; PB4/PB6/PB7 pin assignments unchanged.
 - PCB silkscreen labels (SIN/TRI/SQR/AMP/FREQ) follow in Phase 5.
+
+### HW-22 (partial): schematic hygiene
+- LCSC copied from `Manufacturing/JLCPCB/Waveform_Generator_JLCPCB_BOM.csv` for every unchanged assembled part (C2, C5, C6, C10, C11, D1–D5, J1, J3, Q3, Q4, R1, R3, R4, R8, R9, R15, SW1–SW3, U1, U2, U5); changed and new parts carry their Rev B LCSC numbers (entries above). MPN set on every assembled symbol from the catalog's manufacturer part number.
+- Datasheet: kept the vendor links that ship with the KiCad library symbols (U1 ST, U2 Microchip, U5 TI, Q3/Q4 Infineon); all others now use the JLCPCB catalog datasheet link for the LCSC part. This replaces the `lcsc.com/datasheet/<C#>.pdf` and `st.com/…/ldl1117.pdf` URLs written earlier in Phase 2, which were constructed and could not be verified offline.
+- C11 value normalised `100nF` → `100n`.
+- Audit (`tools/audit_fields.py`) remaining gaps: TP1–TP4 (not assembled; excluded from BOM/CPL in VER-02/03), J2 and RV1 (HW-12/HW-13 pending), **U5 units B and C** (MCP tools edit only the first unit of a multi-unit symbol).
+- **Open:** title block Rev B/date (no MCP tool); U5 unit B/C fields. Pending user choice: hand-edit vs [HUMAN] steps.
+- Validator note: `validate_schematic` reports an indentation-only mismatch in MCP-written field blocks (parens balanced, kicad-cli parses OK); Eeschema normalises it on save.
+- Verify: ERC 0; netlist pin assignments unchanged by this step.
