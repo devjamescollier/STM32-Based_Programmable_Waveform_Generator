@@ -291,3 +291,17 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
   - R20.1 reaches SW2's right pin-2 pad (PF2, THT) through a **3.5 mm B.Cu hop** under the +3.3V trace (via at (184.0, 93.3)). ≤ 5 mm; justified: the +3.3V vertical separates R20 from SW2 on F.Cu.
 - **D7**: rotated 90° → −90°, so pad 2 (OUT) lies on the existing OUT trace (y 99.71) and pad 1 (GND) faces R9's GND trace; the GND jog joins it at x 174.
 - Verify: checker clean; DRC lists no R20/D7 errors or unconnected items; parity 0.
+
+### HW-14 (rotations) and west-side cleanup
+- C12 rotated to 180°: pad 2 (GND) is directly above U2 pin 7 (GND) and pad 1 (+3.3V) directly above U2 pin 6 (VREF), as HW-14 intends.
+- C5 rotated to −90°: pad 1 (+3.3V) faces U1 pin 4, pad 2 (GND) faces U1 pin 5 and the GND via at (146.45, 110.60), as HW-14 intends. Both are incidental rotations.
+- Removed 22 items of **dead Rev A copper** that now shorted new or moved pads (list and reasons in `phase4/plan_cleanup_west.json`):
+  - GND jumpers through C12.1, plus the via at (137.0, 102.2);
+  - the +3.3V stub over C10.2 (replaced by a C10.1 → U2.1 link);
+  - the old C8 GND stub over C8.1;
+  - +5V stubs to the old C8/F1 pads;
+  - the old micro-B VBUS run across J2's CC/D± pads;
+  - PB0's run under R21/R22/F1;
+  - GND stubs and a via under R17.2;
+  - the U1.4 +3.3V link now over C5.2.
+- DRC after cleanup: shorts 18 → 6, mask bridges 32 → 10, parity 0; unconnected 30 (the links to be re-made in the west-side routing).
