@@ -327,3 +327,10 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 - **HW-15**: C13.1 (PF2) → U1 pin 6 (0.2 mm, ≥ 0.225 mm from pin 7); C13.2 → new GND via (146.9, 113.05).
 - **HW-14**: C6.2 → new dedicated GND via (142.9, 105.5); via-to-pad edge 0.65 mm (≤ 1 mm ✓).
 - Verify: checker clean (after one finding: U1.4 link 0.03–0.08 mm from C5.2 → C5 nudge). DRC: **0 non-zone errors board-wide**; unconnected 16 → 10; parity 0 (`phase4/drc_after_u1w.json`).
+
+### HW-14 (C12), HW-04 (R17), HW-09 (C14) PCB links (`phase4/plan_c12.json`, `plan_r17_r8.json`, `plan_c14.json`)
+- **C12**: U2.7 → C12.2 (GND) and U2.6 → C12.1 (VREF), each a straight 1.75 mm stub. C12.2 → GND via (135.0, 101.6), pad-to-via 0.65 mm (≤ 1 mm ✓). U2.5's orphaned GND stub gets its own via (137.9, 102.3).
+- **R17**: rotated 0° → 180° (incidental), so PB9 is on the east pad. PB9 → U1's PB9 trace in one 2.6 mm segment. R17.2 (+3.3V) joins the x 145.0 feed. The earlier R17 → C5.1 link was removed.
+- **R8**: R8.1 GND → via (147.5, 104.4), 0.75 mm.
+- **C14**: across R7 in place (two 2.2 mm links; pad-to-pad ≈ 0.8 mm ≤ 1 mm ✓, HW-09).
+- Verify: checker clean for each plan. DRC (`phase4/drc_after_c14.json`): **0 non-zone errors; unconnected 2, both GND via-to-via pairs joined by the B.Cu pour after refill**; parity 0.
