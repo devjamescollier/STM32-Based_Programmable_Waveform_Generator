@@ -34,9 +34,9 @@ Status: **Done**, **Partial** (done, but a plan target was not fully met), or **
 | HW-11 | Done | — | G1-A: no change beyond HW-07…10. HPF corner 1.6 Hz into 10 kΩ. |
 | HW-12 | Human pending | sch, pcb | RV1 PTV09A C7262626; footprint checked against the datasheet; MP tabs left unconnected (insulated shaft). **[HUMAN, before ordering]** check rotation direction (CW = increase) on a real part; also confirm "B" = linear taper on LCSC. |
 | HW-13 | Done | sch, pcb | J2 USB-C C165948; R21/R22 5.1 kΩ; PWR_FLAG on GND (justified); VBUS pairs joined by a 4.9 mm B.Cu link. |
-| HW-14 | Partial | pcb | C12 at U2 VREF/GND, C10 at U2.1, C5/C6 GND vias ≤ 1 mm, U5 pin-4 via at 0.9 mm. U5 → C11 via-to-via **11.9 mm** (target ≤ 6 mm). |
+| HW-14 | Partial | pcb | C12 at U2 VREF/GND, C10 at U2.1, C5/C6 GND vias ≤ 1 mm, U5 pin-4 via at 0.9 mm. U5 → C11 via-to-via **11.9 mm** (target ≤ 6 mm). Pre-order check: no F.Cu path (C11.2 pocket enclosed by U5B_OUT/+5V); return ≈ 14.5 mm via the unbroken B.Cu plane. **Accepted by the user.** |
 | HW-15 | Done | sch, pcb | C13 100 nF ≈ 1.2 mm from U1 pin 6; C4 → 10 nF; reset τ 0.30 ms. |
-| HW-16 | Partial | pcb | F.Cu GND pour plus 50 stitching vias; U5B_INV moved to F.Cu (B.Cu 7.9 → 0 mm) but is **9.2 mm long** (target ≤ 5 mm); SCK B.Cu 19.0 → 11.7 mm in **two hops** (target one ≤ 5 mm); total B.Cu **126.2 → 133.1 mm** (MOSI, PB0 and PF2 longer because of the USB-C entry and R20). `phase4/bcu_report.txt`. |
+| HW-16 | Partial | pcb | F.Cu GND pour plus 50 stitching vias; U5B_INV moved to F.Cu (B.Cu 7.9 → 0 mm) but is **9.2 mm long** (target ≤ 5 mm); SCK B.Cu 19.0 → 11.7 mm in **two hops** (target one ≤ 5 mm), neither under or beside the analog parts (nearest C14 1.36 mm); pre-order check added 2 flanking GND vias (hop 2 now flanked both sides; hop 1 north only, since U1's pins leave no room to the south); total B.Cu **126.2 → 133.1 mm** (MOSI, PB0 and PF2 longer because of the USB-C entry and R20). `phase4/bcu_report.txt`. |
 | HW-17 | Done | pcb | +3.3V feed: U4.2 → C7 0.4 mm, C7 → C5 0.5 mm. |
 | HW-18 | Done | sch, pcb | TH1 → F1; +180° on F1/R7/C9, then the library update; 200/200 pads identical; 0 `lib_footprint_mismatch`; the 3 Rev A exclusions removed. |
 | HW-19 | Done | sch, pcb | D1/D2/D3 = SIN/TRI/SQR order; 1 kΩ (≈ 1.3 mA); silk labels. |
@@ -62,7 +62,7 @@ Status: **Done**, **Partial** (done, but a plan target was not fully met), or **
 | VER-01 | Done | `release/` | ERC 0; DRC 0/0/0/0; Appendix F 61 explained / 0 unexplained / 0 missing. |
 | VER-02 | Done | RevB BOM | 36 lines / 57 placements, all LCSC numbers verified against MPN and package (`release/ver02_bom_check.md`). |
 | VER-03 | Done | RevB CPL | 57 rows, Rev A convention (Y negated), every designator once (`release/ver03_cpl_oriented.txt`). |
-| VER-04 | Done | Gerbers, zip | Closed 62.00 × 48.00 outline; PTH 133 = 101 vias + 32 pads; NPTH 6. Re-exported under DOC-02 with revision B. |
+| VER-04 | Done | Gerbers, zip | Closed 62.00 × 48.00 outline; NPTH 6. Re-exported under DOC-02 (revision B) and after the pre-order check: **PTH 135 = 103 vias + 32 pads**. |
 | VER-05 | Done | Docs/Images | Schematic PDF/PNG, layout, 3D render, position file. J2/RV1 have no 3D body (no STEP in the KiCad library). |
 | VER-06 | Human pending | — | JLCPCB preview checklist (§6 below). |
 | VER-07 | Human pending | — | Option bytes on the first board (§6). |
@@ -127,7 +127,7 @@ Excluded: U1 (not in the snapshot) and JLCPCB setup and Extended-part fees (abou
 - **G1-A: no 50 Ω drive.** Into 50 Ω the corner rises to 159 Hz and the swing clips. The silk and README say "≥ 10 kΩ".
 - **Square edges ≈ 6 µs** (DAC slew); best below about 10 kHz.
 - **Sample ISR ≈ 2.8–2.9 µs (estimate)** against the < 2.5 µs target; ≈ 57 % CPU at 200 kS/s. Measure in VER-08. If it is too slow, move the ISR to RAM or lower the 200 kS/s cap.
-- **Layout targets not fully met:** D6 at 5.6 mm, U5B_INV 9.2 mm, SCK two B.Cu hops, U5 GND via-to-via 11.9 mm, total B.Cu +7 mm; 18 gaps between 0.20 and 0.25 mm.
+- **Layout targets not fully met:** D6 at 5.6 mm, U5B_INV 9.2 mm, SCK two B.Cu hops (hop 1 flanked on its north side only), U5 decoupling return ≈ 14.5 mm through the B.Cu plane (no F.Cu path; accepted by the user), total B.Cu +7 mm; 18 gaps between 0.20 and 0.25 mm.
 - **D7 leakage** (400 µA max at 5 V, unspecified at ≤ 1.55 V) may add offset or distortion. Check at bring-up.
 - **LDL1117 ceramic stability** with ≈ 14–20 µF effective: datasheet check pending (HW-01).
 - **Supply:** U1 not in JLCPCB stock at snapshot time; RV1 stock 91. Recheck live.

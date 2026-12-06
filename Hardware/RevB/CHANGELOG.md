@@ -382,7 +382,7 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 | +3.3V | — | 4.7 | R11 hop (HW-05) |
 | **Total** | **126.2** | **133.1** | |
 
-- Segments > 5 mm remaining (10), with justification: MOSI 8.35 (U1 approach, Rev A path); PB6 6.7, PB7 6.1, PB4 5.75 (LED fan-out, Rev A); U5B_OUT 6.59 (Rev A); PB0 6.4, MOSI ≈ 4.8 (power-entry trade); SCK 6.22 + 5.25 (blocked by +3.3V/+5V at U2 and by PB5/SWCLK at U1); PA0 5.95 + 5.87 (Rev A). All are flanked by stitching vias.
+- Segments > 5 mm remaining (10), with justification: MOSI 8.35 (U1 approach, Rev A path); PB6 6.7, PB7 6.1, PB4 5.75 (LED fan-out, Rev A); U5B_OUT 6.59 (Rev A); PB0 6.4, MOSI ≈ 4.8 (power-entry trade); SCK 6.22 + 5.25 (blocked by +3.3V/+5V at U2 and by PB5/SWCLK at U1); PA0 5.95 + 5.87 (Rev A). Stitching vias were placed beside these, **but the pre-order check found the SCK hops were not flanked** (nearest GND vias 2.65 / 4.53 mm and 1.1 / 2.93 mm); corrected below.
 - **Net assessment:** the analog-critical items improved (INV, SCK, +5V, U5 decoupling), but total B.Cu grew by 7 mm because MOSI and PB0 lengthened to make the USB-C power entry routable.
 
 ### HW-23: clearance margin report (`phase4/hw23_gaps_before.txt`)
@@ -527,3 +527,22 @@ FW-01…FW-11 are implemented in one new `main.c`/`stm32c0xx_it.c`, so they are 
 - JLCPCB steps with the Rev B zip/BOM/CPL and a per-part rotation/polarity checklist (U1, U2, U5, U4, Q3/Q4, D1–D5, D6, D7, C8, J2, RV1, F1) = VER-06 list.
 - Pre-order note: U1 C5456169 not in JLCPCB assembly stock in the 2026-10-27 snapshot; recheck live stock (RV1 low). J2 (HRO TYPE-C-31-M-12, C165948) replaces the Rev A Amphenol connector that needed pre-ordering.
 - Through-hole parts: J1, J3, SW1–SW3, RV1 (J2 SMT with THT shell legs); TP1–TP4 not assembled; H1–H4 NPTH.
+
+## Pre-order checks (user request, 2026-12-06)
+
+Tools: `tools/gnd_path.py` (rasterised 0.05 mm shortest GND copper path on one layer: zone fill + GND tracks/pads/vias; read-only IPC) and `tools/sck_check.py` (SCK B.Cu hops vs analog courtyards and flanking GND vias).
+
+### Check 1: U5 decoupling return (HW-14), accepted as-is by the user
+- **No F.Cu copper path** from C11.2 (GND) to U5 pin 4. C11.2's F.Cu pour pocket is enclosed by the U5B_OUT run (north) and the +5V traces (U5.8 → C11.1, and the C11.1 drop at x 140.2). A top-layer GND trace would have to cross both.
+- Actual return: C11.2 → F.Cu 1.6 mm → via (143.7, 98.75) → **B.Cu pour, unbroken**, 11.9 mm straight (12.9 mm on the 8-connected grid, which overstates by ≤ 8 %) → via (133.1, 93.3) → F.Cu 0.95 mm → U5.4. **≈ 14.5 mm in total.** The only B.Cu trace nearby (SIN/TRI at x 139.85, y 90.0–95.5) ends ≈ 1.3 mm north of the via-to-via line.
+- Why ~6 mm is not reachable by a trace or via move: U5 pins 4 (GND) and 8 (+5V) are on opposite corners of the SOIC-8, 6.25 mm apart, and C11's GND pad faces away from U5. Moving C11's via toward U5 saves ≤ 1 mm. A real fix needs C11 relocated/rotated and +5V/U5B_OUT rerouted.
+- **Decision (user): accept and document.** The return runs over a solid plane 1.6 mm below U5; at the TLV2372's 3 MHz GBW this is low risk. No change made.
+
+### Check 2: SPI1_SCK B.Cu hops (HW-16)
+- Hop 1: 5.46 mm at y 103.25 (x 148.4–153.8). Hop 2: 6.22 mm, diagonal (136.6, 107.65) → (141.0, 103.25).
+- **Not under or beside the analog parts.** Nearest analog courtyards (F.CrtYd bounding box): hop 1: Q4 4.46 mm, C1 6.98 mm, R1 7.68 mm, everything else further; hop 2: **C14 1.36 mm**, R7 3.83 mm, U5 4.47 mm, R8 5.28 mm, everything else further. No hop crosses a courtyard.
+- **Flanking was missing.** Fix (`phase4/plan_sck_stitch.json`; clearance-checked; one IPC commit; zones refilled; saved by KiCad):
+  - hop 1: new GND via **(151.1, 102.5)**, 0.75 mm north of the hop's midpoint. The **south side cannot take a via**: U1's pin row is ≈ 0.9 mm from the hop and a via needs 1.0 mm (0.6 + 2 × 0.2). A 0.1 mm-step grid search found no clean spot on that side along the span. Accepted: that side is U1's pins, not the analog area.
+  - hop 2: new GND via **(139.36, 105.96)**, 0.76 mm from the hop's midpoint (≥ 0.29 mm from other-net copper), opposite U2.5's existing GND via (1.1 mm). Hop 2 is now flanked on both sides.
+- DRC (`release/drc_preorder.json`, `--schematic-parity --refill-zones`): **0 errors, 0 warnings, 0 unconnected, 0 parity**; only the 9 J1 `silk_edge_clearance` exclusions.
+- Re-exported with the VER-04/VER-05 commands: Gerbers, drill (+ maps), `Waveform_Generator_RevB_Gerbers.zip` (12 files, revision B), layout PNG, 3D render. Drill: **PTH 135 = 103 vias + 32 THT pads**; NPTH 6 (unchanged).

@@ -1,0 +1,3 @@
+{"note": "SCK B.Cu hop flanking GND vias (pre-order check 2). Hop 1 north side (south side = U1 pin row, no room); hop 2 side opposite the U2.5 GND via.",
+ "delete": [], "tracks": [],
+ "vias": [{"net": "GND", "x": 151.1, "y": 102.5}, {"net": "GND", "x": 139.36, "y": 105.96}]}
