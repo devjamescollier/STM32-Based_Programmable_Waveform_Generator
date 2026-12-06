@@ -5,11 +5,16 @@ Usage: check_uuid_links.py <sch> <pcb>"""
 import re, sys
 sch = open(sys.argv[1], encoding="utf-8").read(); pcb = open(sys.argv[2], encoding="utf-8").read()
 owner = {}
-for m in re.finditer(r'\n\t\(symbol\s*\n\t\t\(lib_id "[^"]+"\)(.*?)\n\t\)', sch, re.S):
+# Placed symbols, any indentation (KiCad writes tabs; MCP-added blocks use spaces): the symbol's
+# own uuid is the first (uuid ...) after its lib_id, before the first property.
+body = sch[sch.index("(lib_symbols"):]
+for m in re.finditer(r'\(symbol\s*\(lib_id "[^"]+"\)(.*?)\(instances', body, re.S):
     b = m.group(1)
-    ref = re.search(r'\(property "Reference" "([^"]+)"', b).group(1)
-    for u in re.findall(r'\n\t\t\(uuid "([^"]+)"\)', b):
-        owner[u] = ref
+    head = b.split('(property', 1)[0]
+    u = re.search(r'\(uuid "([^"]+)"\)', head)
+    r = re.search(r'\(property "Reference" "([^"]+)"', b)
+    if u and r:
+        owner[u.group(1)] = r.group(1)
 bad = 0
 for m in re.finditer(r'\n\t\(footprint "[^"]+"(.*?)(?=\n\t\(footprint|\n\t\((?:gr_|segment|via|zone|arc|embedded|group))', pcb, re.S):
     b = m.group(1)
