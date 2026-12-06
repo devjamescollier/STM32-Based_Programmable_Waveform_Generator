@@ -546,3 +546,29 @@ Tools: `tools/gnd_path.py` (rasterised 0.05 mm shortest GND copper path on one l
   - hop 2: new GND via **(139.36, 105.96)**, 0.76 mm from the hop's midpoint (≥ 0.29 mm from other-net copper), opposite U2.5's existing GND via (1.1 mm). Hop 2 is now flanked on both sides.
 - DRC (`release/drc_preorder.json`, `--schematic-parity --refill-zones`): **0 errors, 0 warnings, 0 unconnected, 0 parity**; only the 9 J1 `silk_edge_clearance` exclusions.
 - Re-exported with the VER-04/VER-05 commands: Gerbers, drill (+ maps), `Waveform_Generator_RevB_Gerbers.zip` (12 files, revision B), layout PNG, 3D render. Drill: **PTH 135 = 103 vias + 32 THT pads**; NPTH 6 (unchanged).
+
+## Datasheet review (user, 2026-12-06: `ptv09.pdf`, `DS_ldl1117.pdf`)
+
+### HW-01: closed (LDL1117 output stability)
+- User review of the ST LDL1117 datasheet, Fig. 20/21 (p. 12): stable for C_OUT 1–22 µF (5 V) / 3.3–22 µF (1.2 V), ESR ≈ 0.01–10 Ω at 100 kHz. Pinout per Table 1 (GND 1, VOUT 2, VIN 3, tab = VOUT) confirms the drop-in for the LM1117 symbol/footprint.
+- +3.3V ceramic, nominal: C6 10 µF + C7 10 µF + C5 100 nF + C10 100 nF + C12 100 nF = **20.3 µF**, inside the characterised region (C13 is on PF2, C11 on +5V; not counted).
+- **Rule: do not add more ceramic capacitance to +3.3V.** It is already near the 22 µF characterised limit.
+
+### HW-12: RV1 rotation, footprint, taper
+- **Rotation:** PTV09 taper charts (p. 4): the terminal 1–2 voltage rises with rotation from full CCW, so pin 3 is the CW end. On this board pin 1 = +3.3V and pin 3 = GND, so clockwise *decreased* the reading. Fixed in firmware at the single point where the averaged value is produced: `ADC_ReadFiltered()` returns `ADC_FULL_SCALE − average` (no underflow: average ≤ 4095). FW-07 pickup (`AdcForCurrentValue`) and both mappings use that value, so they follow automatically. README and firmware README: "clockwise = increase".
+  - Rebuild: 0 app warnings; FLASH 20 784 B (63.4 %), RAM 2 488 B (20.3 %); `check_isr.sh` PASS (49 instructions, no bl/blx).
+- **Footprint (PTV09A-4025F-B103 = config 4 Horizontal/Rear Mount bushingless, no detent, 25 mm flat insulated shaft, B taper, 10 kΩ)** vs the datasheet "Recommended PCB layout (Horizontal/Rear Mount)" and KiCad `Potentiometer_Bourns_PTV09A-1_Single_Vertical`:
+
+| Feature | Datasheet | KiCad footprint | Result |
+|---|---|---|---|
+| Pin holes | 3 × Ø1.0 (+0.2) | 3 × Ø1.0 drill, Ø1.8 pad | ✓ |
+| Pin pitch | 2.5 mm (5.0 mm pin 1–3) | 2.5 mm (0 / −2.5 / −5.0) | ✓ |
+| Pin row → tab line | 7.0 mm | 7.0 mm | ✓ |
+| Tabs centred on pin 2 | yes | yes (−6.9 / +1.9 about −2.5) | ✓ |
+| Tab spacing | 10.6 mm **outside-to-outside** across 1.8 mm slots → **8.8 mm c-c** | 8.8 mm c-c | ✓ |
+| Tab holes | 1.8 × 2.2 (+0.2) slots | round Ø2.2 plated, Ø4.4 pad | Deviation, accepted: JLCPCB plates only round/oval holes, and a plated slot must be ≥ 2 × its width long, so 1.8 × 2.2 can't be made as drawn |
+
+  - The 10.6 dimension's extension lines sit on the slots' outer edges (the left one is the line the 1.8 dimension starts from): 10.6 − 1.8 = 8.8 mm c-c (user reading). The Alps RK09K (same 10.6/1.8/2.1/7.0 layout) is 8.8 mm c-c in KiCad's library as well. The 11.4 mm front-view figure is across the frame lugs on the body, not at the board surface.
+  - **Tiebreaker, LCSC's own footprint for C7262626** (easyeda2kicad 1.0.1, throwaway venv, not added to the project; LCSC reuses `SW-TH_PTV09A-4015F-B502`): bracket holes **8.6 mm c-c**, oval plated drill 2.0 × 2.2 mm, pads 2.8 × 3.0 mm; pin row → bracket line **7.0 mm**; pins 2.5 mm pitch, Ø1.3 drill. That is ≈ 8.8 mm, not 10.6 mm. KiCad's round Ø2.2 holes at 8.8 mm sit 0.1 mm per side outward of LCSC's ovals, within the hole. **Decision (user rule): keep the KiCad footprint; RV1 not moved.**
+  - An AI-generated Flux audit of PTV09A-4020F-A103 read 10.6 mm as centre-to-centre; superseded by the dimension-line reading and LCSC's footprint.
+- **Taper:** "B" is Bourns' B series (linear family, symmetric about 50 %, datasheet p. 4). The LCSC product page for C7262626 does **not list a taper attribute** (Resistance 10 kΩ, ±20 %, 50 mW, 1 turn, 20 V only). **Not confirmed as "Linear" on LCSC**: open item for the user (supplier confirmation or a check on receipt).
