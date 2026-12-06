@@ -59,3 +59,9 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Schematic layout: each switch→node stub was replaced by R18/R19 placed horizontally. Node wires were split at the tap point so every T is a three-endpoint junction. Fields of SW1, SW3 and C9 (the C9 overlap existed in Rev A) were moved for legibility.
 - Recomputed (internal pull-up 40 kΩ in parallel → 2.53 kΩ effective): contact current **1.15 mA**, pressed level **0.381 V**, release τ **0.83 ms**, re-closure τ **0.109 ms**. Matches the plan.
 - Verify: ERC 0; netlist diff exactly as Appendix F (SW1 and SW3 no longer on PA9/PA8).
+
+### HW-06: NRST pull-up R20 (G5-A)
+- R20 **2.7 kΩ** 1 % 0805, PF2 → +3.3V, LCSC **C17530** (Basic; same line as R5/R11). Contact wetting current through SW2 ≈ 3.3 V / 2.7 kΩ ≈ 1.2 mA.
+- Schematic: placed in the MCU block on the PF2 wire at U1 pin 6 (the Reset box has no free space); PF2 wire split at the tap point. PCB placement near SW2/J1 per plan (Phase 3).
+- Reset release τ with ≈110 nF (C4 10 nF + C13 100 nF, HW-15) = **0.30 ms**.
+- Verify: ERC 0; netlist R20.1 = PF2, R20.2 = +3.3V (Appendix F, G5-A).
