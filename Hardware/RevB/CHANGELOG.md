@@ -411,3 +411,30 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 - Designators of D1–D5, J1 and SW1–SW3 moved to F.Fab, because the functional labels replace them on silk; all designators remain in the assembly/fab output. AMP was nudged 0.3 mm to clear U4's outline.
 - HW-21 fiducials (optional): **not added**. JLCPCB does not require them for this board and there is little free space.
 - Verify: DRC → **0 silkscreen warnings**, 0 errors, 0 unconnected, parity 0 (`phase4/drc_after_labels.json`). The silk render was inspected visually.
+
+### HW-18 (PCB): footprint updates from library; 3D models restored; exclusions removed
+- Before the update: pad snapshot `phase5/cu_before_libupdate.json`, then **+180° on F1 (90° → −90°), R7 (180° → 0°), C9 (180° → 0°)** over IPC (`work/rot_hw18.json`).
+- [HUMAN, done by user] Tools → Update Footprints from Library, all footprints, **only "Reset 3D models"**: 65 processed, no errors. Changed: C3, C5, C8, C10, C12–C14, D6, D7, J2, R5, R8, R11, R16–R22, RV1, SW1, F1, R7, C9 (the IPC-moved parts plus the three flipped footprints).
+- [HUMAN, done by user] DRC exclusions: Rev A `lib_footprint_mismatch` exclusions for TH1/F1, R7, C9 **removed**; the 9 J1 silk exclusions kept. No D6/D7/J2 mismatch remained, so no new exclusion was needed.
+- Verify (automatic):
+  - **all 200 pads identical in absolute position and net** to the pre-rotation snapshot (`phase5/cu_after_libupdate.json`), so the HW-18 flip landed every pad back in place;
+  - tracks 320 / vias 101 unchanged;
+  - **3D model present on every assembled footprint** (only H1–H4 and TP1–TP4 have none: library and Rev A);
+  - **J2 shield pads mechanical again** (4 × `pad_prop_mechanical`);
+  - **0 `lib_footprint_mismatch`**; `.kicad_pro` holds only the 9 J1 silk exclusions.
+- Side effect: the library update removed KiCad 10's per-footprint `(units …)` pin metadata (all 65). It is not used by DRC or fabrication outputs (parity 0). **Optional [HUMAN] tidy-up:** one F8 restores it ("Update unit metadata").
+- F1's designator turned with the 180° rotation and landed on R22; the placer moved it to (144.63, 114.0). F1 kept its 3D model (designator-only updates do not strip models).
+
+### Designators: silkscreen vs F.Fab (user request: silkscreen wherever they fit)
+- Each F.Fab designator was re-tried against all pads, holes, outlines, designators and the new labels. **J1, SW1, SW3 returned to silkscreen.**
+- **11 remain on F.Fab** (still in assembly/fab drawings) because no spot clears at 1.0 mm text height:
+
+| Designator(s) | Why not on silkscreen |
+|---|---|
+| C5, C12, R7, R22 | Dense analog/power area (U1-west, U2 VREF, under U5, above the USB-C CC pins); every candidate hits pads, outlines or neighbouring designators |
+| D1, D2, D3, D4, D5 | The only clear spots beside the LEDs carry the functional labels SIN/TRI/SQR/AMP/FREQ (HW-19) |
+| SW2 | Space around the switch is taken by RESET, R20, C4 and the J1 pin labels |
+| H1 | Mounting hole (no assembly role); the space is taken by D6 and the "5V USB" label |
+
+## Phase 5 exit
+- **DRC: 0 errors, 0 warnings, 0 unconnected, 0 schematic-parity issues**; only the 9 justified J1 `silk_edge_clearance` exclusions remain (`phase5/drc_phase5_exit.json`). No silk over pads; text ≥ 1.0 mm high, ≥ 0.15 mm stroke for all new labels.

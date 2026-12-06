@@ -14,8 +14,9 @@ from kipy.geometry import Vector2
 BL_F_SILK, BL_F_CRTYD, BL_EDGE = 40, 50, 47  # kipy BoardLayer: F.SilkS, F.CrtYd, Edge.Cuts
 drc = json.load(open(sys.argv[1]))
 APPLY = "--apply" in sys.argv
-want = set()
-for v in drc["violations"]:
+RESTORE = [a.split("=", 1)[1].split(",") for a in sys.argv if a.startswith("--restore=")]
+want = set(RESTORE[0]) if RESTORE else set()
+for v in ([] if RESTORE else drc["violations"]):
     if v["type"] in ("silk_overlap", "silk_over_copper") and not v.get("excluded"):
         for i in v["items"]:
             m = re.match(r"Reference field of (\S+)", i["description"])
@@ -59,6 +60,9 @@ for r, f in fps.items():
     t = f.reference_field.text
     if f.reference_field.visible and t.attributes.visible and t.layer == BL_F_SILK and r not in want:
         refbox[r] = bbox(t)
+for t in b.get_text():
+    if t.layer == BL_F_SILK:
+        obst.append((bbox(t), "text"))
 edge = [s for s in b.get_shapes() if s.layer == BL_EDGE]
 EX = (min(nm(min(s.start.x, s.end.x)) for s in edge), min(nm(min(s.start.y, s.end.y)) for s in edge),
       max(nm(max(s.start.x, s.end.x)) for s in edge), max(nm(max(s.start.y, s.end.y)) for s in edge))
@@ -106,8 +110,9 @@ if APPLY:
         f = fps[r]
         f.reference_field.text.position = Vector2.from_xy(round(x * 1e6), round(y * 1e6))
         f.reference_field.text.attributes.angle = float(ang)
+        f.reference_field.text.layer = BL_F_SILK
         changed.append(f)
-    for r in hides:
+    for r in ([] if RESTORE else hides):
         f = fps[r]
         f.reference_field.text.attributes.visible = False
         changed.append(f)
