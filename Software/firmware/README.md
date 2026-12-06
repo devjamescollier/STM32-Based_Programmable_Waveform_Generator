@@ -32,4 +32,5 @@ Check the option bytes first (VER-07 in `REV_B_FIX_PLAN.md`).
 | Amplitude | DAC codes 4…252 (`DAC_MAX_AMPLITUDE` 124) |
 | SW1 (PA9) | next waveform: sine → triangle → square |
 | SW3 (PA8) | pot controls frequency ↔ amplitude; mode LED blinks at 4 Hz until the pot reaches the current value (pickup) |
+| RV1 (PA0) | **clockwise = increase**. RV1 pin 3 (GND) is the PTV09's CW end, so the raw ADC falls clockwise; `ADC_ReadFiltered()` returns `4095 − average` (HW-12) |
 | Power-on | square, 1 kHz, full amplitude; PB9 high / PB5 low from GPIO init |

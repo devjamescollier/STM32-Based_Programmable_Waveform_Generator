@@ -42,7 +42,7 @@ The board is a compact USB-powered waveform generator centred on an STM32C031K6T
 | ---                             | ---                                                                                                                    |
 | **Digital Core**                | The STM32 generates waveform data and drives an MCP4901 8-bit SPI DAC.                                                 |
 | **Analog Front-End**            | An RC reconstruction filter (63 kHz), a TLV2372 dual op-amp and two MOSFET mute switches (sine/triangle path vs square path) produce the output, AC-coupled through 10 µF. |
-| **User Interface**              | Three tactile switches: SW1 waveform, SW3 pot function (frequency/amplitude), SW2 reset. Five LEDs (SIN, TRI, SQR, AMP, FREQ). A front-panel Bourns PTV09A potentiometer sets frequency or amplitude. |
+| **User Interface**              | Three tactile switches: SW1 waveform, SW3 pot function (frequency/amplitude), SW2 reset. Five LEDs (SIN, TRI, SQR, AMP, FREQ). A front-panel Bourns PTV09A potentiometer sets frequency or amplitude: **clockwise = increase**. |
 | **Power**                       | USB-C (5 V, 5.1 kΩ CC pull-downs) → polyfuse F1 and VBUS TVS D6 → ST LDL1117S33R 3.3 V LDO.                               |
 
 ## Specifications

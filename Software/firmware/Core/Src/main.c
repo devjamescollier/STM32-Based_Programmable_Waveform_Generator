@@ -264,7 +264,10 @@ static uint16_t ADC_ReadFiltered(void)
     }
     sum += HAL_ADC_GetValue(&hadc1);
   }
-  return (uint16_t)((sum + 4U) / 8U);
+  /* HW-12: RV1 pin 1 = +3.3V, pin 3 = GND, and pin 3 is the PTV09's CW end (taper chart, p.4),
+   * so the raw reading falls when turned clockwise. Invert here, the single point where the
+   * averaged value is produced, so clockwise = increase for FW-07 pickup and both mappings. */
+  return (uint16_t)(ADC_FULL_SCALE - ((sum + 4U) / 8U));
 }
 
 static uint32_t MaxFrequency_Hz(void)
