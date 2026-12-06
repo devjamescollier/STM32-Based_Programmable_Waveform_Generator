@@ -38,3 +38,8 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Verify: ERC 0. Netlist: D6.1 = /VBUS, D6.2 = GND, J2.1 and TH1.2 on /VBUS (renamed from `Net-(J2-VBUS)`).
 - Clamp margin: VC 10.3 V < LDL1117 20 V abs max and < TLV2372 16 V abs max (G1-A, so no AD8532 residual risk).
 - **Tool defect found and worked around:** the MCP `add/delete_schematic_wire` tools run a junction sync that counts only wire *endpoints*, so they delete any junction where a wire ends partway along another. This deleted the R9/output-line junction at (34.29, 44.45) (it was the only such junction on the sheet). ERC caught it (R9.1 unconnected). Fixed with MCP tools by splitting the output wire at that point, so the junction is recreated at a three-endpoint node. `check_sch.sh` (ERC + netlist diff) runs after every wire edit to catch any recurrence.
+
+### HW-03: C8 → 4.7 µF tantalum, polarized symbol
+- C8: symbol `Device:C_Polarized` (pin 1 = + on +5V, unchanged net), Value `4.7u`, LCSC **C7187** (Kyocera AVX TAJA475K016RNJ, 4.7 µF 16 V A-case, 4 Ω ESR, Extended, snapshot stock 241 696). Footprint unchanged (`CP_EIA-3216-18_Kemet-A`).
+- VBUS attach capacitance with tolerance: 4.7 µF × 1.1 + C10's 0.1 µF ≈ **5.3 µF ≤ 10 µF** (USB 2.0 limit). Under G3-C, C8/C10 stay downstream of F1, so the same figure applies.
+- Verify: ERC 0; netlist pins unchanged; fields only. PCB anode-mark check follows in Phase 3.
