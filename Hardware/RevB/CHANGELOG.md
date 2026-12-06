@@ -96,3 +96,10 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Labels added (Appendix F recommendation): `U5B_INV` = {U5.6, R7.1, R8.2, C14.1}; `U5B_OUT` = {U5.7, R7.2, R15.2, C14.2} (renamed from `Net-(U5B--)` / `Net-(R15-Pad2)`).
 - R7 fields moved above the resistor to make room for C14.
 - Verify: ERC 0; netlist matches Appendix F.
+
+### HW-10: output TVS D7
+- D7 **SMF5.0CA** bidirectional TVS (`Device:D_TVS`, footprint `Diode_SMD:D_SOD-123F`), LCSC **C364279** (MDD SMF5.0CA, SOD-123FL, Extended, stock 131 078; alt. C914432 MCC SMF5.0CA-TP). VRWM ±5 V, VBR 7 V, VC 9.2 V. The signal is at most ±1.55 V.
+- J3 signal net labelled `OUT` (KiCad `/OUT`, renamed from `Net-(J3-Pin_2)`) = {C2.1, J3.2, R9.1, D7.2}; D7.1 = GND.
+- R9 fields moved to its left to make room.
+- Verify: ERC 0; netlist matches Appendix F.
+- **[HUMAN pending] leakage check, flagged:** the catalog gives IR = **400 µA max at VRWM = 5 V** (MDD). The datasheet is unlikely to specify 2 V. Typical leakage at ≤ 2 V is far lower (well below VBR) but not guaranteed. Bring-up should check the DC offset and distortion at J3 with D7 fitted (Appendix G step 6). If that is unacceptable, use a lower-leakage bidirectional ESD part in SOD-123F/SOD-323.
