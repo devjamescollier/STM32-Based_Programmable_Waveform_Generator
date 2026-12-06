@@ -38,6 +38,7 @@ set(APP_SOURCES
   Core/Src/main.c
   Core/Src/stm32c0xx_it.c
   Core/Src/stm32c0xx_hal_msp.c
+  Core/Src/crt_glue.c
 )
 
 add_executable(waveform_generator
@@ -65,7 +66,7 @@ set_source_files_properties(${APP_SOURCES} PROPERTIES COMPILE_OPTIONS "-Werror")
 target_link_options(waveform_generator PRIVATE
   ${MCU_FLAGS}
   -T${CMAKE_CURRENT_SOURCE_DIR}/STM32C031K6TX_FLASH.ld
-  --specs=nano.specs --specs=nosys.specs
+  --specs=nano.specs --specs=nosys.specs -nostartfiles
   -Wl,--gc-sections -Wl,--print-memory-usage
   -Wl,-Map=${CMAKE_CURRENT_BINARY_DIR}/waveform_generator.map
 )

@@ -496,7 +496,11 @@ FW-01…FW-11 are implemented in one new `main.c`/`stm32c0xx_it.c`, so they are 
 | FW-10 | — | No USART2, T_NRST EXTI or LD3; nothing touches PA2, PA3, PF2 or PA14. |
 | FW-11 | `MX_GPIO_Init`, `main`, `OutputRouting_Update` | ODR written before pins become outputs: PB0 high, PB9 high, PB5 low, LEDs off (no blanket reset). Start order: DAC mid-scale → routing → LEDs → TIM16. Make-before-break mute switching. |
 
-### Firmware verify
-- `arm-none-eabi-gcc` is **not installed** on this machine, so the real build, flash/RAM figures and the disassembly ISR check are pending.
-- Pre-check done: clang `--target=thumbv6m-none-eabi -mcpu=cortex-m0plus -Wall -Wextra -Wconversion -fsyntax-only` against the vendored headers: **0 diagnostics** in `main.c`, `stm32c0xx_it.c`, `stm32c0xx_hal_msp.c` (a stub `math.h` stood in for newlib). Vendored ST files: 3 warnings (`hal_flash_ex.c` 1, `hal_pwr.c` 2), unmodified upstream code.
-- `tools/check_isr.sh`: PASS (source); object check SKIP until built.
+### Firmware verify (arm-none-eabi-gcc 15.3.1, Arm GNU Toolchain 15.3.Rel2; CMake 4.5.1; Ninja 1.13.2; `-Os`)
+- **Build: 0 errors, 0 warnings in application code** (`-Wall -Wextra -Werror`). 3 warnings remain in unmodified vendored ST code (`-Wunused-parameter`: `hal_pwr.c` ×2, `hal_flash_ex.c` ×1). No linker warnings.
+- Fixes the real compiler required:
+  - FW-07 code: `-Wsign-compare` in the pot-change test (`uint16_t` difference promotes to `int`); now an explicit `uint32_t` difference. clang's syntax pre-check had not flagged it.
+  - FW-00 link: newlib's `crt0.o` pulled in `exit()` → stdio → `_write/_read/_lseek/_close` "not implemented" warnings. Linked with `-nostartfiles` (ST's `Reset_Handler` is the entry) plus an empty `_init()` in `Core/Src/crt_glue.c` for `__libc_init_array`. Saved 336 B RAM.
+- **Memory:** FLASH **20 788 B / 32 KB (63.4 %)**, RAM **2 488 B / 12 KB (20.3 %)** including the 0x200 heap + 0x400 stack reservation. About 10 KB of flash is soft-float `sinf/powf/logf` (only used outside the ISR).
+- **ISR static check** (`tools/check_isr.sh`): source has no `HAL_` identifier; disassembly of `TIM16_IRQHandler` has **49 instructions, no `bl`/`blx`**. Vector slot 16+21 = `0x080009F5` (the handler, Thumb bit set).
+- **ISR timing estimate** (disassembly, prefetch on, 1 WS): ≈ 135–140 cycles ≈ 2.8–2.9 µs including exception entry/exit (≈ 2.3 µs handler body; /CS low ≈ 1.5 µs). ≈ 57 % CPU at 200 kS/s. At the edge of the plan's < 2.5 µs target: **measure in VER-08** (PB0 /CS period and width on a scope).
