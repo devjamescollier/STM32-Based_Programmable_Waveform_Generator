@@ -143,7 +143,7 @@
 		(property "Reference" "F1"
 			(at -1 -2.334762 0)
 			(layer "F.SilkS")
-			(uuid "a0485f08-3933-4029-9448-4faf896e56cf")
+			(uuid "0db23d07-284d-418f-96af-e8953fcf1f78")
 			(effects
 				(font
 					(size 1 1)
@@ -154,7 +154,7 @@
 		(property "Value" "250mA"
 			(at 0 1.83 -90)
 			(layer "F.Fab")
-			(uuid "a6764c1f-7b1e-489b-b5b2-9a283db0bae2")
+			(uuid "78bdc367-0194-4f01-bc80-581281b51c8e")
 			(effects
 				(font
 					(size 1 1)
@@ -166,7 +166,7 @@
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d881926e-6422-4da2-b2c7-94a570970591")
+			(uuid "d5219d19-6f88-4281-a81a-bbdd14406321")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -177,7 +177,7 @@
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "009c28a8-014f-46f4-a571-4999f97f62db")
+			(uuid "754b983c-ccd5-4424-9b3d-c6b154072a91")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -226,6 +226,12 @@
 		(path "/e00ec5be-77c4-491d-b99f-65cbdb4a8cfe")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -321,7 +327,7 @@
 		(property "Reference" "R20"
 			(at 0 -1.65 90)
 			(layer "F.SilkS")
-			(uuid "212c3183-0841-4afa-8a66-b830a372be76")
+			(uuid "4ea8973d-3c21-49c7-a084-166c03b4fef3")
 			(effects
 				(font
 					(size 1 1)
@@ -332,7 +338,7 @@
 		(property "Value" "2.7k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "ce29c880-b1d3-41a4-8765-51bef9a7b4f4")
+			(uuid "d8059f59-2abc-46dc-a86f-808c0513cb45")
 			(effects
 				(font
 					(size 1 1)
@@ -344,7 +350,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c275856f-fc3b-4d4a-be8a-56f220dfa74e")
+			(uuid "80df885f-f803-4aec-b44b-28f3e41831ea")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -355,7 +361,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "394fabd9-331f-46f0-9bd3-576ee08747a5")
+			(uuid "0b15369c-40eb-43c2-984e-531420224c6a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -404,6 +410,12 @@
 		(path "/a0126682-9c5b-470b-bf93-171b151b55ab")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -499,7 +511,7 @@
 		(property "Reference" "TP3"
 			(at 2.6 0.02 90)
 			(layer "F.SilkS")
-			(uuid "80b3efc8-f9fe-40db-bdc0-7665321d772c")
+			(uuid "9b881a1d-8081-4544-8655-a88532e564f9")
 			(effects
 				(font
 					(size 1 1)
@@ -510,7 +522,7 @@
 		(property "Value" "SINE"
 			(at 0 2.25 0)
 			(layer "F.Fab")
-			(uuid "8e3b34d2-6661-47b8-a827-d6fb650ae157")
+			(uuid "ec363134-51d2-4844-87d3-0615af9d6e01")
 			(effects
 				(font
 					(size 1 1)
@@ -523,7 +535,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0da5f588-0cb5-403a-b9f1-2b8275d25e79")
+			(uuid "6ec920a7-4eeb-4494-8b3e-02a361522e2d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -536,7 +548,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9392cf8e-c5f4-4f7a-902f-34621d9ccd05")
+			(uuid "ebb01ea9-5277-4b5b-8cb2-8ac2dc3c1fac")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -548,6 +560,12 @@
 		(path "/2dde9afd-013f-4dc0-bda1-1d32045f9315")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -605,7 +623,7 @@
 		(property "Reference" "Q4"
 			(at 0 -2.4 90)
 			(layer "F.SilkS")
-			(uuid "1a991835-720d-46bd-bd26-625fc71bd060")
+			(uuid "66aec08d-69f9-4401-a623-971ff282dc78")
 			(effects
 				(font
 					(size 1 1)
@@ -616,7 +634,7 @@
 		(property "Value" "IRLML0030"
 			(at 0 2.4 90)
 			(layer "F.Fab")
-			(uuid "5db83aa7-1508-437c-84b5-80b8fe5d58a9")
+			(uuid "e0fd258b-82b9-4c4b-a9ee-dedfea7bbd73")
 			(effects
 				(font
 					(size 1 1)
@@ -628,7 +646,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "444f27fe-f604-42bd-912d-21cb200ef882")
+			(uuid "bcf6ce17-890d-482a-878c-6c823b17a044")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -639,7 +657,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d4ca5efc-82e9-4a0a-96b7-3b5e6f4027f0")
+			(uuid "f471f84f-5145-4c72-8c57-ed63b7315e8d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -688,6 +706,12 @@
 		(path "/5f99064d-6bd0-49bb-a602-2f63093a487f")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1007,7 +1031,7 @@
 		(property "Reference" "SW3"
 			(at 4.25 -2.52325 0)
 			(layer "F.SilkS")
-			(uuid "6442c9df-2775-45a5-b2f1-074c7dcced53")
+			(uuid "7f64bd34-726c-4c8e-a7f2-d94b53306c50")
 			(effects
 				(font
 					(size 1 1)
@@ -1018,7 +1042,7 @@
 		(property "Value" "SETTINGS_SW"
 			(at 3.75 6.7 0)
 			(layer "F.Fab")
-			(uuid "338531fc-16ae-42c4-bf57-b7a96c6e43b1")
+			(uuid "1cc0b89c-7a80-4f6c-bfa5-b269bb3b4ff4")
 			(effects
 				(font
 					(size 1 1)
@@ -1031,7 +1055,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "455468a4-ade0-4623-b6b0-63b8bb552f6d")
+			(uuid "cc1c4453-f40a-44fd-9a36-6d1eb8f8fa6b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1044,7 +1068,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0df6571d-4335-4454-ba59-5f45caf8f362")
+			(uuid "8d070ff1-6edf-4334-8f89-4887646b0b77")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1081,6 +1105,12 @@
 		(path "/c47e7457-06c1-4b56-978c-b3d9dc6b61a6")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1381,7 +1411,7 @@
 		(property "Reference" "R11"
 			(at 0.1 -2.4125 180)
 			(layer "F.SilkS")
-			(uuid "9f5272f4-9f88-458f-b780-e49307adc20a")
+			(uuid "5fbf390d-a1f3-47bd-9f7a-00019a9bdd83")
 			(effects
 				(font
 					(size 1 1)
@@ -1392,7 +1422,7 @@
 		(property "Value" "2.7k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "066fcfee-d406-4bfe-bb53-8dcbcc244145")
+			(uuid "7a20e960-10e4-4668-a78c-53b45e4845cd")
 			(effects
 				(font
 					(size 1 1)
@@ -1404,7 +1434,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c1eda78c-1b68-4db9-af20-93b8219ecf7d")
+			(uuid "4ae44f1f-8609-497f-b925-b6d54351d421")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1415,7 +1445,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "34640bc6-7545-4d64-a63c-28a0be755149")
+			(uuid "3cb3578d-3f29-4d3d-bf42-ce124a00f1e1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1464,6 +1494,12 @@
 		(path "/4bec0895-bdc4-4807-865d-2ca34e9829a4")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1559,7 +1595,7 @@
 		(property "Reference" "R8"
 			(at 0 -2.22619 0)
 			(layer "F.SilkS")
-			(uuid "c764f365-d876-4af8-9be9-cd252f96dd69")
+			(uuid "7c7eb905-4127-431c-8ef0-33acad87d800")
 			(effects
 				(font
 					(size 1 1)
@@ -1570,7 +1606,7 @@
 		(property "Value" "5k6"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "6c2d77f6-765c-4937-9a5b-8fd664398837")
+			(uuid "04c8b6a4-b21c-41a2-9378-d3fe39d7e6a1")
 			(effects
 				(font
 					(size 1 1)
@@ -1582,7 +1618,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "be02048e-4552-46d5-9c51-8162b8368804")
+			(uuid "69ae6efd-42ca-40c6-bf70-e97c7f13f833")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1593,7 +1629,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0906a43a-e55a-47e6-b872-5e725c5f3f84")
+			(uuid "2dd63a26-6022-4dcb-95f9-f030622d68bb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1642,6 +1678,12 @@
 		(path "/a95a50a5-21fc-4883-b874-0aee39ef635c")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1737,7 +1779,7 @@
 		(property "Reference" "U4"
 			(at 3.2 -4.7 180)
 			(layer "F.SilkS")
-			(uuid "3874a515-aad6-4668-925a-3885dd139e11")
+			(uuid "0d18fd4f-a886-482f-b989-0a89f958158e")
 			(effects
 				(font
 					(size 1 1)
@@ -1748,7 +1790,7 @@
 		(property "Value" "LDL1117S33R"
 			(at 0 4.5 90)
 			(layer "F.Fab")
-			(uuid "85d24afd-8600-4377-910c-5c932a21de32")
+			(uuid "22ef1d94-40e7-4909-9b9a-16211468bf5d")
 			(effects
 				(font
 					(size 1 1)
@@ -1761,7 +1803,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c2d9c8c0-c00f-4ad9-b524-a52ab9281a9d")
+			(uuid "5721aa4d-aaf7-4ba2-ac6e-5bfc870f3ad9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1774,7 +1816,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "16853000-6a85-40f7-935b-bab4382f33f5")
+			(uuid "8c24ac2a-ad08-48e4-b61d-58943e4b2af3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1812,6 +1854,12 @@
 		(path "/7efa8893-b150-4b4f-bf38-eb4a41d9548d")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2029,7 +2077,7 @@
 		(property "Reference" "R21"
 			(at 2.70325 1 0)
 			(layer "F.SilkS")
-			(uuid "97cd6265-245d-489c-a9d3-fa5a03fca503")
+			(uuid "5043362d-ff19-49e7-9ac3-bc5540cb0471")
 			(effects
 				(font
 					(size 1 1)
@@ -2040,7 +2088,7 @@
 		(property "Value" "5.1k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "b0a03b81-e1b6-4fa3-87cc-ae3ff9354e32")
+			(uuid "6b39982f-d257-441c-a2d9-75d5e6124390")
 			(effects
 				(font
 					(size 1 1)
@@ -2052,7 +2100,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ddcb8bd-5723-4d2d-b701-72a990697bdc")
+			(uuid "e0b1c7fd-7e8e-49fe-a233-52f3f5635b98")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2063,7 +2111,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "60c300f3-5343-4e6c-a812-70eaf5baa5fb")
+			(uuid "62a6ee94-8fdd-4efe-a496-10564824ee12")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2112,6 +2160,12 @@
 		(path "/138b5fbf-5193-44f1-9ec7-7a568cd2c902")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2207,7 +2261,7 @@
 		(property "Reference" "R19"
 			(at 0 -1.65 90)
 			(layer "F.SilkS")
-			(uuid "e058a548-e7ee-4343-b3fe-da4871f66ea3")
+			(uuid "bc5bf1a1-b14c-41b5-8bd6-48fa61089515")
 			(effects
 				(font
 					(size 1 1)
@@ -2218,7 +2272,7 @@
 		(property "Value" "330"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "f987786e-ba6f-4f13-9f16-2bc62e650217")
+			(uuid "400a9305-519f-4f76-82c0-91b1662c8850")
 			(effects
 				(font
 					(size 1 1)
@@ -2230,7 +2284,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "05566a72-f9ef-434b-965d-28a2e23048f7")
+			(uuid "7a7e08f1-35ef-43d0-97ab-2f370307f277")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2241,7 +2295,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ac74d93-cfd3-4fbc-a841-0f055834667c")
+			(uuid "7cea60ed-3233-4781-9c84-6abc677351f2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2290,6 +2344,12 @@
 		(path "/4b0f5dfb-7564-4e38-85c2-ccab054d5f12")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2385,7 +2445,7 @@
 		(property "Reference" "C6"
 			(at 0 -2.256191 0)
 			(layer "F.SilkS")
-			(uuid "1482ab9d-cb6c-4542-b1a5-2fc6fb3b148d")
+			(uuid "a63981fa-7f7d-4700-abd2-470a8c50a37d")
 			(effects
 				(font
 					(size 1 1)
@@ -2396,7 +2456,7 @@
 		(property "Value" "10u"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "a53a09bf-564f-4a1f-a1d5-85f3cb2fb19b")
+			(uuid "4656141d-a76b-4366-bfdb-50dd016ab681")
 			(effects
 				(font
 					(size 1 1)
@@ -2408,7 +2468,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b2601ffe-78ce-446b-ace3-debd3a0ddb87")
+			(uuid "538253e8-1947-4353-b3ca-9a52c17f4b47")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2419,7 +2479,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "771f3729-22e0-442d-ad32-d558912da3dd")
+			(uuid "5a804b43-911e-4acb-9c41-29fd318a8a61")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2468,6 +2528,12 @@
 		(path "/45e0e8f2-7b6e-4125-963a-76d2db35073b")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2563,7 +2629,7 @@
 		(property "Reference" "C10"
 			(at 0 2.00325 90)
 			(layer "F.SilkS")
-			(uuid "09b982d1-f294-451b-bdfd-c9d920cb11e8")
+			(uuid "da523abe-e294-42f2-bdba-785f8f668e54")
 			(effects
 				(font
 					(size 1 1)
@@ -2574,7 +2640,7 @@
 		(property "Value" "100n"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "404914d9-106f-4192-a4e0-15a80c23baf7")
+			(uuid "bb6cacc2-5219-4652-beb1-dd9861874d04")
 			(effects
 				(font
 					(size 1 1)
@@ -2586,7 +2652,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d8ca276b-b10b-4ee7-92cf-db57f2cbf965")
+			(uuid "9aba4926-0db9-4756-bf2d-7daf567c3811")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2597,7 +2663,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "82199ef9-d7d4-43d2-a402-44098b8930a8")
+			(uuid "e8e182e8-daec-4b85-95a8-bcea74e6dbe5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2646,6 +2712,12 @@
 		(path "/2c42e45e-90ee-4209-9e18-c5ee8fb8f681")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2741,7 +2813,7 @@
 		(property "Reference" "TP4"
 			(at 2.5 0.03 90)
 			(layer "F.SilkS")
-			(uuid "e2f918fb-ea54-4ef2-a21e-2e37ed9a8299")
+			(uuid "3cbf0224-b61f-48cc-834d-6f8f03e64135")
 			(effects
 				(font
 					(size 1 1)
@@ -2752,7 +2824,7 @@
 		(property "Value" "SQUARE"
 			(at 0 2.25 0)
 			(layer "F.Fab")
-			(uuid "a14b8d0c-7c8f-4174-a0a7-b25461743fa1")
+			(uuid "29b49f90-9a1a-4e67-ae8b-7454c68cdd1d")
 			(effects
 				(font
 					(size 1 1)
@@ -2765,7 +2837,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f2aa06e1-bf71-4697-966c-205698c552e9")
+			(uuid "25f69b62-f621-4237-9f7d-1b54583d2b7c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2778,7 +2850,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6d556ea2-98a5-449c-9c59-50c30404e975")
+			(uuid "ca63ded1-d602-41fc-bc3b-b11b96378129")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2790,6 +2862,12 @@
 		(path "/1d0b719a-d3df-4314-a963-7802f68fd33f")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2847,7 +2925,7 @@
 		(property "Reference" "C9"
 			(at 0 -2.00325 -180)
 			(layer "F.SilkS")
-			(uuid "49c61c96-7ca2-4beb-a602-8b996bc13bd9")
+			(uuid "ca484ac5-60d6-4b84-adf5-d57bd84f0ff6")
 			(effects
 				(font
 					(size 1 1)
@@ -2858,7 +2936,7 @@
 		(property "Value" "330n"
 			(at 0 1.68 -180)
 			(layer "F.Fab")
-			(uuid "8a89432e-4ee4-48a7-98da-8d84152fa1be")
+			(uuid "0e8aa995-1a11-4b0b-b104-5cef12f5eafb")
 			(effects
 				(font
 					(size 1 1)
@@ -2870,7 +2948,7 @@
 			(at 0 0 -180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "be922989-5071-403f-8749-91426b099ff7")
+			(uuid "b9259bfd-2fe0-4f37-9eaa-8a8259decf7f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2881,7 +2959,7 @@
 			(at 0 0 -180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "716c023c-87e1-4f34-b077-c3263528e149")
+			(uuid "9e05d03b-567e-4611-9ba7-fcb39be5cd76")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2930,6 +3008,12 @@
 		(path "/d3f5420b-9c0b-44cf-be27-bc9d8f8987bb")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3025,7 +3109,7 @@
 		(property "Reference" "SW1"
 			(at 3.75 7.02325 0)
 			(layer "F.SilkS")
-			(uuid "1bdca8fd-70dd-4e04-a5f4-c7e722360764")
+			(uuid "f07b4fd1-65b9-4bce-a927-07ff97f8d514")
 			(effects
 				(font
 					(size 1 1)
@@ -3036,7 +3120,7 @@
 		(property "Value" "SIGNAL_SW"
 			(at 3.75 6.7 0)
 			(layer "F.Fab")
-			(uuid "03948ee6-d2d7-44e3-ae14-fe49a6b9a620")
+			(uuid "90c99509-51a4-4f56-b3cc-c3e08d9a1109")
 			(effects
 				(font
 					(size 1 1)
@@ -3049,7 +3133,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9e245a67-52be-4818-b9d7-fb87affeaa75")
+			(uuid "4b74a165-efd5-44c1-bcc0-003f3a71c8d3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3062,7 +3146,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "109528a9-9c26-4386-8f9f-10fdd178ab9f")
+			(uuid "0d36af40-75fb-4449-bdad-15c43ddf0dbc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3099,6 +3183,12 @@
 		(path "/3e74ae09-b65d-40ba-98cf-140be44aa978")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3399,7 +3489,7 @@
 		(property "Reference" "R7"
 			(at 0.012497 1.85 90)
 			(layer "F.Fab")
-			(uuid "2c3d8e80-3687-43e5-9cee-dd9f5da20258")
+			(uuid "becdb0b0-8851-4ab5-871f-76367804e787")
 			(effects
 				(font
 					(size 1 1)
@@ -3410,7 +3500,7 @@
 		(property "Value" "7.87k"
 			(at 0 1.65 180)
 			(layer "F.Fab")
-			(uuid "b2e93f30-fa8a-4f82-8f9d-fe04def12530")
+			(uuid "1dfce70d-f472-4019-a81c-94587aa8100b")
 			(effects
 				(font
 					(size 1 1)
@@ -3422,7 +3512,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2246580a-8f1a-4137-b645-919340900edd")
+			(uuid "bf1c8037-05a1-498c-80f4-6a4c81c94ef1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3433,7 +3523,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a9611f94-36da-4a86-a324-70143da06fef")
+			(uuid "1cf6b202-9f2e-4136-ae97-d37d00a464da")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3482,6 +3572,12 @@
 		(path "/3f769106-563d-4230-9287-8879e225c107")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3577,7 +3673,7 @@
 		(property "Reference" "SW2"
 			(at 3.25 -2 0)
 			(layer "F.Fab")
-			(uuid "279ab71d-1743-46b5-913a-bb1b43304862")
+			(uuid "af8c30b6-02b4-45e4-bfcf-aa730106eb83")
 			(effects
 				(font
 					(size 1 1)
@@ -3588,7 +3684,7 @@
 		(property "Value" "RESET_SW"
 			(at 3.75 6.7 0)
 			(layer "F.Fab")
-			(uuid "b5a1ed24-de6b-4cae-9869-259efa285a7e")
+			(uuid "621c702e-7352-496f-980a-716c9cdefa23")
 			(effects
 				(font
 					(size 1 1)
@@ -3601,7 +3697,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "88136933-1fb6-4720-bf53-070a7a4afc5d")
+			(uuid "83cea581-ee22-4634-82ee-73584da4a917")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3614,7 +3710,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "841efca0-2e58-4181-9544-54be52e6ae92")
+			(uuid "016d08b7-616c-4dc3-b92e-16dfd24879cb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3651,6 +3747,12 @@
 		(path "/ecad2d63-9fdf-4cad-b338-ab16812d3149")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3951,7 +4053,7 @@
 		(property "Reference" "C3"
 			(at 2.4 0 180)
 			(layer "F.SilkS")
-			(uuid "659e0117-8134-4da8-9d5e-f981d8f4a089")
+			(uuid "f6a51650-5907-4316-9a8b-ecd189e22ff5")
 			(effects
 				(font
 					(size 1 1)
@@ -3962,7 +4064,7 @@
 		(property "Value" "330n"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "a20ebbbb-b62e-4dc0-8608-0bf9674cd49e")
+			(uuid "bd916b67-f351-4a8b-89dd-25cf3d17f812")
 			(effects
 				(font
 					(size 1 1)
@@ -3974,7 +4076,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9646f80d-2e4d-4488-98d8-ee4221b2a7ba")
+			(uuid "fd76b550-2676-4182-9cf2-b6d4d0f44e5b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3985,7 +4087,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bee6a7f3-3303-498a-bb4f-cdcd02014691")
+			(uuid "adfe5ab3-ac1c-4dfb-9b38-6c73298a31c8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4034,6 +4136,12 @@
 		(path "/d7252215-e75f-4892-a063-991c8b01a5bb")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4129,7 +4237,7 @@
 		(property "Reference" "C2"
 			(at -0.025 1.85 0)
 			(layer "F.SilkS")
-			(uuid "19431ff7-949a-4527-85a1-d102483900d8")
+			(uuid "90165544-a8da-4e02-8629-4161dee05623")
 			(effects
 				(font
 					(size 1 1)
@@ -4140,7 +4248,7 @@
 		(property "Value" "10u"
 			(at 0 1.85 0)
 			(layer "F.Fab")
-			(uuid "cccea0b6-6d20-4685-8252-a0d21c196b1c")
+			(uuid "206381aa-3ba9-4c89-ac0e-0c0f64cc4172")
 			(effects
 				(font
 					(size 1 1)
@@ -4152,7 +4260,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f5d8a189-cdc3-45d7-9203-1075d73272c9")
+			(uuid "819d9720-14ca-4319-8200-678946c65d84")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4163,7 +4271,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9a72a482-123f-4386-b7fd-8a20430fb9bc")
+			(uuid "086daa5b-bc61-46a0-8927-26c811b904cd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4212,6 +4320,12 @@
 		(path "/3d1344e9-84c1-4838-a347-c20c0f4db96c")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4307,7 +4421,7 @@
 		(property "Reference" "D2"
 			(at -2.7375 0.45 0)
 			(layer "F.Fab")
-			(uuid "d7e926e6-e3cd-45d9-be87-fe20196f3bef")
+			(uuid "a33f4c7b-4ee8-4372-ab14-741131992af6")
 			(effects
 				(font
 					(size 1 1)
@@ -4318,7 +4432,7 @@
 		(property "Value" "LED_Red"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "7016033f-4131-4b73-9791-0f0568c30e08")
+			(uuid "340e696f-d847-4c8b-aff4-6faa94dee719")
 			(effects
 				(font
 					(size 1 1)
@@ -4330,7 +4444,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d6e9ec7b-0274-4052-a21f-9f1dcd5d3924")
+			(uuid "ca648b79-d43b-4ce0-8241-8cc8c7eb6b12")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4341,7 +4455,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7cd18e7d-89c0-49a1-9cc6-8dacb25b564b")
+			(uuid "cff94ee7-d431-4502-8e98-ba5dcdcfdc11")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4403,6 +4517,12 @@
 		(path "/0d4144f0-a1eb-4607-a1b2-a4301607382f")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4549,7 +4669,7 @@
 		(property "Reference" "C4"
 			(at -0.05 2.2 180)
 			(layer "F.SilkS")
-			(uuid "09f654ee-92b7-4da5-ab11-26768b65292f")
+			(uuid "956e7d8c-f574-4ec9-bf57-dea626b6a434")
 			(effects
 				(font
 					(size 1 1)
@@ -4560,7 +4680,7 @@
 		(property "Value" "10n"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "a430c133-c4fb-4481-86e9-8f9cf874dbe0")
+			(uuid "4ce4656f-0610-40ec-b798-09105d6cd2b7")
 			(effects
 				(font
 					(size 1 1)
@@ -4572,7 +4692,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8bd9e33d-ab6c-44b5-8dae-e1d403dac9d4")
+			(uuid "b97465d1-2afb-4fac-9eb6-36f39ff415ff")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4583,7 +4703,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "70eb93b1-1f28-43b3-8cd3-f9ad2297c24d")
+			(uuid "d7438578-a2a7-474f-8fdf-4c74a2a613bb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4632,6 +4752,12 @@
 		(path "/80c15f3a-8d9d-4ade-97cf-37e844aba03b")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4727,7 +4853,7 @@
 		(property "Reference" "H2"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
-			(uuid "c6cc95fd-a3e5-4817-b128-56d8bcdb76ff")
+			(uuid "1541b20f-dfc0-4bfd-b3d3-3aba91c1d20e")
 			(effects
 				(font
 					(size 1 1)
@@ -4738,7 +4864,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.15 0)
 			(layer "F.Fab")
-			(uuid "bc1a79d0-fc8d-4f81-809e-b1f5065ed2d8")
+			(uuid "6cc38fec-384e-40e9-af98-7f5bc1b74c4e")
 			(effects
 				(font
 					(size 1 1)
@@ -4750,7 +4876,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "648dbcd7-a1a8-4224-a326-90d905799458")
+			(uuid "beabcda0-a5b9-471a-b45d-4ac4f6677e46")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4761,7 +4887,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5e2b51e3-7d94-4efe-88a5-1ba32b897bf8")
+			(uuid "f104081f-d0e3-474a-9c40-f38fbbfcb1f0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4784,6 +4910,12 @@
 		(path "/de8964f9-0411-4c3a-9fa2-e8548e1d1b7a")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -4837,7 +4969,7 @@
 		(property "Reference" "RV1"
 			(at 7.05 -11.064762 90)
 			(layer "F.SilkS")
-			(uuid "bfb5638b-683f-4b14-ad6d-a9cc73ab5889")
+			(uuid "d0b0010f-b596-4f3b-ab50-5be8111374f1")
 			(effects
 				(font
 					(size 1 1)
@@ -4848,7 +4980,7 @@
 		(property "Value" "10k"
 			(at 6.05 5.35 0)
 			(layer "F.Fab")
-			(uuid "4d28467d-8c00-4a98-8302-dbc8cb24c04e")
+			(uuid "63371890-e5a2-422f-a866-63d7d5261a00")
 			(effects
 				(font
 					(size 1 1)
@@ -4860,7 +4992,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7d969b93-fbc9-4edb-9f0e-b92a666b63b1")
+			(uuid "faa82623-d225-424e-bf41-87c4a05ddd3c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4871,7 +5003,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "929c2ff3-8432-4f8e-83a6-08fce63c6bb8")
+			(uuid "b69e9919-12cb-4ca9-b942-0b073944f840")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4972,6 +5104,12 @@
 		(path "/75cb8cd4-e280-4845-b6ce-1ace842dfcec")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5179,7 +5317,7 @@
 		(property "Reference" "C14"
 			(at -1.5 2.732381 0)
 			(layer "F.SilkS")
-			(uuid "2473c4ae-f88d-4292-aa62-37fd389ed04b")
+			(uuid "6dce1b64-f7a5-4a69-b572-d449a3a2611b")
 			(effects
 				(font
 					(size 1 1)
@@ -5190,7 +5328,7 @@
 		(property "Value" "10p"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "de632296-6e4b-4908-8241-692686072080")
+			(uuid "7c801bfa-b189-4b99-99c1-1ddbeb265c6a")
 			(effects
 				(font
 					(size 1 1)
@@ -5202,7 +5340,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ad6de33-1c40-43ef-9d4b-e92192a19103")
+			(uuid "95efa25d-1673-4177-ac56-30e5746c93ed")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5213,7 +5351,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a90458c7-f2cc-464e-b7ff-fbd8a593f6c6")
+			(uuid "4741da59-bcc4-4d63-bb1c-14b5c1bea1b3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5262,6 +5400,12 @@
 		(path "/4ceaeedf-4f9f-4462-be71-c637a4562c19")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5357,7 +5501,7 @@
 		(property "Reference" "C12"
 			(at 0 -1.16 180)
 			(layer "F.Fab")
-			(uuid "5764e70e-c1c3-40dd-89e7-5518835abba7")
+			(uuid "1c696ab6-99bd-4466-a731-9cb1ce8869ee")
 			(effects
 				(font
 					(size 1 1)
@@ -5368,7 +5512,7 @@
 		(property "Value" "100n"
 			(at 0 1.16 180)
 			(layer "F.Fab")
-			(uuid "5addfcaa-96c8-4a3d-b782-32dbfd7e9222")
+			(uuid "4c8ca599-7f69-4451-9594-095c269768ea")
 			(effects
 				(font
 					(size 1 1)
@@ -5380,7 +5524,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a884cf1a-c6a1-46e0-86f3-e5cf66719a18")
+			(uuid "86ac3ada-1b92-44f2-a6f9-f275fb17af11")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5391,7 +5535,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "adc3f36d-7c25-4235-9789-05aad0ca6b27")
+			(uuid "30609187-7667-4276-b773-c7fdcd20cd40")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5440,6 +5584,12 @@
 		(path "/6a77f1ae-89d9-4dca-80ae-551f3a2af6d6")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5535,7 +5685,7 @@
 		(property "Reference" "J3"
 			(at 6.3 -0.05 180)
 			(layer "F.SilkS")
-			(uuid "0a4e1318-20c6-42b7-b452-d5f27030b84c")
+			(uuid "22899a1a-0694-4afb-a61a-3a30ed6328d2")
 			(effects
 				(font
 					(size 1 1)
@@ -5546,7 +5696,7 @@
 		(property "Value" "Conn_01x02"
 			(at 1.25 4.6 90)
 			(layer "F.Fab")
-			(uuid "0f33b942-fc5a-49e9-a868-53dc08dc19d6")
+			(uuid "ac924b91-9ef4-4049-9107-ba0c6afe23ac")
 			(effects
 				(font
 					(size 1 1)
@@ -5558,7 +5708,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9372254f-f7fd-4b39-b230-39497afddbab")
+			(uuid "3ca8e2ae-75fe-47c7-956d-43d541a7c556")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5569,7 +5719,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ae4e8983-eb21-45b5-9a8c-a7f3f0358c4b")
+			(uuid "9180276f-ca19-45e9-8f2b-028b2f3baafc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5618,6 +5768,12 @@
 		(path "/a76cdbcb-9f91-4cc3-8740-5b0f6268dd3f")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5842,7 +5998,7 @@
 		(property "Reference" "R15"
 			(at 0 1.65 180)
 			(layer "F.SilkS")
-			(uuid "37db5841-6f21-447b-b206-56894b7c6f20")
+			(uuid "57f5c90c-1316-47d9-9994-f99a94a08da5")
 			(effects
 				(font
 					(size 1 1)
@@ -5853,7 +6009,7 @@
 		(property "Value" "49.9"
 			(at 0 -1.65 180)
 			(layer "F.Fab")
-			(uuid "aac92b7f-60e8-4a3c-97ae-97ffe03a7958")
+			(uuid "17071928-fdd3-404f-a32b-e5c7797a3978")
 			(effects
 				(font
 					(size 1 1)
@@ -5865,7 +6021,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f19eb709-92c7-4dd6-81d6-423a281aa33b")
+			(uuid "f4242d5b-0d74-4c31-a6fb-25223972e8f2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5876,7 +6032,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "18fa1ce7-4234-4b94-b355-2f6e3bf9d22d")
+			(uuid "3521e357-cb89-4b6c-9bee-d88fa45dab05")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5925,6 +6081,12 @@
 		(path "/91d96213-bec6-4d86-85b5-5739cd161ffd")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6020,7 +6182,7 @@
 		(property "Reference" "R4"
 			(at -2.3125 0 0)
 			(layer "F.SilkS")
-			(uuid "3ecad4eb-77b2-4630-91ff-275d425eeff5")
+			(uuid "b35ede39-87ec-4e1f-93ed-627288a8ec9a")
 			(effects
 				(font
 					(size 1 1)
@@ -6031,7 +6193,7 @@
 		(property "Value" "4k7"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "1bb197b1-9282-46a1-bd28-fd3de685b811")
+			(uuid "f336f11c-17ba-482b-9f85-9b6ed6d91ddd")
 			(effects
 				(font
 					(size 1 1)
@@ -6043,7 +6205,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6daefed8-1323-460e-9c7b-e1160d3b58c7")
+			(uuid "d3fef998-f38b-4060-b5a8-1b85f93db318")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6054,7 +6216,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d754d6cb-11e2-4fde-b141-9e6b2a648451")
+			(uuid "a0c05043-19f3-4837-be74-47c2a4493d61")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6103,6 +6265,12 @@
 		(path "/8678c42f-1008-48a1-b822-b33435bf6d71")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6198,7 +6366,7 @@
 		(property "Reference" "R13"
 			(at -3.3125 0 0)
 			(layer "F.SilkS")
-			(uuid "403d6e0c-ce8c-4c93-aa3b-748754de03bc")
+			(uuid "04afff6b-f453-4fa6-a921-03faa31106f7")
 			(effects
 				(font
 					(size 1 1)
@@ -6209,7 +6377,7 @@
 		(property "Value" "1k"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "cc0a12cc-df88-41ca-a0f6-41260e6d91a2")
+			(uuid "9e45f65d-7af0-46d4-8f6a-902483e535c4")
 			(effects
 				(font
 					(size 1 1)
@@ -6221,7 +6389,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bc25814e-b9c0-4695-84c6-447587fcf51e")
+			(uuid "7b6f4b4d-ff24-4db1-a0b0-ad10c9e84113")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6232,7 +6400,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0fb89ee0-af2e-42a5-9e4d-e0c648a84768")
+			(uuid "69146e14-f2f0-47ad-9039-43a8698e7cfd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6281,6 +6449,12 @@
 		(path "/21f962bb-f50c-405f-92d3-457ab8741b87")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6376,7 +6550,7 @@
 		(property "Reference" "U5"
 			(at 0 4 0)
 			(layer "F.SilkS")
-			(uuid "f4c10a5e-b3e7-44ea-bf23-c2bd0c3da60c")
+			(uuid "fd21bccd-2f9a-4476-9154-32bf87a67bc0")
 			(effects
 				(font
 					(size 1 1)
@@ -6387,7 +6561,7 @@
 		(property "Value" "TLV2372"
 			(at 0 3.4 90)
 			(layer "F.Fab")
-			(uuid "8a077641-cecf-43ae-93b2-8e616772afef")
+			(uuid "ff7817c8-6e62-4b2d-84f7-2ebfc082046a")
 			(effects
 				(font
 					(size 1 1)
@@ -6399,7 +6573,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ff0c9359-932c-4b4a-a837-9c7af7c52177")
+			(uuid "64a0088f-dfc5-44a3-b812-0beb2446077d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6410,7 +6584,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2a3fe774-3b8f-481f-a2c8-2ba001df95c8")
+			(uuid "04e1cd16-b370-483e-8bb5-acef96a28abd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6459,6 +6633,20 @@
 		(path "/bced2038-8303-492b-8ca0-d67d891056a4")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6776,7 +6964,7 @@
 		(property "Reference" "H1"
 			(at 0 -4.15 0)
 			(layer "F.Fab")
-			(uuid "ee2f4e35-f297-4c72-8e60-9bd768285425")
+			(uuid "6342ee25-0c6d-4fd1-be05-573aaa674651")
 			(effects
 				(font
 					(size 1 1)
@@ -6787,7 +6975,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.15 0)
 			(layer "F.Fab")
-			(uuid "38811ec2-06ff-4638-858b-8271cdb5c3f2")
+			(uuid "388e3d9e-14e0-4884-9a0d-e2cc9ced9d14")
 			(effects
 				(font
 					(size 1 1)
@@ -6799,7 +6987,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7e12c801-a743-4ed7-85b0-33572592d3fa")
+			(uuid "abe4743b-b21f-4adc-95f2-f3eb3b273e7c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6810,7 +6998,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ada71470-36c2-4ec0-a2ff-9ee81f071328")
+			(uuid "01030cc8-4eec-4729-8fd2-83cf53075a9f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6833,6 +7021,12 @@
 		(path "/d06a0cdc-91d1-486a-8601-826aed838baf")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -6886,7 +7080,7 @@
 		(property "Reference" "D1"
 			(at -2.7375 0 0)
 			(layer "F.Fab")
-			(uuid "62b4841e-93c6-4e7b-8bb0-58d460aace9d")
+			(uuid "e5560d2f-5d39-462e-8d5e-079c0c5615b0")
 			(effects
 				(font
 					(size 1 1)
@@ -6897,7 +7091,7 @@
 		(property "Value" "LED_Red"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "60ab4848-7fa4-4742-bd30-a803c2ca1a3a")
+			(uuid "06187baf-7097-4397-b3be-d8f11367b4d0")
 			(effects
 				(font
 					(size 1 1)
@@ -6909,7 +7103,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e4989b7b-bd9c-4d67-8dce-c61bacb43671")
+			(uuid "6f6d4414-7f58-4dc0-a886-4f7140895bc4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6920,7 +7114,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "345719d4-5d6d-4dfa-a24d-f92ddc19f2e9")
+			(uuid "e3168c1a-8604-4b56-846e-55587cb6e273")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6982,6 +7176,12 @@
 		(path "/feeaae97-aea5-4792-ad45-ba6b06832fdc")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7128,7 +7328,7 @@
 		(property "Reference" "R22"
 			(at 0 -1.65 90)
 			(layer "F.Fab")
-			(uuid "09cac184-86d3-46b4-81cf-ffe7564b7e99")
+			(uuid "1d188304-c098-4182-bc2a-3f60858e7fb7")
 			(effects
 				(font
 					(size 1 1)
@@ -7139,7 +7339,7 @@
 		(property "Value" "5.1k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "4076743a-9f48-4a03-8737-676226a50ec4")
+			(uuid "59cee731-0565-4d94-a882-8bc4fbfe9dd0")
 			(effects
 				(font
 					(size 1 1)
@@ -7151,7 +7351,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "47c4916c-a87f-4080-996e-4eb4ef236d53")
+			(uuid "5a0e6abc-521b-4368-a2b6-f90a4c82598b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7162,7 +7362,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f9b40a8d-a1ea-481d-92ff-b8fc2c0c1216")
+			(uuid "91316253-a004-4f51-b767-dcfc35f5dcd8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7211,6 +7411,12 @@
 		(path "/88620555-c113-4577-b3a6-e13da9c8734d")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7306,7 +7512,7 @@
 		(property "Reference" "TP1"
 			(at 2.6 0 90)
 			(layer "F.SilkS")
-			(uuid "7aaf4ee4-406c-4e79-b92c-a006fce6fdd4")
+			(uuid "9e772d87-5ce9-4994-9577-4232b2826b74")
 			(effects
 				(font
 					(size 1 1)
@@ -7317,7 +7523,7 @@
 		(property "Value" "GND"
 			(at 0 2.25 0)
 			(layer "F.Fab")
-			(uuid "05f013fa-adb3-4c64-a2cb-5cfdcbc797fb")
+			(uuid "5cec5056-cbc4-4704-b811-8768092b1c9b")
 			(effects
 				(font
 					(size 1 1)
@@ -7330,7 +7536,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ae147ae-bf96-4c1f-bce4-9a765a9fd8c9")
+			(uuid "0e7561cb-fb53-4ef9-83bf-e6877c84b420")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7343,7 +7549,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3ab0cd18-117f-4bf3-8fad-d34bd1234bec")
+			(uuid "6c4d5289-da4c-4a58-b845-a1468a734fa9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7355,6 +7561,12 @@
 		(path "/b0b75b17-2db4-4fce-89e1-d535d0f24e39")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -7412,7 +7624,7 @@
 		(property "Reference" "R10"
 			(at 0.0125 -2.4 180)
 			(layer "F.SilkS")
-			(uuid "9f36518e-e51b-4d72-b9e7-663364b46384")
+			(uuid "b4a70fe2-599a-4abc-bec3-85e41b053fc3")
 			(effects
 				(font
 					(size 1 1)
@@ -7423,7 +7635,7 @@
 		(property "Value" "1k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "199525f1-0aff-4122-8080-f275baab0ad4")
+			(uuid "cb794364-b39b-49bc-b850-b9721912d1f9")
 			(effects
 				(font
 					(size 1 1)
@@ -7435,7 +7647,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "40477192-2fd3-43fd-a9bf-d3c0c7a7dedf")
+			(uuid "8d70c38d-b8c9-4721-9f94-2e88401a2488")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7446,7 +7658,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0a5f3ada-5bf7-47c3-9cd1-722db9efc570")
+			(uuid "259b6e91-dd3d-4236-bc21-8b7e4cb0e646")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7495,6 +7707,12 @@
 		(path "/91fae471-0ea3-45df-ba29-cedebcc3b693")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7590,7 +7808,7 @@
 		(property "Reference" "D3"
 			(at -0.0375 -1.9 0)
 			(layer "F.Fab")
-			(uuid "0d82cf9f-8876-4f55-92ea-87a6a5865169")
+			(uuid "57cd41d7-83eb-4015-b004-9d688405a3e8")
 			(effects
 				(font
 					(size 1 1)
@@ -7601,7 +7819,7 @@
 		(property "Value" "LED_Red"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "38be13f2-58f8-4133-99bc-0d44069ef910")
+			(uuid "53ae5922-97b6-4e0f-bfed-59c4b74ddbb0")
 			(effects
 				(font
 					(size 1 1)
@@ -7613,7 +7831,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a627b1a5-679f-4408-97d7-a70421dda96f")
+			(uuid "454f6a0b-1234-46c1-a154-a59e30a4e4fe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7624,7 +7842,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "268bbf2a-0167-4a78-9976-d68b98e9b0bb")
+			(uuid "9c3fed6a-df70-4f52-8084-16c3ed29543e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7686,6 +7904,12 @@
 		(path "/3dd55a52-2dc2-4e74-94d8-e51e4e52015f")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7832,7 +8056,7 @@
 		(property "Reference" "D4"
 			(at -2.6 0.0625 180)
 			(layer "F.Fab")
-			(uuid "a04fd4c5-6df8-4bba-b7ce-4f20d95af4cd")
+			(uuid "5b6f6d8e-0fd6-4195-bb91-8e4d844b61e9")
 			(effects
 				(font
 					(size 1 1)
@@ -7843,7 +8067,7 @@
 		(property "Value" "LED_Red"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "e1e11c2a-8b56-4fe6-90c4-62620c105478")
+			(uuid "c4c0bc23-ed00-4077-97c8-d33cb78d7556")
 			(effects
 				(font
 					(size 1 1)
@@ -7855,7 +8079,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "de29edb5-bd77-46ed-9d3d-8995244d8b77")
+			(uuid "423b68e6-65ee-4882-86c0-ee43cdfe69ec")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7866,7 +8090,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "88bac494-ec1c-4bec-a49b-7755b2dc7036")
+			(uuid "323e918d-83ff-46e3-b57c-8dc840f11b58")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7928,6 +8152,12 @@
 		(path "/86b5a2c6-e38a-4e39-8ad2-118d8abb1b54")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8074,7 +8304,7 @@
 		(property "Reference" "D5"
 			(at -2.5 0 180)
 			(layer "F.Fab")
-			(uuid "84c94f73-ae45-465e-8a7e-d6f2f116f973")
+			(uuid "d9708e57-0d01-4029-bbce-91b99a8c2985")
 			(effects
 				(font
 					(size 1 1)
@@ -8085,7 +8315,7 @@
 		(property "Value" "LED_Red"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "6c681ca7-6f6d-423c-bcca-5d453f41ace0")
+			(uuid "883b31c8-d88d-4d28-ac7a-8412f5acc8f1")
 			(effects
 				(font
 					(size 1 1)
@@ -8097,7 +8327,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c0db88e0-a6b5-4799-85b4-c8a6c18ae151")
+			(uuid "d07f924a-525d-4fdf-9878-fc74ca2476a2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8108,7 +8338,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "26fe8119-d0b0-460e-be78-7874868133ea")
+			(uuid "259a7e45-ab4f-4fd3-a433-7fff2bcb848f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8170,6 +8400,12 @@
 		(path "/a170450d-d760-46ae-bc6b-f1fb977db5ce")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8316,7 +8552,7 @@
 		(property "Reference" "R5"
 			(at -2.70325 0 0)
 			(layer "F.SilkS")
-			(uuid "263167bf-7821-4082-b28e-add20aaa5e45")
+			(uuid "37db769d-8012-4551-8104-8f65b9dca724")
 			(effects
 				(font
 					(size 1 1)
@@ -8327,7 +8563,7 @@
 		(property "Value" "2.7k"
 			(at 0 1.65 270)
 			(layer "F.Fab")
-			(uuid "0cd9db8f-828f-4228-876d-18dcb1afa500")
+			(uuid "e2b4ebc9-41a2-441a-b43d-e5a29eae126c")
 			(effects
 				(font
 					(size 1 1)
@@ -8339,7 +8575,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "658c3efa-9b7c-4c67-9e65-31dfac8ec609")
+			(uuid "c9214e37-d57b-4625-8c44-397074119a51")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8350,7 +8586,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ee7bcf0e-77ec-41b1-bccd-c06e566d4b1e")
+			(uuid "bcb4b7ea-fbe5-4011-9e02-dde9492f809f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8399,6 +8635,12 @@
 		(path "/27ff7f8e-c015-4ef5-85f5-b6b5de4ae74e")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8494,7 +8736,7 @@
 		(property "Reference" "D6"
 			(at -0.126999 -1.905 90)
 			(layer "F.SilkS")
-			(uuid "93a36415-6a6c-4289-add6-f8894475602c")
+			(uuid "b66cb1f9-a252-4cb6-b18c-2472b6d144da")
 			(effects
 				(font
 					(size 1 1)
@@ -8505,7 +8747,7 @@
 		(property "Value" "SMF6.0A"
 			(at 0 2.1 90)
 			(layer "F.Fab")
-			(uuid "3d65e3d1-55d5-495e-aac7-861ba8d4bd95")
+			(uuid "62d106d8-7bcd-4ec1-a762-4b5272fa34a3")
 			(effects
 				(font
 					(size 1 1)
@@ -8518,7 +8760,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "448a0c50-e02e-4ab6-af8e-e2e1154b620d")
+			(uuid "4b6e08fc-d6eb-42f6-87ff-9ec810127d82")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8531,7 +8773,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "549c7287-82a4-4583-b9b6-f4f3abcde6e2")
+			(uuid "2b8bdd85-b6df-491f-82f8-0e4bb9054a68")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8582,6 +8824,12 @@
 		(path "/955e0b11-9ac2-4d01-8111-ef12e36d3010")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8817,7 +9065,7 @@
 		(property "Reference" "H3"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
-			(uuid "6e84c98b-909a-49a1-a110-097a15bd7249")
+			(uuid "db12c575-afd4-418b-bd81-4da6d7a59260")
 			(effects
 				(font
 					(size 1 1)
@@ -8828,7 +9076,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.15 0)
 			(layer "F.Fab")
-			(uuid "ae9fd3e1-df17-4d81-a146-609d542ec84c")
+			(uuid "af3022c6-88d7-4c8d-88e0-9e2e439b3c18")
 			(effects
 				(font
 					(size 1 1)
@@ -8840,7 +9088,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bf5d0c49-9fb1-4e49-b6e8-c822d6d72114")
+			(uuid "f3e42bee-2aca-472d-9c61-9b34f893ef6f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8851,7 +9099,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "79972bbf-a3f1-47c8-8a59-ee732fb95f98")
+			(uuid "814d3cf5-df5a-4c78-ad94-649a32fc9b87")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8874,6 +9122,12 @@
 		(path "/e5e204d1-b906-4598-9eb2-3a4b5ad47eb0")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -8927,7 +9181,7 @@
 		(property "Reference" "Q3"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
-			(uuid "314be22b-210e-4fc3-a19b-1c43b3e04b5e")
+			(uuid "8e5ce81a-90db-48f0-95a1-ef8a9a7ea2c7")
 			(effects
 				(font
 					(size 1 1)
@@ -8938,7 +9192,7 @@
 		(property "Value" "IRLML0030"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(uuid "acdc9fd3-0890-41e5-a8ac-b83fa226d5f5")
+			(uuid "26bcf1d5-3cc8-4b3b-9d77-cd7fc465886d")
 			(effects
 				(font
 					(size 1 1)
@@ -8950,7 +9204,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4f01a65a-8dc9-4ee7-bdc4-3663edb9aeb1")
+			(uuid "6f082ede-e0b6-4af6-95d1-87da070894c1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8961,7 +9215,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1bc5c03b-7e06-4ba9-9059-5b56b2c4e8ae")
+			(uuid "b7e9699a-75ac-48da-847b-e1eafef2de38")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9010,6 +9264,12 @@
 		(path "/54fc44df-e170-47dd-8e60-6b3bb426e237")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9329,7 +9589,7 @@
 		(property "Reference" "R2"
 			(at 2.3125 0 0)
 			(layer "F.SilkS")
-			(uuid "040dbf55-a8ed-45bb-91d4-0478abcb32a9")
+			(uuid "3056c84e-02f8-431b-a7c0-cac89c110734")
 			(effects
 				(font
 					(size 1 1)
@@ -9340,7 +9600,7 @@
 		(property "Value" "5.9k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "34ad1fb9-7405-49ab-b5f1-2530e4e414c1")
+			(uuid "69b9da00-7035-4281-bf14-2e8b6bdc6b85")
 			(effects
 				(font
 					(size 1 1)
@@ -9352,7 +9612,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "351fc560-7f61-4e1f-8d99-b84a8301dbe8")
+			(uuid "1739e81d-e31a-46d5-b288-38de128a102c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9363,7 +9623,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a3a335df-23ee-4508-abc1-de7142b28419")
+			(uuid "527d2ceb-3f2b-41f3-ba46-0ddfc252a649")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9412,6 +9672,12 @@
 		(path "/b75dba68-9b15-496c-a1ec-e2d2aada0cda")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9507,7 +9773,7 @@
 		(property "Reference" "C8"
 			(at -1.5 2.32619 90)
 			(layer "F.SilkS")
-			(uuid "51b25256-8a8e-4f6c-ac38-2c7fb0bbf07a")
+			(uuid "020a41ef-283d-4327-b7aa-c06bb14787bf")
 			(effects
 				(font
 					(size 1 1)
@@ -9518,7 +9784,7 @@
 		(property "Value" "4.7u"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "43dd500f-12b6-4b96-995b-3fd41527c6b8")
+			(uuid "a021caa5-e28e-4153-82c9-068c976b8a6e")
 			(effects
 				(font
 					(size 1 1)
@@ -9530,7 +9796,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ca811a5b-e452-4204-9bf5-1e721b4380d7")
+			(uuid "73514d19-726a-4b25-91f8-fdb967994927")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9541,7 +9807,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e6073545-3177-4571-b23a-9c4fe29bf20a")
+			(uuid "7c57b649-f1ee-4e1f-947f-3a80fccaa44e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9590,6 +9856,12 @@
 		(path "/f3d5e990-fa3a-4e2e-a8a7-de9af8839651")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9734,7 +10006,7 @@
 		(property "Reference" "C1"
 			(at -2.5 0 180)
 			(layer "F.SilkS")
-			(uuid "5ff6877a-effc-456f-bd0e-d1ca7116d3c3")
+			(uuid "ad109970-20b4-49ff-9874-3e2cdb1528e2")
 			(effects
 				(font
 					(size 1 1)
@@ -9745,7 +10017,7 @@
 		(property "Value" "4.7n"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "eaf815eb-3ea5-427e-99f2-1fee91609f43")
+			(uuid "2662e156-5f1f-408e-a828-91e91dc7d028")
 			(effects
 				(font
 					(size 1 1)
@@ -9757,7 +10029,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d03f3da0-2e85-4b2c-af40-aa03ea4a057a")
+			(uuid "b317b1f0-3405-4495-b407-bada84247232")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9768,7 +10040,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0a493d92-7044-4c6d-a000-eeb0afc4e635")
+			(uuid "afac48a0-055c-4091-bfb6-fe5d7c6b3334")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9817,6 +10089,12 @@
 		(path "/d52ef048-91f6-435a-9734-0e6b96172b73")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9912,7 +10190,7 @@
 		(property "Reference" "D7"
 			(at 3.476191 0 90)
 			(layer "F.SilkS")
-			(uuid "ca45092b-f693-49f5-b4a3-038ae27357b0")
+			(uuid "94da9b23-95e4-4315-8be8-ef2b21204e0f")
 			(effects
 				(font
 					(size 1 1)
@@ -9923,7 +10201,7 @@
 		(property "Value" "SMF5.0CA"
 			(at 0 2.1 -90)
 			(layer "F.Fab")
-			(uuid "8742c259-1981-4dd7-8848-3d25c7ca8df7")
+			(uuid "0a06f35d-ce18-42ab-85cc-a144833da7d3")
 			(effects
 				(font
 					(size 1 1)
@@ -9936,7 +10214,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44a815f9-82e2-41c5-99d9-2e0e538f28ed")
+			(uuid "766a1b31-2bb7-46c2-a32c-68745331f515")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9949,7 +10227,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "04791b58-09df-46b4-b41d-3c0b962daaa7")
+			(uuid "53725833-02af-48aa-b698-a9cde5a1fbf9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10000,6 +10278,12 @@
 		(path "/d21af0b3-e7ec-4f7f-81b7-6f50df7b2ca5")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10235,7 +10519,7 @@
 		(property "Reference" "TP2"
 			(at 2.6 0.01 90)
 			(layer "F.SilkS")
-			(uuid "cdbae4b6-e6f9-474f-b6f7-ba8a602ac25f")
+			(uuid "2d7670db-ec45-4ac4-90c3-193676f9f6bf")
 			(effects
 				(font
 					(size 1 1)
@@ -10246,7 +10530,7 @@
 		(property "Value" "DAC"
 			(at 0 2.25 0)
 			(layer "F.Fab")
-			(uuid "13a4be41-7acf-4186-96bb-01429b16650c")
+			(uuid "3a0f029a-8276-435c-9fe1-8e65c356d8d5")
 			(effects
 				(font
 					(size 1 1)
@@ -10259,7 +10543,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "29fb1b6e-19f1-4bd4-9f12-d5cc11f6b78d")
+			(uuid "86508df0-8b41-4561-a1d4-dff5f9679fd0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10272,7 +10556,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "13e899fe-4a7f-498a-aef4-4b40d7fe1bf4")
+			(uuid "f0ecfe07-719a-4399-b39a-bf0fdf611259")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10284,6 +10568,12 @@
 		(path "/39de12d1-ace0-48a2-9166-a1a784320fad")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -10341,7 +10631,7 @@
 		(property "Reference" "C13"
 			(at 0 2.212381 0)
 			(layer "F.SilkS")
-			(uuid "20c5fa5d-74d0-473b-adf3-e35493f171b7")
+			(uuid "e4f7e21d-f7f9-4e25-be14-318c47ef347e")
 			(effects
 				(font
 					(size 1 1)
@@ -10352,7 +10642,7 @@
 		(property "Value" "100n"
 			(at 0 1.16 -90)
 			(layer "F.Fab")
-			(uuid "69d8f25a-6e34-4d2b-9b87-aee395fbcfef")
+			(uuid "d552f1c3-a6ce-4798-9f20-cf5523d3fdd0")
 			(effects
 				(font
 					(size 1 1)
@@ -10364,7 +10654,7 @@
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "535a414b-d205-4a31-9a0f-2d5e3d00d177")
+			(uuid "de9cdb7e-6e51-4eda-ab36-60c6d1b2d1f2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10375,7 +10665,7 @@
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "78e15125-e334-410e-8df1-d19426394d1a")
+			(uuid "3af74400-5516-4723-9a31-d0da910bec58")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10424,6 +10714,12 @@
 		(path "/6585a515-be8a-45be-a52f-15090920be75")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10519,7 +10815,7 @@
 		(property "Reference" "U1"
 			(at 0 -5.88 0)
 			(layer "F.SilkS")
-			(uuid "5d88003c-ccf1-4161-a63f-a1b77aecee43")
+			(uuid "fde9c098-992c-406a-b214-b7088565198d")
 			(effects
 				(font
 					(size 1 1)
@@ -10530,7 +10826,7 @@
 		(property "Value" "STM32C031K6Tx"
 			(at 0 5.88 0)
 			(layer "F.Fab")
-			(uuid "37f60ae0-c984-4a26-8b93-c24346c04dfe")
+			(uuid "7db243d7-6174-4644-bdab-1d885055cf5e")
 			(effects
 				(font
 					(size 1 1)
@@ -10542,7 +10838,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "395fe3c1-d9a7-406e-833a-71ec8e018034")
+			(uuid "39ac1674-c9f5-4a9a-a819-409a4c0c9ef1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10553,7 +10849,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d70f1706-8916-4bf6-88c3-423ad631d362")
+			(uuid "1b42851a-c9dc-4d6d-967f-c586d1fb3009")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10602,6 +10898,15 @@
 		(path "/3a9a5820-4463-4fc1-ab29-e2bcac5ae211")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "6" "20" "2" "3" "15" "16" "17" "27" "28" "29" "30" "31" "32" "1"
+					"4" "5" "7" "8" "9" "10" "11" "12" "13" "14" "18" "19" "21" "22" "23"
+					"24" "25" "26"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11261,7 +11566,7 @@
 		(property "Reference" "R18"
 			(at 0 -1.65 -90)
 			(layer "F.SilkS")
-			(uuid "c4b80597-f7a4-42c8-b795-7f12a894dae2")
+			(uuid "accc8418-8345-4b5d-b491-bd19bc478117")
 			(effects
 				(font
 					(size 1 1)
@@ -11272,7 +11577,7 @@
 		(property "Value" "330"
 			(at 0 1.65 -90)
 			(layer "F.Fab")
-			(uuid "359ae275-09e5-4e04-b46c-296a7ea5dbcc")
+			(uuid "e4fefd0f-46fb-4d4b-876c-2980b1a52955")
 			(effects
 				(font
 					(size 1 1)
@@ -11284,7 +11589,7 @@
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "03eb99a5-219c-425b-9781-bb538b53d74f")
+			(uuid "85ac8053-f56e-400d-8cc7-609d0d5fee06")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11295,7 +11600,7 @@
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a486d2e8-9bd0-4a5a-ae2e-96879000e05a")
+			(uuid "509051df-122e-4b5f-af4f-01223675a285")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11344,6 +11649,12 @@
 		(path "/d72c3647-3b65-4cb1-91e5-504b5e13cb16")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11439,7 +11750,7 @@
 		(property "Reference" "C5"
 			(at -2.45 -0.35 0)
 			(layer "F.Fab")
-			(uuid "55ba272c-a099-49d0-8c14-2d96b2699861")
+			(uuid "cb1cfdd4-b6fc-41d7-81c6-40c645f9fcd3")
 			(effects
 				(font
 					(size 1 1)
@@ -11450,7 +11761,7 @@
 		(property "Value" "100n"
 			(at 0 1.68 -90)
 			(layer "F.Fab")
-			(uuid "7e376c0c-ab86-4365-8472-a1409156d3fb")
+			(uuid "d8f00ee3-66cb-428c-a366-a7b2767a4f30")
 			(effects
 				(font
 					(size 1 1)
@@ -11462,7 +11773,7 @@
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c8b07791-093b-4848-855c-5aa06fcd8c81")
+			(uuid "7516ba4d-81de-47bd-865c-afbaab6a779c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11473,7 +11784,7 @@
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "31609857-d55f-48ce-9af5-dbcc825f95a6")
+			(uuid "fb3d7a5b-7403-4a76-8e60-23c0c3a2c187")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11522,6 +11833,12 @@
 		(path "/9d3cdad3-072f-4f9d-93f7-82cdc2abbe69")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11617,7 +11934,7 @@
 		(property "Reference" "J1"
 			(at 3.385 13.087143 0)
 			(layer "F.SilkS")
-			(uuid "156b2af0-18ca-4cdf-abb0-987b22c76051")
+			(uuid "6ec00784-bfd8-48fe-9fbb-cbcd2f1c9246")
 			(effects
 				(font
 					(size 1 1)
@@ -11628,7 +11945,7 @@
 		(property "Value" "Conn_01x05"
 			(at 4.385 12.43 90)
 			(layer "F.Fab")
-			(uuid "65e5a565-7e9b-463a-8e6e-d91d85f56b78")
+			(uuid "3da85c0f-f487-4b83-b672-5cd9dd47c923")
 			(effects
 				(font
 					(size 1 1)
@@ -11640,7 +11957,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "49efa217-bdff-4b81-a951-bd4117e25b4e")
+			(uuid "c55abb89-4043-4361-8d84-c5ee60950f81")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11651,7 +11968,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4ab63802-4084-4df7-88f9-1929c02165b8")
+			(uuid "82a352df-3697-4ba5-a3f8-d8095b564643")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11700,6 +12017,12 @@
 		(path "/e94ecb31-2a84-49d1-b672-791988aa52fa")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12453,7 +12776,7 @@
 		(property "Reference" "R6"
 			(at 2.8 0 0)
 			(layer "F.SilkS")
-			(uuid "47b15166-727c-49fa-b574-34b8dd552b39")
+			(uuid "21fb5b96-30ee-4878-ba8c-919bb8405367")
 			(effects
 				(font
 					(size 1 1)
@@ -12464,7 +12787,7 @@
 		(property "Value" "1k"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "02142cdc-8cd5-49c9-bf52-c93cf06055b6")
+			(uuid "6f0ba517-8670-4dd1-8058-9ad7e5f586c4")
 			(effects
 				(font
 					(size 1 1)
@@ -12476,7 +12799,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d6e5fd51-eebf-471d-920d-9f7df169634c")
+			(uuid "3642edb6-6b1a-4984-84a8-000cca06dbed")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12487,7 +12810,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f7c18417-43f4-4de0-9fed-e83f012af5d2")
+			(uuid "de54fbc0-f384-45be-82b4-91399b9ec519")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12536,6 +12859,12 @@
 		(path "/bae67264-6918-4813-a11e-cf7289afb8f7")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12631,7 +12960,7 @@
 		(property "Reference" "R1"
 			(at -2.5125 0 180)
 			(layer "F.SilkS")
-			(uuid "915c355f-2666-4de5-9eb2-9b8382f61e80")
+			(uuid "02d63fe9-156d-4eeb-b877-cd2986e484af")
 			(effects
 				(font
 					(size 1 1)
@@ -12642,7 +12971,7 @@
 		(property "Value" "560"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "c29f9b0b-6137-41aa-98dc-0153cb447dcf")
+			(uuid "c79230bf-52fd-458a-a336-2ef77f99c40d")
 			(effects
 				(font
 					(size 1 1)
@@ -12654,7 +12983,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "85659a7d-1344-4045-8c0b-cbbbd3196dbd")
+			(uuid "6232bcba-ca04-4bd3-b7af-d49600674775")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12665,7 +12994,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a86cd5fe-125f-402f-928a-0962f97cab44")
+			(uuid "3c471c03-6b39-4473-98b9-46f2716e9520")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12714,6 +13043,12 @@
 		(path "/3072a9b0-9b74-4906-81ce-2788b9b8833b")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12809,7 +13144,7 @@
 		(property "Reference" "R3"
 			(at 2.5 0 180)
 			(layer "F.SilkS")
-			(uuid "1724cd0d-90d0-48a8-8cd1-794c5084626f")
+			(uuid "281c77cb-77b5-4d22-bf3c-3dcd474a7c77")
 			(effects
 				(font
 					(size 1 1)
@@ -12820,7 +13155,7 @@
 		(property "Value" "6.8k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "355c443b-afb0-42aa-bf40-380c2a41a095")
+			(uuid "7cc4a56c-4592-4766-bcf6-6d2cbb30e1d6")
 			(effects
 				(font
 					(size 1 1)
@@ -12832,7 +13167,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "32cfebda-7c50-471a-ba2b-8e718d97772e")
+			(uuid "61e27bea-3a52-4177-b7e4-c154a392507e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12843,7 +13178,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "58ae4be5-ce6e-481c-ae51-c3256b402aac")
+			(uuid "bd8cb2fa-2f11-443b-8099-633516bea2b5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12892,6 +13227,12 @@
 		(path "/a3de4e8e-712e-4fa8-bf39-49905d0dc518")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12987,7 +13328,7 @@
 		(property "Reference" "H4"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
-			(uuid "c959d6d1-0f9a-4e87-9cd5-64a2b88ece05")
+			(uuid "6d632033-703e-49ca-8a1e-3d9bbee285a9")
 			(effects
 				(font
 					(size 1 1)
@@ -12998,7 +13339,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.15 0)
 			(layer "F.Fab")
-			(uuid "ef473c58-3744-4e34-a8eb-3cbab6265398")
+			(uuid "a06aede7-7ac4-4f51-88f6-7bcf503040da")
 			(effects
 				(font
 					(size 1 1)
@@ -13010,7 +13351,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5a7acc8c-d53a-4e33-b610-dc58060ac07a")
+			(uuid "203e6f4c-da36-45d6-bfbc-596c7ba01866")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13021,7 +13362,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a7a91924-60ee-4d60-a6e6-e0fb6eaa99ee")
+			(uuid "2edb3773-ec00-4269-b760-e772b136e0ab")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13044,6 +13385,12 @@
 		(path "/404b0920-3202-43c8-92c8-313755477ce9")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -13097,7 +13444,7 @@
 		(property "Reference" "C11"
 			(at 0 1.8 0)
 			(layer "F.SilkS")
-			(uuid "af5053ed-cebf-4012-b990-4f4bc5a1780f")
+			(uuid "ced3aeed-3087-4bda-ae9b-9f4ee03b8b1b")
 			(effects
 				(font
 					(size 1 1)
@@ -13108,7 +13455,7 @@
 		(property "Value" "100n"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "83a928eb-7cc6-4f41-94db-21f9351f53bc")
+			(uuid "b9ad8f32-1188-434b-8bfb-45b6082446c7")
 			(effects
 				(font
 					(size 1 1)
@@ -13120,7 +13467,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4082ee4b-dc97-4bb5-9ecd-42ec1c6f72a7")
+			(uuid "4c8e6798-4806-43e6-ab76-2b0f6f048a0d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13131,7 +13478,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f4a7ac7b-8364-4039-bdfd-b25dc8776726")
+			(uuid "a3de41e0-a76f-49b1-94ea-63fbe2fb3e98")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13180,6 +13527,12 @@
 		(path "/5f88a9a5-183d-4e60-9c0d-25522305b6d9")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13275,7 +13628,7 @@
 		(property "Reference" "J2"
 			(at 0 -5.645 0)
 			(layer "F.SilkS")
-			(uuid "9c044014-6474-4a94-aaa0-a94ae0da5c60")
+			(uuid "6abd0cda-ddea-4d91-afdf-2decfca55857")
 			(effects
 				(font
 					(size 1 1)
@@ -13286,7 +13639,7 @@
 		(property "Value" "TYPE-C-31-M-12"
 			(at 0 5.1 0)
 			(layer "F.Fab")
-			(uuid "3c9180b8-f6c7-4d86-98ae-09e670a50117")
+			(uuid "089b5525-5fca-40c6-b63a-347658acf9c2")
 			(effects
 				(font
 					(size 1 1)
@@ -13299,7 +13652,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d2dd50c6-a212-42ee-8356-08cbbd660505")
+			(uuid "c6badaec-eba9-428c-a2c1-81809fdf071a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13312,7 +13665,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0b618d32-6a27-4ad3-ac5a-7a562bf391a2")
+			(uuid "fad8aaa3-2bcc-46ab-8d7b-0999e7744bd3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13363,6 +13716,14 @@
 		(path "/17a1dd3a-2eb9-48c2-93aa-0b612ac8ffe1")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
+					"A6" "B6" "A8" "B8"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13750,7 +14111,7 @@
 		(property "Reference" "R12"
 			(at -3.2875 -0.1 0)
 			(layer "F.SilkS")
-			(uuid "d9fc598a-4535-477f-b932-d1472127c4b9")
+			(uuid "b974c152-193c-4322-905c-9225f084c9de")
 			(effects
 				(font
 					(size 1 1)
@@ -13761,7 +14122,7 @@
 		(property "Value" "1k"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "35c69c2c-25a4-4dc4-aa35-328947455c8b")
+			(uuid "878d01f1-d2ae-4a34-89a7-a1b4e356f9a3")
 			(effects
 				(font
 					(size 1 1)
@@ -13773,7 +14134,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0994504b-7a71-4b47-bcca-a0a611975063")
+			(uuid "0cba9346-a443-4dce-941f-e78737486da3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13784,7 +14145,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "719d3286-e813-4c5c-8d34-9e4f65f68993")
+			(uuid "24586bcb-0557-4b90-9841-4d7c9e3d99f0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13833,6 +14194,12 @@
 		(path "/fc83a0c3-e5d1-401b-a21f-899c033bc4ba")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13928,7 +14295,7 @@
 		(property "Reference" "R16"
 			(at 0 1.97325 90)
 			(layer "F.SilkS")
-			(uuid "ffb01be9-1e7b-4e30-bbed-b3efd0489be6")
+			(uuid "67e12eb3-af4d-49ee-8ddc-9da07a7dce4e")
 			(effects
 				(font
 					(size 1 1)
@@ -13939,7 +14306,7 @@
 		(property "Value" "100k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "8496d049-9759-4a47-8405-83a8036e03e8")
+			(uuid "b5850aab-b4dd-4e53-b647-308e97458c82")
 			(effects
 				(font
 					(size 1 1)
@@ -13951,7 +14318,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa70af01-4ff4-4315-8dbc-ab6e8e4a1a10")
+			(uuid "3537172b-e101-40ee-aca6-a35c6e220235")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13962,7 +14329,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7b58ccf8-6817-4540-8de1-c29df49b5d22")
+			(uuid "b4a7f257-6565-4871-bef7-400417d620c9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14011,6 +14378,12 @@
 		(path "/940b548f-7c97-4d05-808b-54f5f46def89")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14106,7 +14479,7 @@
 		(property "Reference" "U2"
 			(at -4.475 0.005 180)
 			(layer "F.SilkS")
-			(uuid "a9c97b24-813b-48bc-b2f9-18a8fb697651")
+			(uuid "db6c62a3-0e1b-43d3-88b1-a3fe3cd06bcb")
 			(effects
 				(font
 					(size 1 1)
@@ -14117,7 +14490,7 @@
 		(property "Value" "MCP4901"
 			(at 0 3.4 90)
 			(layer "F.Fab")
-			(uuid "a9be02e4-1f91-4db1-b3a1-fd8b0b415f90")
+			(uuid "90000e8c-2279-4af8-8ee7-71f19e8f0d9a")
 			(effects
 				(font
 					(size 1 1)
@@ -14129,7 +14502,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f055c241-f91d-4ff5-abb6-3cf521b21790")
+			(uuid "4d90e82b-d01b-47a4-9679-d8e2f1709e44")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14140,7 +14513,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "be4cf710-c293-430e-94cf-9dac6e0ea440")
+			(uuid "7fb92fd8-7457-45a9-b104-bd8a11eda5d2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14189,6 +14562,12 @@
 		(path "/e8f4f129-d18d-4fb0-ae2b-9647fde91401")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "5" "2" "3" "4" "1" "7" "6" "8")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14508,7 +14887,7 @@
 		(property "Reference" "R14"
 			(at -3.3125 0 0)
 			(layer "F.SilkS")
-			(uuid "d9c636b4-6acf-4d52-a77a-7e619d15b53f")
+			(uuid "2df7c729-afec-4274-a8c3-bf277db77e28")
 			(effects
 				(font
 					(size 1 1)
@@ -14519,7 +14898,7 @@
 		(property "Value" "1k"
 			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "b848f40d-094f-4879-aa08-bd4819b359a5")
+			(uuid "9b5995af-560e-44e3-8920-a3899d4977a6")
 			(effects
 				(font
 					(size 1 1)
@@ -14531,7 +14910,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bb339f8d-2313-4b15-a83a-4caa363e428e")
+			(uuid "a87c876d-6bdf-4178-8e26-debc8cb6671c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14542,7 +14921,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cf913e78-4323-42fc-bd0d-6cde4eda0282")
+			(uuid "d103f519-7b23-4d58-99bd-6af79793ce09")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14591,6 +14970,12 @@
 		(path "/cb53dfa3-1a90-4c85-9b75-ec541dfed3ee")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14686,7 +15071,7 @@
 		(property "Reference" "C7"
 			(at 0 -1.85 0)
 			(layer "F.SilkS")
-			(uuid "120c0fa3-4a7c-4116-84af-0ae7dc5bb2f0")
+			(uuid "fec14980-8ce4-41ea-aa77-f6c544b31913")
 			(effects
 				(font
 					(size 1 1)
@@ -14697,7 +15082,7 @@
 		(property "Value" "10u"
 			(at 0 1.85 0)
 			(layer "F.Fab")
-			(uuid "851445c4-f9ae-406c-aaf5-2fb59e1f4654")
+			(uuid "49602fbf-5423-473e-8474-a9ca0066b419")
 			(effects
 				(font
 					(size 1 1)
@@ -14709,7 +15094,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4a6bd1b3-ab40-40ab-8a02-d8f93e6d350b")
+			(uuid "88467f74-0fe3-4275-a92d-d3557fb6ab41")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14720,7 +15105,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9a542491-e108-4a22-b577-242a5c4c1318")
+			(uuid "d6ce30de-8960-4f98-be64-cb11077a2c7a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14769,6 +15154,12 @@
 		(path "/a96df4ce-552d-48fb-a1c6-dd099001e676")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14864,7 +15255,7 @@
 		(property "Reference" "R9"
 			(at -2.70325 0 0)
 			(layer "F.SilkS")
-			(uuid "24c5eb88-b311-4cda-b210-6b0dfea9014e")
+			(uuid "eb8f7188-ed20-48c6-beed-55b5a8daf92d")
 			(effects
 				(font
 					(size 1 1)
@@ -14875,7 +15266,7 @@
 		(property "Value" "1M"
 			(at 0 1.65 90)
 			(layer "F.Fab")
-			(uuid "c253e9a7-a762-42d7-9a27-d311c4468a17")
+			(uuid "f88e77ee-3f8d-4f71-a22c-6cecc4b89a99")
 			(effects
 				(font
 					(size 1 1)
@@ -14887,7 +15278,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c00c9f30-e3dd-4fe3-8d2a-c6714146a59f")
+			(uuid "12e65724-ed44-4df3-b80a-4f3326485242")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14898,7 +15289,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "53852dd4-e1d8-4ced-9acf-ddc7b3313f6d")
+			(uuid "cde3f0f9-3ba6-4c08-a0e4-369c7543d10b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14947,6 +15338,12 @@
 		(path "/8a37cd8b-0e70-4291-a96f-c2b8575ef5bb")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15042,7 +15439,7 @@
 		(property "Reference" "R17"
 			(at 0 1.97325 0)
 			(layer "F.SilkS")
-			(uuid "391b6d53-1d69-48fa-842e-33394c5dd7d9")
+			(uuid "3c25f62d-c08c-43d9-bb98-b6d735aea953")
 			(effects
 				(font
 					(size 1 1)
@@ -15053,7 +15450,7 @@
 		(property "Value" "100k"
 			(at 0 1.65 180)
 			(layer "F.Fab")
-			(uuid "991e04e6-5f51-4ef8-b7ef-8abe78760c5d")
+			(uuid "b7fc8848-0c98-4bff-b4cb-ba6c22a11783")
 			(effects
 				(font
 					(size 1 1)
@@ -15065,7 +15462,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6ee1f9da-84ae-48a0-99d1-75cbfbf408a9")
+			(uuid "2b60c6ed-37cc-4fef-a054-49e2d288b348")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15076,7 +15473,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7b3c39f1-8f6f-4222-8f70-13f5989d4e23")
+			(uuid "19959bd4-dddd-4c5d-bf27-e10131ed6843")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15125,6 +15522,12 @@
 		(path "/b439540d-e47b-46cc-9e2b-4cde96f9612b")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
