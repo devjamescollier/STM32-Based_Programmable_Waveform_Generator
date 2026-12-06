@@ -996,7 +996,7 @@
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW3"
 			(at 3.25 -2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "6442c9df-2775-45a5-b2f1-074c7dcced53")
 			(effects
 				(font
@@ -1071,12 +1071,6 @@
 		(path "/c47e7457-06c1-4b56-978c-b3d9dc6b61a6")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2989,7 +2983,7 @@
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW1"
 			(at 2.6 -2.2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "1bdca8fd-70dd-4e04-a5f4-c7e722360764")
 			(effects
 				(font
@@ -3064,12 +3058,6 @@
 		(path "/3e74ae09-b65d-40ba-98cf-140be44aa978")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3525,7 +3513,7 @@
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW2"
 			(at 3.25 -2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "279ab71d-1743-46b5-913a-bb1b43304862")
 			(effects
 				(font
@@ -3600,12 +3588,6 @@
 		(path "/ecad2d63-9fdf-4cad-b338-ab16812d3149")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4262,7 +4244,7 @@
 		(tags "LED")
 		(property "Reference" "D2"
 			(at -2.7375 0.45 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "d7e926e6-e3cd-45d9-be87-fe20196f3bef")
 			(effects
 				(font
@@ -4359,12 +4341,6 @@
 		(path "/0d4144f0-a1eb-4607-a1b2-a4301607382f")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6844,7 +6820,7 @@
 		(tags "LED")
 		(property "Reference" "D1"
 			(at -2.7375 0 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "62b4841e-93c6-4e7b-8bb0-58d460aace9d")
 			(effects
 				(font
@@ -6941,12 +6917,6 @@
 		(path "/feeaae97-aea5-4792-ad45-ba6b06832fdc")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7555,7 +7525,7 @@
 		(tags "LED")
 		(property "Reference" "D3"
 			(at -0.0375 -1.9 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "0d82cf9f-8876-4f55-92ea-87a6a5865169")
 			(effects
 				(font
@@ -7652,12 +7622,6 @@
 		(path "/3dd55a52-2dc2-4e74-94d8-e51e4e52015f")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7803,7 +7767,7 @@
 		(tags "LED")
 		(property "Reference" "D4"
 			(at -2.6 0.0625 180)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "a04fd4c5-6df8-4bba-b7ce-4f20d95af4cd")
 			(effects
 				(font
@@ -7900,12 +7864,6 @@
 		(path "/86b5a2c6-e38a-4e39-8ad2-118d8abb1b54")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8051,7 +8009,7 @@
 		(tags "LED")
 		(property "Reference" "D5"
 			(at -2.5 0 180)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "84c94f73-ae45-465e-8a7e-d6f2f116f973")
 			(effects
 				(font
@@ -8148,12 +8106,6 @@
 		(path "/a170450d-d760-46ae-bc6b-f1fb977db5ce")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11562,7 +11514,7 @@
 		(tags "Through hole angled pin header THT 1x05 2.54mm single row")
 		(property "Reference" "J1"
 			(at 2.25 -2.69 180)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "156b2af0-18ca-4cdf-abb0-987b22c76051")
 			(effects
 				(font
@@ -11646,12 +11598,6 @@
 		(path "/e94ecb31-2a84-49d1-b672-791988aa52fa")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15221,6 +15167,294 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "e7e07aa2-3d51-43be-9960-4ff4ff0775a0")
+	)
+	(gr_text "1"
+		(at 168.94 83.7 0)
+		(layer "F.SilkS")
+		(uuid "f89c443a-93d6-4bae-ae9e-d3369a88572c")
+		(effects
+			(font
+				(size 1 0.8)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "RST"
+		(at 171.04 85.95 0)
+		(layer "F.SilkS")
+		(uuid "d92beb61-78de-4dd2-b8ea-cdbfa0d9908d")
+		(effects
+			(font
+				(size 1 0.8)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 173.58 85.45 0)
+		(layer "F.SilkS")
+		(uuid "4651cf2a-8f43-413d-85e8-ddf9d82e591a")
+		(effects
+			(font
+				(size 1 0.8)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "CLK"
+		(at 176.12 85.45 0)
+		(layer "F.SilkS")
+		(uuid "01d942a4-a54f-482c-8a86-b3b8297c2f1b")
+		(effects
+			(font
+				(size 1 0.8)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "DIO"
+		(at 178.66 85.45 0)
+		(layer "F.SilkS")
+		(uuid "4ee7194a-6596-45c6-b859-d97dcdda40d1")
+		(effects
+			(font
+				(size 1 0.8)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "3V3"
+		(at 182.95 83.7 90)
+		(layer "F.SilkS")
+		(uuid "93cd098d-9244-44a7-af49-74f1e4196b77")
+		(effects
+			(font
+				(size 1 0.8)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 133.95 83.65 0)
+		(layer "F.SilkS")
+		(uuid "ab84e61f-6381-4214-87bf-83b5c3e2feb4")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "DAC"
+		(at 138.95 83.65 0)
+		(layer "F.SilkS")
+		(uuid "ccaadeca-a634-4bb5-b919-0c6d3d5c8a4a")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "SIN"
+		(at 144.15 83.65 0)
+		(layer "F.SilkS")
+		(uuid "a3f70d76-b7b4-434f-80c7-78f25f32a45e")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "SQR"
+		(at 149.45 83.65 0)
+		(layer "F.SilkS")
+		(uuid "f3a8888b-13d3-432f-9ded-1f469d72e891")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "AMP"
+		(at 153.94 122.17 0)
+		(layer "F.SilkS")
+		(uuid "676ed447-b253-426d-b8d2-dda0b9d2a1a5")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "Rev B 2026-12"
+		(at 163 81.5 0)
+		(layer "F.SilkS")
+		(uuid "9795dd10-df70-48dd-9eaf-40fd18b8b28a")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "SIN"
+		(at 167.61 102.7 0)
+		(layer "F.SilkS")
+		(uuid "cbee10ee-afb2-4bed-bcc1-40d8664dfab1")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "SQR"
+		(at 167.61 111.3 0)
+		(layer "F.SilkS")
+		(uuid "5b210626-a3c1-439d-80f2-7f62306bf2a4")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "RESET"
+		(at 171.25 90.4 0)
+		(layer "F.SilkS")
+		(uuid "464de723-504f-44a4-a0f0-ac4b781f2718")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "MODE"
+		(at 171.95 124.65 0)
+		(layer "F.SilkS")
+		(uuid "226a39b4-f902-4a01-9507-43af547dd20c")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "WAVE"
+		(at 173.3 104.7 0)
+		(layer "F.SilkS")
+		(uuid "04097804-9d4d-4343-a336-6251203a9b9c")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "5V USB"
+		(at 133.25 122.9 90)
+		(layer "F.SilkS")
+		(uuid "148b11a0-377e-4465-8457-b9ce970af1af")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "FREQ"
+		(at 156.15 123.34 90)
+		(layer "F.SilkS")
+		(uuid "4963e92f-d7b7-487f-8a9d-7ffe65a5f5fe")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "TRI"
+		(at 170.4 105.5 90)
+		(layer "F.SilkS")
+		(uuid "1e7be631-6cbc-48bd-baa0-ee9260503ca9")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "ADJ"
+		(at 174.65 124.85 90)
+		(layer "F.SilkS")
+		(uuid "2ed0a1aa-42dc-4b60-8336-62508e3c9296")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "≥10kΩ"
+		(at 182.35 105.3 90)
+		(layer "F.SilkS")
+		(uuid "96b62cde-0c2a-4b2a-b2b7-6e254bee7bfd")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 182.6 97.7 90)
+		(layer "F.SilkS")
+		(uuid "dafc0d24-3997-4955-b7e7-1af3e3fd5034")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "OUT"
+		(at 182.6 100.7 90)
+		(layer "F.SilkS")
+		(uuid "6781e675-c5a3-438f-ac25-18553a0d2255")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
 	)
 	(gr_text "By James Collier"
 		(at 155.35 89.15 0)

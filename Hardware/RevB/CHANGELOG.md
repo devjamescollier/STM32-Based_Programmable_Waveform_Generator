@@ -398,3 +398,16 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 - 52 silkscreen warnings after Phase 4 (from the denser Rev B placement). 16 reference designators moved automatically to the nearest spot clear of pads (+0.15), holes, silkscreen graphics, other designators and the edge: C6, C8, C9, C10, C13, C14, D7, F1, R5, R8, R9, R16, R17, R21, RV1, U5.
 - **5 designators with no clear spot moved to F.Fab** (shown in assembly drawings, not printed): C5, C12, R7, R22 (dense analog/power area) and H1 (mounting hole). Setting KiCad 10 field visibility through `kipy` had no effect, so a layer move was used.
 - Verify: DRC → **0 silkscreen warnings** (apart from the 9 accepted J1 `silk_edge_clearance` exclusions); 0 errors, 0 unconnected, parity 0.
+
+### HW-19 (silkscreen labels) and HW-20 (identification) (`tools/ipc_labels.py`, `phase4/silk_top.png`)
+- 24 F.Silkscreen labels, **1.0 mm high, 0.15 mm stroke** (HW-20 minimums), each placed automatically at the nearest spot clear of pads, holes, silkscreen, component bodies (F.Fab) and the edge (0.5 mm):
+  - LEDs **SIN / TRI / SQR** (D1–D3), **AMP / FREQ** (D4 / D5);
+  - J1 **RST GND CLK DIO 3V3** plus a pin-**1** mark (0.8 mm-wide glyphs to fit the 2.54 mm pitch; height stays 1.0 mm);
+  - J3 **OUT / GND** and **≥10kΩ** (G1-A);
+  - **WAVE** (SW1), **RESET** (SW2), **MODE** (SW3), **ADJ** (RV1), **5V USB** (J2);
+  - **GND DAC SIN SQR** (TP1–TP4, whose names were only on F.Fab);
+  - **Rev B 2026-12**.
+- The author and "FIGHT ON!" texts are kept, unmoved (no collisions).
+- Designators of D1–D5, J1 and SW1–SW3 moved to F.Fab, because the functional labels replace them on silk; all designators remain in the assembly/fab output. AMP was nudged 0.3 mm to clear U4's outline.
+- HW-21 fiducials (optional): **not added**. JLCPCB does not require them for this board and there is little free space.
+- Verify: DRC → **0 silkscreen warnings**, 0 errors, 0 unconnected, parity 0 (`phase4/drc_after_labels.json`). The silk render was inspected visually.
