@@ -160,3 +160,11 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Script `tools/patch_sch_hw22.py`, run with Eeschema closed; git is the backup. Diff limited to: title block `rev "A"→"B"`, `date "2026-07-25"→"2026-12-05"` (company "James Collier" unchanged); LCSC C27204 + MPN TLV2372IDR added to U5 units B and C.
 - Audit after the patch: only TP1–TP4 (not assembled) and J2 (HW-13 next) lack LCSC/MPN/Datasheet. ERC 0.
 - **[HUMAN, later]:** open the schematic in Eeschema once and save, so KiCad normalises the hand/MCP-written formatting.
+
+### HW-13: USB-C receptacle (G3-C, user-approved part)
+- J2: **Korean Hroparts TYPE-C-31-M-12**, LCSC **C165948** (16-pin, 4 through-hole shell legs + 2 NPTH locating pegs, Extended, snapshot stock 367 975), approved by the user before placement. Symbol `Connector:USB_C_Receptacle_USB2.0_16P` (mirrored), footprint `Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12` (pad names match symbol pins 1:1; courtyard 10.6 × 9.4 mm).
+- R21, R22 **5.1 kΩ** 1 % 0805, CC1/CC2 → GND, LCSC **C27834** (UNI-ROYAL 0805W8F5101T5E, **Basic**, stock 2 881 590).
+- Nets: A4/A9/B4/B9 → `VBUS` (+ F1.2, D6.K); A1/A12/B1/B12 + SH → GND; A5 → R21.1, B5 → R22.1; D+/D−/SBU (A6, A7, B6, B7, A8, B8) no-connect.
+- **PWR_FLAG #FLG02 added on GND** (at the J2 shield pin). Justification: the old micro-B symbol's GND pin was a power-output type that drove GND for ERC. The USB-C symbol's pins are passive, so without a flag ERC reports `power_pin_not_driven` on GND. GND is physically supplied by the USB connector.
+- Schematic layout (user-approved scripted, cosmetic): the SWD HEADER block was shifted +22.86 mm into empty space and the USB MODULE border enlarged (`tools/patch_sch_hw13_layout.py`). On first run the script mis-anchored (the MCP had written `sheet_instances` with space indentation), appending the 6 border segments after the file's root. Caught visually and moved inside the root; script fixed. F1 and D6 moved into the USB box's right column; the three Rev A no-connect flags were reused by aligning J2's D−/D−/D+ pins onto them (there is no MCP tool to delete no-connect flags).
+- Verify: ERC **0**. Netlist: R21.2 = GND, R22.2 = GND (Appendix F, G3-C); VBUS = {J2 VBUS ×4, F1.2, D6.K}; J2.SH = GND; F1.1 = +5V. The old micro-B pins 1–5 are gone as expected.
