@@ -450,7 +450,7 @@ static void UserInterface_Process(void)
 
     if (pot_picked_up &&
         ((previous_adc == 0xFFFFU) ||
-         (((adc > previous_adc) ? (adc - previous_adc) : (previous_adc - adc)) >= ADC_CHANGE_THRESHOLD)))
+         (((adc > previous_adc) ? (uint32_t)(adc - previous_adc) : (uint32_t)(previous_adc - adc)) >= ADC_CHANGE_THRESHOLD)))
     {
       previous_adc = adc;
       if (control_mode == CONTROL_AMPLITUDE)
