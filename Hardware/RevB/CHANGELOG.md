@@ -50,3 +50,12 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Part: LCSC **C149504** (UNI-ROYAL 0805W8F1003T5E, 100 kΩ 1 % 0805, **Basic**, snapshot stock 3 671 721).
 - Placed in the signal block beside Q3/Q4, connected by global labels `PB5`/`PB9` and power symbols on the pins (no new wires).
 - Verify: ERC 0. Netlist: R16.1 = PB5, R16.2 = GND, R17.1 = PB9, R17.2 = +3.3V. Matches Appendix F.
+
+### HW-05: SW1/SW3 networks (wetting current, debounce)
+- R11, R5: 10 kΩ → **2.7 kΩ** 1 % 0805, LCSC **C17530** (UNI-ROYAL 0805W8F2701T5E, Basic, stock 1 784 736).
+- C3, C9: 100 nF → **330 nF** X7R 50 V 0805, LCSC **C1740** (Fenghua 0805B334K500NT, *Preferred* (no extended fee), stock 117 377).
+- New R18, R19 **330 Ω** 1 % 0805, LCSC **C17630** (UNI-ROYAL 0805W8F3300T5E, Basic, stock 1 874 003), in series between each node and its switch.
+- New nets `SW1_RAW` {SW1.2, R18.2} and `SW3_RAW` {SW3.2, R19.2} (local labels; KiCad names `/SW1_RAW`, `/SW3_RAW`). PA9 = {U1.19, R11, C3, R18.1}; PA8 = {U1.18, R5, C9, R19.1}.
+- Schematic layout: each switch→node stub was replaced by R18/R19 placed horizontally. Node wires were split at the tap point so every T is a three-endpoint junction. Fields of SW1, SW3 and C9 (the C9 overlap existed in Rev A) were moved for legibility.
+- Recomputed (internal pull-up 40 kΩ in parallel → 2.53 kΩ effective): contact current **1.15 mA**, pressed level **0.381 V**, release τ **0.83 ms**, re-closure τ **0.109 ms**. Matches the plan.
+- Verify: ERC 0; netlist diff exactly as Appendix F (SW1 and SW3 no longer on PA9/PA8).
