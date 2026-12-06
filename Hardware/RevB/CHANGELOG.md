@@ -345,3 +345,12 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 - Result: **`U5B_INV` = 9.2 mm, all F.Cu, 0 vias** (Rev A: 7.9 mm on B.Cu; before this step ≈ 18 mm incl. 7.9 mm B.Cu). The plan's ≤ 5 mm is **not fully met**: ~1.8 mm goes to R8 and ~5 mm to C14, which sits next to R7 because C12/U2 occupy the space below. Recorded as a deviation; the node is now short, top-only, and away from SPI/B.Cu.
 - No +5V or SPI1_SCK changes were needed (no extra vias).
 - Verify: checker clean; DRC 0 non-zone errors, unconnected 2 (GND via pairs for refill), parity 0 (`phase4/drc_after_u5.json`).
+
+### HW-16 item 4: SPI1_SCK (`phase4/plan_sck.json`)
+- The middle section now runs on **F.Cu** along y 103.25 (x 141.0 → 148.4) through the strip freed by moving R7/C14/R8. B.Cu remains only for two hops: U2 → past the +3.3V run and +5V drop (≈ 6.2 mm), and under PB9/PB5 into the U1 pin-27 pocket (≈ 5.4 mm). Pin 27 is boxed in by PB5 (NW) and SWCLK (E), as in Rev A.
+- **SCK on B.Cu: 19.0 mm → 11.6 mm.** No B.Cu passes under U5, R1–R4, C1, Q3/Q4 or R7/R8/C14. The plan's "one hop ≤ 5 mm" is **not fully met** (two hops); deviation recorded.
+- Verify: checker clean; DRC 0 non-zone errors, parity 0.
+
+### HW-14: U5 pin-4 GND via (`phase4/plan_u5gnd.json`)
+- New GND via at (133.1, 93.3), **0.9 mm** from U5 pin 4 (Rev A via (134.0, 90.75) was 2.55 mm away; kept as extra GND).
+- Via-to-via, U5 pin 4 (133.1, 93.3) → C11 GND (143.7, 98.75): 11.9 mm, which exceeds the ≤ 6 mm target. The pins are on opposite corners of U5, and C11 sits east of the +5V pin with its GND via 1.1 mm from pad 2. The straight B.Cu return line between them passes *below* the SIN/TRI B.Cu segment at x 139.85 (y 89.95–95.45), so that segment does not cut it. The segment stays (it hops SIN/TRI under the U5A−/U5B+ F.Cu traces) and is stitched both sides in the pour step.
