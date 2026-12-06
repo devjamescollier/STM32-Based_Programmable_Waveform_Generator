@@ -469,3 +469,34 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 ### VER-05: documentation exports (`Docs/Images/`)
 - Schematic PDF + PNG, PCB layout image (F/B Cu + silk + outline), 3D render (top), Rev B position file (`Manufacturing/Assembly/…-RevB-all-pos.csv`). The README's existing image names were refreshed in place.
 - 3D render note: J2 (HRO TYPE-C-31-M-12) and RV1 (PTV09A) show no body; their STEP files are not in KiCad 10's bundled 3D library. Render only; no effect on fabrication.
+
+## Phase 7: firmware (`Software/firmware/`)
+
+Ground-up rewrite as a CMake project; the Rev A `Software/main.c` is left untouched for reference.
+FW-01…FW-11 are implemented in one new `main.c`/`stm32c0xx_it.c`, so they are committed together (deviation from one-fix-per-commit; mapping below).
+
+### FW-00: buildable project
+- Vendored STM32CubeC0 HAL (stm32c0xx-hal-driver 50844c4), CMSIS device C0 (dba6cf8: header, `system_stm32c0xx.c`, gcc `startup_stm32c031xx.s`), CMSIS core (1f0cb46). See `Drivers/VERSIONS.md`; licences kept.
+- `CMakeLists.txt` + `cmake/arm-none-eabi.cmake`, linker script `STM32C031K6TX_FLASH.ld` (32 KB / 12 KB, symbols match ST startup), `stm32c0xx_hal_conf.h` from the template with unused modules disabled.
+- Pin map per plan §6 FW-00. SPI1 AF numbers (PA7 MOSI, PB3 SCK = AF0) taken from ST's STM32_open_pin_data (`STM32C031K(4-6)Tx`, GPIO IP `STM32C0xx_453_gpio_v1_0`).
+- App sources build with `-Wall -Wextra -Werror`.
+
+### FW-01…FW-11 (function → fix)
+| Fix | Where | What |
+|---|---|---|
+| FW-01 | `SystemClock_Config` | HSI48 ÷1 = 48 MHz, HCLK/PCLK ÷1, `FLASH_LATENCY_1`. Flash latency is set **before** `HAL_RCC_OscConfig` (STM32CubeC0 v1.3.1 release-note HardFault limitation). No PLL / voltage scaling. |
+| FW-02 | `TimerClock_Hz` | PCLK1 at run time, ×2 if the APB prescaler ≠ 1. No TIM14. |
+| FW-03 | `MX_SPI1_Init` | ÷4 = 12 MHz, 16-bit, mode 0,0, `__HAL_SPI_ENABLE` once. |
+| FW-04 | `TIM16_IRQHandler`, `SampleTimer_Start` | Plan ISR verbatim (register only), NVIC priority 0, ARPE. `tools/check_isr.sh` = source + disassembly check. |
+| FW-05 | `GeneratorFrequency_Update` | No accumulator/counter reset; `ARR = ticks − 1` (preloaded); increment from actual `clk/ticks`, set in a critical section. **Addition:** square uses a power-of-two samples/cycle with an exact increment 2³²/n, so edges never jitter by one sample (a 2-sample/cycle DDS with an inexact increment drops half-periods, e.g. 7 kHz). Square frequency error ≤ 0.041 % (tick rounding), modelled 1 Hz–20 kHz; sine/triangle exact to the DDS resolution. |
+| FW-06 | `Button_Pressed` | Plan state machine (5 ms press / 30 ms release), polled; PA8/PA9 inputs with pull-up, no EXTI. |
+| FW-07 | `UserInterface_Process`, `AdcForCurrentValue` | Pickup: ±64 counts or sign change of `adc − target`; mode LED blinks at 4 Hz until pickup; `previous_adc = 0xFFFF` on mode change removed. |
+| FW-08 | `DAC_MAX_AMPLITUDE` | 124 (codes 4…252); pot scaled to it. G1-B would be 116 (not used, G1 = A). |
+| FW-09 | `MAX_*_FREQUENCY_HZ` | 20 kHz for all waveforms, 1 Hz minimum. |
+| FW-10 | — | No USART2, T_NRST EXTI or LD3; nothing touches PA2, PA3, PF2 or PA14. |
+| FW-11 | `MX_GPIO_Init`, `main`, `OutputRouting_Update` | ODR written before pins become outputs: PB0 high, PB9 high, PB5 low, LEDs off (no blanket reset). Start order: DAC mid-scale → routing → LEDs → TIM16. Make-before-break mute switching. |
+
+### Firmware verify
+- `arm-none-eabi-gcc` is **not installed** on this machine, so the real build, flash/RAM figures and the disassembly ISR check are pending.
+- Pre-check done: clang `--target=thumbv6m-none-eabi -mcpu=cortex-m0plus -Wall -Wextra -Wconversion -fsyntax-only` against the vendored headers: **0 diagnostics** in `main.c`, `stm32c0xx_it.c`, `stm32c0xx_hal_msp.c` (a stub `math.h` stood in for newlib). Vendored ST files: 3 warnings (`hal_flash_ex.c` 1, `hal_pwr.c` 2), unmodified upstream code.
+- `tools/check_isr.sh`: PASS (source); object check SKIP until built.
