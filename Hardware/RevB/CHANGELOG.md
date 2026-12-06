@@ -579,3 +579,12 @@ Tools: `tools/gnd_path.py` (rasterised 0.05 mm shortest GND copper path on one l
 - Verify: ERC **0**. Netlist: C15.1 = +5V, C15.2 = GND (the only pin changes). `check_appendix_f.py` (C15 registered as a user-requested addition): **63 explained / 0 unexplained / 0 missing**.
 - **F8 incident (HW-24), 2026-12-06:** KiCad held a stale in-memory schematic (loaded 2026-12-05 23:15; IPC kept reporting a schematic document open after the editor window was closed). The first F8 therefore saw no C15. On the KiCad restart, that stale copy was written over the file at 14:01:56, removing only C15/#PWR056/#PWR057. Recovery with KiCad fully closed (no process, no lock files): schematic restored from `aa9fcff`; ERC 0, C15 on +5V/GND, Appendix F 63/0/0. **Lesson: the schematic is edited on disk only with KiCad fully quit (no `.kicad_sch.lck`), not just the Schematic Editor window closed.**
 - That F8 also applied the optional HW-18 "Update unit metadata" (the `(units …)` blocks are back on all 65 footprints) and regenerated footprint field UUIDs. No geometry, net or footprint changes (diff-checked). Committed on its own.
+- **Placement (user decision: swap C7 and C15).** No spot near U4 met "C15 pads ≤ 2 mm from pins 3 and 1": U4's pins face north, and pin 2's +3.3V trace runs up between pin 3 and pin 1 into C7 (1206), which filled the space above the pins. The J2/U4 courtyard gap west of pin 3 is 0.73 mm, the band north of U4 is 0.45 mm, and the only free 0805-sized spot was a 3.6 × 3.1 mm pocket east of C7.
+  - **C7 → 0805** (`Capacitor_SMD:C_0805_2012Metric`, LCSC **C15850**, Samsung CL21A106KAYNNNE, 10 µF 25 V X5R, **Basic**, the same part as C6), moved into the east pocket between U4 pins 2 and 1. +3.3V nominal ceramic is unchanged at 20.3 µF (HW-01 rule respected).
+  - **C15** goes in C7's old place, directly above U4 pin 3.
+  - Schematic: C7's footprint, LCSC, MPN and datasheet fields only. ERC 0; Appendix F 63/0/0; links complete.
+  - Layout plan `phase4/plan_hw24_c15_c7.json`, clearance- and courtyard-checked clean before any change:
+    - C15 (146.7, 116.2) 0°: +5V pad → U4.3, straight down; GND pad → new via (147.65, 114.95).
+    - C7 (151.0, 116.4) 0°: +3.3V pad ← U4.2 (up, then east); GND pad → U4.1, plus a via (152.25, 117.55).
+    - The x 145.0 +3.3V feed to C5/U1 is cut at y 114.9 → via → **4.3 mm B.Cu hop** → via on U4.2's trace (148.7, 117.0).
+    - Removed: old C7 +3.3V jog, old C7.2 GND run and its via (150.95, 116.0).

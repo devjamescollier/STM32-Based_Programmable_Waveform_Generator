@@ -17032,7 +17032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 74.6252 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -17043,7 +17043,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178540106887168"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424"
 			(at 73.66 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -17065,7 +17065,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C9807"
+		(property "LCSC" "C15850"
 			(at 73.66 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -17076,7 +17076,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KAHNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 73.66 110.49 0)
 			(hide yes)
 			(show_name no)
