@@ -168,3 +168,8 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - **PWR_FLAG #FLG02 added on GND** (at the J2 shield pin). Justification: the old micro-B symbol's GND pin was a power-output type that drove GND for ERC. The USB-C symbol's pins are passive, so without a flag ERC reports `power_pin_not_driven` on GND. GND is physically supplied by the USB connector.
 - Schematic layout (user-approved scripted, cosmetic): the SWD HEADER block was shifted +22.86 mm into empty space and the USB MODULE border enlarged (`tools/patch_sch_hw13_layout.py`). On first run the script mis-anchored (the MCP had written `sheet_instances` with space indentation), appending the 6 border segments after the file's root. Caught visually and moved inside the root; script fixed. F1 and D6 moved into the USB box's right column; the three Rev A no-connect flags were reused by aligning J2's D−/D−/D+ pins onto them (there is no MCP tool to delete no-connect flags).
 - Verify: ERC **0**. Netlist: R21.2 = GND, R22.2 = GND (Appendix F, G3-C); VBUS = {J2 VBUS ×4, F1.2, D6.K}; J2.SH = GND; F1.1 = +5V. The old micro-B pins 1–5 are gone as expected.
+
+### Phase 2 exit (schematic)
+- ERC: **0 errors, 0 warnings** (`phase2/erc.json`).
+- Netlist diff vs baseline: `phase2/netdiff.txt`. `tools/check_appendix_f.py`: **61 changes, all explained** by Appendix F / G3-C / designator renames; **0 unexplained, 0 missing** (`phase2/appendix_f_check.txt`).
+- HW-22 open item: TP1–TP4 have no LCSC/MPN/Datasheet; they are not assembled and are excluded from BOM/CPL in VER-02/03.
