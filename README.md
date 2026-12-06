@@ -107,23 +107,41 @@ Details, including the controls and the power-on state, are in [`Software/firmwa
 
 ## Manufacturing
 
-Production files are provided in the [`Manufacturing`](Manufacturing/) directory:
+Rev B production files are in the [`Manufacturing`](Manufacturing/) directory:
 
 | File | Purpose |
 | ---- | ------- |
-| [`JLCPCB/Waveform_Generator_Gerbers.zip`](Manufacturing/JLCPCB/Waveform_Generator_Gerbers.zip) | Gerber and drill archive, ready to upload to JLCPCB |
-| [`JLCPCB/Waveform_Generator_JLCPCB_BOM.csv`](Manufacturing/JLCPCB/Waveform_Generator_JLCPCB_BOM.csv) | Bill of materials with LCSC part numbers (JLCPCB format) |
-| [`JLCPCB/Waveform_Generator_JLCPCB_CPL.csv`](Manufacturing/JLCPCB/Waveform_Generator_JLCPCB_CPL.csv) | Component placement list (JLCPCB format) |
-| [`Gerbers`](Manufacturing/Gerbers/) | Individual Gerber (copper, mask, silkscreen, paste, outline) and Excellon drill files |
-| [`Assembly/STM32-Based_Programmable_Waveform_Generator-all-pos.csv`](Manufacturing/Assembly/STM32-Based_Programmable_Waveform_Generator-all-pos.csv) | KiCad component position file (generic pick-and-place) |
+| [`JLCPCB/Waveform_Generator_RevB_Gerbers.zip`](Manufacturing/JLCPCB/Waveform_Generator_RevB_Gerbers.zip) | Gerber and drill archive (PTH + NPTH), ready to upload to JLCPCB |
+| [`JLCPCB/Waveform_Generator_RevB_JLCPCB_BOM.csv`](Manufacturing/JLCPCB/Waveform_Generator_RevB_JLCPCB_BOM.csv) | Bill of materials with LCSC part numbers (JLCPCB format) |
+| [`JLCPCB/Waveform_Generator_RevB_JLCPCB_CPL.csv`](Manufacturing/JLCPCB/Waveform_Generator_RevB_JLCPCB_CPL.csv) | Component placement list (JLCPCB format) |
+| [`Gerbers`](Manufacturing/Gerbers/) | Individual Rev B Gerber and Excellon drill files |
+| [`Assembly/STM32-Based_Programmable_Waveform_Generator-RevB-all-pos.csv`](Manufacturing/Assembly/STM32-Based_Programmable_Waveform_Generator-RevB-all-pos.csv) | KiCad component position file (generic pick-and-place) |
+
+The Rev A files (`Waveform_Generator_Gerbers.zip`, `Waveform_Generator_JLCPCB_BOM.csv`, `Waveform_Generator_JLCPCB_CPL.csv` and `Assembly/…-all-pos.csv`) are kept for reference. **Do not order from them.**
 
 ### Ordering from JLCPCB
 
-1. Upload `Waveform_Generator_Gerbers.zip` (2-layer, 52 mm × 48 mm).
-2. Enable PCB Assembly, then upload `Waveform_Generator_JLCPCB_BOM.csv` and `Waveform_Generator_JLCPCB_CPL.csv`.
-3. Check component rotation and polarity in the JLCPCB placement preview, especially U1, U2, U4, U5, Q3, Q4, D1–D5, and the tantalum capacitors C7 and C8.
+1. Upload `Waveform_Generator_RevB_Gerbers.zip` (2-layer, 62 mm × 48 mm).
+2. Enable PCB Assembly (top side), then upload `Waveform_Generator_RevB_JLCPCB_BOM.csv` and `Waveform_Generator_RevB_JLCPCB_CPL.csv`.
+3. In the placement preview, check rotation and polarity for every part below before paying:
 
-> **Note:** At the time of writing, U1 (STM32C031K6T6, LCSC C5456169) and J2 (Amphenol 10104110-0001LF, LCSC C2931352) are stocked by LCSC but not held in JLCPCB's assembly inventory. Pre-order them into your JLCPCB parts library before placing the assembly order. TP1–TP4 are bare test pads and are not assembled.
+| Part | Check |
+| ---- | ----- |
+| U1 STM32C031 (LQFP-32) | Pin-1 dot matches the silk pin-1 mark |
+| U2 MCP4901, U5 TLV2372 (SOIC-8) | Pin-1 chamfer/dot matches the silk |
+| U4 LDL1117S33R (SOT-223) | Tab over the large pad |
+| Q3, Q4 (SOT-23) | Single pin (drain) on the side with one pad |
+| D1–D5 LEDs | Cathode mark matches the silk |
+| D6 SMF6.0A (unidirectional TVS) | Cathode band toward the VBUS side |
+| D7 SMF5.0CA | Bidirectional: either way round is electrically fine |
+| C8 tantalum | Band (+) toward the + mark (+5V) |
+| J2 USB-C | Opening faces the board edge; shell legs in their slots |
+| RV1 PTV09A | Shaft toward the board edge |
+| F1 polyfuse | Not polarized; check it sits on its pads |
+
+> **Pre-order:** U1 (STM32C031K6T6, LCSC C5456169) was not in JLCPCB's assembly stock in the 2026-10-27 catalog snapshot. Pre-order it into your JLCPCB parts library before ordering, and recheck live stock for all Extended parts (RV1 had low stock).
+>
+> **Through-hole parts:** J1 (SWD header), J3 (output), SW1–SW3 and RV1 are through-hole. Choose JLCPCB's THT assembly option or hand-solder them. J2 (USB-C) is SMT with through-hole shell legs. TP1–TP4 are bare test pads and are not assembled. H1–H4 are non-plated holes.
 
 Verify all fabrication outputs against the KiCad design before ordering.
 
