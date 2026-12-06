@@ -284,3 +284,10 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 - DRC found Rev A's J1-pin-5 +3.3V feed (x 182.25) running through RV1's new mounting-tab pads (a pre-existing copper conflict the plan checker does not see). Rerouted: x 182.25 down to y 112.7 → west to x 177.0 (above the tabs, 0.3 mm from them) → down to the +3.3V rail at y 125.15.
 - RV1.3 (GND, THT) connects to the B.Cu GND pour directly; the extra F.Cu GND jog and the old RV1 GND via were removed.
 - Verify: checker clean; the RV1-tab shorts are gone (`phase4/drc_after_hw05_hw12.json`).
+
+### HW-06 (PCB) and HW-10 (PCB): R20 relocation, D7 orientation (one board save; logged together)
+- **R20**: Phase 3 position (171.3, 88.6) sat on the Rev A SYS_SWDIO trace (y 89.95), and there was no F.Cu path to PF2 or +3.3V without crossing SWCLK/SWDIO. Moved to the new right margin **(184.0, 90.6) 90°** (courtyard clear).
+  - R20.2 taps the J1 +3.3V vertical (x 182.25) with a 1.75 mm stub.
+  - R20.1 reaches SW2's right pin-2 pad (PF2, THT) through a **3.5 mm B.Cu hop** under the +3.3V trace (via at (184.0, 93.3)). ≤ 5 mm; justified: the +3.3V vertical separates R20 from SW2 on F.Cu.
+- **D7**: rotated 90° → −90°, so pad 2 (OUT) lies on the existing OUT trace (y 99.71) and pad 1 (GND) faces R9's GND trace; the GND jog joins it at x 174.
+- Verify: checker clean; DRC lists no R20/D7 errors or unconnected items; parity 0.
