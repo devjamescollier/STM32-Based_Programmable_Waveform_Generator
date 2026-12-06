@@ -255,3 +255,10 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - The MCP created them with `in_bom yes` / `in_pos_files yes`; **[HUMAN]** set "Exclude from BOM" and "Exclude from position files" in Eeschema during the next F8 step.
 - Verify: ERC 0; no new nets; `check_appendix_f.py` 61 explained / 0 unexplained.
 - Also noted: the IPC outline edit changed the Edge.Cuts stroke type `default` → `solid` (visually identical on Edge.Cuts).
+
+### Phase 3 end: H1–H4 via F8 and placement (2026-12-05)
+- User: H1–H4 set to exclude from BOM and position files (verified in the schematic), then F8. The change list was only "add H1–H4" plus **"Update unit metadata"** on the 22 IPC-moved footprints. F8 restored the `(units …)` data the IPC moves had dropped (verified: 0 footprints without units). 3D models and J2's `pad_prop_mechanical` remain for the final library update.
+- H1–H4 placed over IPC at (129.95, 123.55), (129.95, 87.0), (155.5, 82.55), (184.95, 108.0); `placecheck.py`: no courtyard or edge problems. Saved by KiCad.
+- Verify (`phase3/drc_phase3_end.json`): links 65/65, **parity 0**. H-related DRC items: H3 `hole_clearance` vs B.Cu GND zone (stale fill; Phase 4 refill) and H1 reference silk over D6 (Phase 5 silk cleanup). Remaining violations are Phase 4 rework, as listed earlier.
+- Geometry snapshot for the final library-update check: `phase3/geom_phase3_end.json`.
+- **Phase 3 exit:** all footprints placed. The ratsnest covers the new and changed connections, plus Rev A copper that now sits under moved parts or carries re-assigned nets; this is cleared in Phase 4.
