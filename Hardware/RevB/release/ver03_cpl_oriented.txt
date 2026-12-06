@@ -1,0 +1,18 @@
+VER-03: oriented/polarised parts in the Rev B CPL (check each in the JLCPCB placement preview, VER-06)
+  U1   rot    0  (152.600000, -109.225000)  check: pin 1 dot / bevel
+  U2   rot   90  (135.995000, -106.775000)  check: pin 1 (DAC VDD side)
+  U4   rot  270  (148.700000, -122.000000)  check: SOT-223 tab = VOUT
+  U5   rot  270  (135.915000, -95.775000)  check: pin 1
+  Q3   rot  180  (149.537500, -90.625000)  check: SOT-23 pin 1 = gate
+  Q4   rot   90  (150.400000, -96.725000)  check: SOT-23 pin 1 = gate
+  D1   rot  180  (167.612500, -104.700000)  check: LED cathode
+  D2   rot  180  (167.650000, -107.000000)  check: LED cathode
+  D3   rot  180  (167.612500, -109.300000)  check: LED cathode
+  D4   rot   90  (153.637500, -119.425000)  check: LED cathode
+  D5   rot   90  (156.150000, -119.487500)  check: LED cathode
+  D6   rot   90  (131.000000, -117.000000)  check: TVS cathode band toward VBUS
+  D7   rot  270  (171.700000, -98.600000)  check: bidirectional (either way)
+  C8   rot  180  (134.700000, -115.950000)  check: tantalum + (pad 1) on +5V
+  J2   rot    0  (139.000000, -122.900000)  check: USB-C opening at board edge
+  RV1  rot    0  (174.900000, -122.350000)  check: THT pot, shaft
+  F1   rot  270  (142.300000, -115.000000)  check: non-polar

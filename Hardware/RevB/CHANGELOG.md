@@ -438,3 +438,21 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 
 ## Phase 5 exit
 - **DRC: 0 errors, 0 warnings, 0 unconnected, 0 schematic-parity issues**; only the 9 justified J1 `silk_edge_clearance` exclusions remain (`phase5/drc_phase5_exit.json`). No silk over pads; text ≥ 1.0 mm high, ≥ 0.15 mm stroke for all new labels.
+
+## Phase 6: release package
+
+### VER-01: ERC / DRC / parity / netlist (`release/`)
+- ERC **0** (`release/erc.json`). DRC **0 errors, 0 warnings, 0 unconnected, 0 schematic-parity issues**, zones refilled (`release/drc.json`). Only the 9 justified J1 `silk_edge_clearance` exclusions remain; the three Rev A exclusions are gone.
+- Netlist vs Rev A baseline: `check_appendix_f.py` → **61 changes, all explained by Appendix F** (+ G3-C connector swap, designator renames); **0 unexplained, 0 missing** (`release/ver01_appendix_f.txt`, `release/ver01_netdiff.txt`). H1–H4 add pinless components only.
+
+### VER-02: JLCPCB BOM (`Manufacturing/JLCPCB/Waveform_Generator_RevB_JLCPCB_BOM.csv`, check `release/ver02_bom_check.md`)
+- Generated from the schematic (all LCSC/MPN fields populated in HW-22). Columns `Comment,Designator,Footprint,LCSC Part #,Quantity`, grouped by LCSC + footprint (SW1–SW3 merged). TP1–TP4 and H1–H4 excluded (`in_bom no`).
+- **36 lines, 57 placements; 18 Extended lines** (Rev A: 25 lines, 10 Extended).
+- Every LCSC number matches its MPN and package in the catalog snapshot (2026-10-27).
+- **U1 C5456169 is not in the snapshot** (out of stock then): recheck live and pre-order (DOC-03). **RV1 C7262626 stock was 91.**
+- Parts cost at 10 boards (snapshot prices): Rev A ≈ USD 3.94 → Rev B ≈ USD 5.78 per board (+1.84, mostly the PTV09A pot), before U1 and JLCPCB setup/Extended fees.
+
+### VER-03: CPL (`Manufacturing/JLCPCB/Waveform_Generator_RevB_JLCPCB_CPL.csv`)
+- Columns `Designator,Mid X,Mid Y,Layer,Rotation`; **same convention as Rev A** (absolute KiCad coordinates, Y negated; C1 row identical to Rev A); rotations normalised to 0–359.
+- **57 rows; every BOM designator appears exactly once** (none missing, none extra). Oriented/polarised parts with their rotations for the VER-06 preview: `release/ver03_cpl_oriented.txt`.
+- Full position file also saved as `Manufacturing/Assembly/STM32-Based_Programmable_Waveform_Generator-RevB-all-pos.csv` (VER-05).
