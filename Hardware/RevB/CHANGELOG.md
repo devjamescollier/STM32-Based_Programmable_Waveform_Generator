@@ -155,3 +155,8 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Connections unchanged: pin 1 → +3.3V, wiper → PA0, pin 3 → GND.
 - **[HUMAN pending, before ordering] rotation direction:** the datasheet schematic has no CW marking and the front view does not number the terminals. The KiCad footprint also appears mirrored relative to the datasheet layout (which may be drawn as a bottom view). Check a physical PTV09A with a meter: shaft toward you, turn clockwise, and confirm that resistance 1→2 *decreases* (wiper moves toward pin 1 = +3.3V, so PA0 rises). If it increases, swap the RV1 pin-1/pin-3 nets in the schematic before fabrication (plan: do not invert in firmware).
 - Verify: ERC 0; netlist pins unchanged; field/footprint change only. PCB placement and courtyard check in Phase 3.
+
+### HW-22 (continued): title block and U5 unit fields, scripted edit (user-approved)
+- Script `tools/patch_sch_hw22.py`, run with Eeschema closed; git is the backup. Diff limited to: title block `rev "A"→"B"`, `date "2026-07-25"→"2026-12-05"` (company "James Collier" unchanged); LCSC C27204 + MPN TLV2372IDR added to U5 units B and C.
+- Audit after the patch: only TP1–TP4 (not assembled) and J2 (HW-13 next) lack LCSC/MPN/Datasheet. ERC 0.
+- **[HUMAN, later]:** open the schematic in Eeschema once and save, so KiCad normalises the hand/MCP-written formatting.
