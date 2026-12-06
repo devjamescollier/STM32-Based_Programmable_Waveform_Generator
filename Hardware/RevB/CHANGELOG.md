@@ -31,3 +31,10 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Files: `.kicad_sch`. PCB part (C7 re-footprint, HW-17 widening) follows in Phase 3/4.
 - Verify: ERC 0. Netlist diff shows field changes on U4/C7 only; U4.1 = GND, U4.2 = +3.3V, U4.3 = +5V unchanged.
 - **[HUMAN pending] datasheet check:** confirm ~14–20 µF effective ceramic on +3.3V lies in the LDL1117 stable region (ST datasheet, stability figures). If not, C7 → 4.7 µF.
+
+### HW-02: VBUS TVS D6
+- D6 added: symbol `Device:D_Zener` (K = pin 1, A = pin 2; KiCad's `Diode:SMF*` symbols use A1/A2 pin names, so they don't show polarity), footprint `Diode_SMD:D_SOD-123F` (pad 1 = cathode). Value `SMF6.0A` per user (VRWM 6 V, VBR 7.37 V, VC 10.3 V). LCSC **C123790** (MDD SMF6.0A, SOD-123FL, Extended, snapshot stock 116 792). Alternatives: C178260 (Jingdao), C207260 (Littelfuse).
+- K on the J2.1 → TH1 net, now labelled `VBUS` (KiCad net name `/VBUS`, local label). A → GND.
+- Verify: ERC 0. Netlist: D6.1 = /VBUS, D6.2 = GND, J2.1 and TH1.2 on /VBUS (renamed from `Net-(J2-VBUS)`).
+- Clamp margin: VC 10.3 V < LDL1117 20 V abs max and < TLV2372 16 V abs max (G1-A, so no AD8532 residual risk).
+- **Tool defect found and worked around:** the MCP `add/delete_schematic_wire` tools run a junction sync that counts only wire *endpoints*, so they delete any junction where a wire ends partway along another. This deleted the R9/output-line junction at (34.29, 44.45) (it was the only such junction on the sheet). ERC caught it (R9.1 unconnected). Fixed with MCP tools by splitting the output wire at that point, so the junction is recreated at a three-endpoint node. `check_sch.sh` (ERC + netlist diff) runs after every wire edit to catch any recurrence.

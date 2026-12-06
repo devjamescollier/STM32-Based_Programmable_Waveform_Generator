@@ -2504,7 +2504,6 @@
 						)
 					)
 				)
-				
 			)
 			(embedded_fonts no)
 		)
@@ -4392,6 +4391,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "WAVEFORM BUTTON"
 		(exclude_from_sim no)
@@ -4605,12 +4770,6 @@
 		(uuid "501cb04b-db2d-4a36-aee7-e2c788159414")
 	)
 	(junction
-		(at 34.29 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "510957d7-ebdf-441a-93f9-7a25dbe83103")
-	)
-	(junction
 		(at 73.66 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4688,7 +4847,6 @@
 		(color 0 0 0 0)
 		(uuid "c849b6c4-29cf-4ec6-afe7-d0435f95f96f")
 	)
-	
 	(junction
 		(at 19.05 186.69)
 		(diameter 0)
@@ -4752,10 +4910,15 @@
 		(uuid "87ed749e-e900-4390-9b81-9b8bca4ecd7d")
 	)
 	(wire
-        (pts (xy 88.9 118.11) (xy 91.44 118.11))
-        (stroke (width 0) (type default))
-        (uuid "b289fc36-ee0d-48a5-bc28-c45c32fe355e")
-    )
+		(pts
+			(xy 88.9 118.11) (xy 91.44 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b289fc36-ee0d-48a5-bc28-c45c32fe355e")
+	)
 	(no_connect
 		(at 210.82 124.46)
 		(uuid "c4768624-2d33-4c1c-83d4-300e05a69340")
@@ -5772,7 +5935,6 @@
 		)
 		(uuid "672d0c6d-46ee-4863-b1dd-c552b182f83e")
 	)
-	
 	(wire
 		(pts
 			(xy 113.03 71.12) (xy 114.3 71.12)
@@ -6432,16 +6594,6 @@
 			(type default)
 		)
 		(uuid "c0421839-000d-47da-9a62-3b3a5da47f1b")
-	)
-	(wire
-		(pts
-			(xy 27.94 44.45) (xy 36.83 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c079af96-72bc-42f9-b3af-c72814474b2f")
 	)
 	(bus
 		(pts
@@ -11562,12 +11714,24 @@
 				)
 			)
 		)
-    (property "LCSC" "C435835" (at 46.99 107.95 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MPN" "LDL1117S33R" (at 46.99 107.95 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C435835"
+			(at 46.99 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "LDL1117S33R"
+			(at 46.99 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "abfd380f-732b-406e-a22e-6f24b9c36ff0")
 		)
@@ -11577,7 +11741,6 @@
 		(pin "1"
 			(uuid "1e51445a-1d2d-4b81-847f-e53924d29749")
 		)
-		
 		(instances
 			(project "STM32-Based_Programmable_Waveform_Generator"
 				(path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
@@ -11939,7 +12102,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "1M"
 			(at 36.83 50.8 0)
@@ -11948,7 +12113,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 32.512 49.53 90)
@@ -13106,12 +13273,24 @@
 				)
 			)
 		)
-    (property "LCSC" "C9807" (at 73.66 110.49 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MPN" "CL31A106KAHNNNE" (at 73.66 110.49 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C9807"
+			(at 73.66 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL31A106KAHNNNE"
+			(at 73.66 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "31f223a6-5210-4c6a-bee6-2fd47fa777e3")
 		)
@@ -13365,7 +13544,6 @@
 	(symbol
 		(lib_id "Device:R")
 		(at 144.78 64.77 270)
-		
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15664,6 +15842,267 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 107.95 109.22 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "955e0b11-9ac2-4d01-8111-ef12e36d3010")
+		(property "Reference" "D6"
+			(at 105.41 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMF6.0A"
+			(at 110.49 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 107.95 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C123790.pdf"
+			(at 107.95 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 107.95 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C123790"
+			(at 107.95 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SMF6.0A"
+			(at 107.95 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "MDD Microdiode Semiconductor"
+			(at 107.95 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "247d1664-60d8-4c7a-994e-1f17146eb9c7")
+		)
+		(pin "2"
+			(uuid "23023276-0b99-4718-8a6c-916611c8b87e")
+		)
+		(instances
+			(project "STM32-Based_Programmable_Waveform_Generator"
+				(path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 107.95 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e50683d-5fef-4c86-bdbf-074bb05960c8")
+		(property "Reference" "#PWR042"
+			(at 107.95 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 107.95 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 107.95 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee8cc800-6993-42d0-ac8b-51db9ac2246a")
+		)
+		(instances
+			(project "STM32-Based_Programmable_Waveform_Generator"
+				(path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 107.95 105.41) (xy 107.95 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e454463-31b6-4284-884e-a6ab5ad1dcfa")
+	)
+	(wire
+		(pts
+			(xy 107.95 102.87) (xy 102.87 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "723b5fd9-5ffa-4bf8-8fab-18ed4f499478")
+	)
+	(junction
+		(at 91.44 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f504148a-9463-4511-a4a6-117ece16adb8")
+	)
+	(junction
+		(at 102.87 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b04dd2e4-e6fb-49f0-b9ae-51ecfaf99169")
+	)
+	(wire
+		(pts
+			(xy 107.95 113.03) (xy 107.95 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98b772ac-a789-43a4-8abf-531e0453d977")
+	)
+	(label "VBUS"
+		(at 104.14 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f12f4547-57f0-4281-bd8f-48e9ef7879ea")
+	)
+	(wire
+		(pts
+			(xy 27.94 44.45) (xy 34.29 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36ac37ea-2e8e-40ce-86b0-7fde82ccbda5")
+	)
+	(wire
+		(pts
+			(xy 34.29 44.45) (xy 36.83 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33044d6c-845c-4bd5-a214-a7790a581ab6")
+	)
+	(junction
+		(at 34.29 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e8d6e1b-e1c3-423b-9d13-26aaf189b9a4")
 	)
 	(sheet_instances
 		(path "/"

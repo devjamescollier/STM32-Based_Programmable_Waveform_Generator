@@ -12,10 +12,11 @@ import sys
 def parse(path):
     s = open(path, encoding="utf-8").read()
     pins = {}
-    for m in re.finditer(r'\(net\s+\(code "?\d+"?\)\s+\(name "([^"]*)"\)', s):
+    heads = list(re.finditer(r'\(net\s+\(code "?\d+"?\)\s+\(name "([^"]*)"\)', s))
+    for i, m in enumerate(heads):
         start = m.end()
-        nxt = s.find("(net ", start)
-        body = s[start: nxt if nxt != -1 else len(s)]
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(s)
+        body = s[start:end]
         for r, p in re.findall(r'\(node\s+\(ref "([^"]+)"\)\s+\(pin "([^"]+)"\)', body):
             pins.setdefault((r, p), set()).add(m.group(1))
     comps = {}
@@ -50,11 +51,11 @@ def main():
     print("== Component changes")
     for r in sorted(set(ca) | set(cb)):
         x, y = ca.get(r), cb.get(r)
-        if x is None:
+        if x is None and y is not None:
             print(f"  + {r}: {y.get('Value')} {y.get('Footprint')} LCSC={y.get('LCSC','')}")
         elif y is None:
             print(f"  - {r}")
-        else:
+        elif x is not None:
             d = {k: (x.get(k), y.get(k)) for k in set(x) | set(y) if x.get(k) != y.get(k)}
             if d:
                 print(f"  ~ {r}: " + "; ".join(f"{k}: {o!r}->{n!r}" for k, n_o in sorted(d.items()) for o, n in [n_o]))
