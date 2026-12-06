@@ -82,3 +82,10 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 | U5B swing | 0.048 V … 3.054 V (inside the TLV2372 rail-to-rail range on 5 V) |
 
 - Verify: ERC 0; value/field changes only.
+
+### HW-08: reconstruction filter C1 → 4.7 nF C0G
+- C1 2.2 nF → **4.7 nF C0G 50 V ±5 % 0805**, LCSC **C77063** (Murata GRM2165C1H472JA01D, Extended (no Basic 4.7 nF C0G 0805), stock 52 271). Footprint unchanged.
+- Recomputed (source R1 560 Ω ∥ load R3+R4 11.5 kΩ = 534 Ω; ZOH sinc included, 200 kS/s, 20 kHz tone):
+  - Rev A 2.2 nF: fc 135.5 kHz, image −23.4 dBc.
+  - Rev B 4.7 nF: fc **63.4 kHz**, loss at 20 kHz **−0.41 dB**, 180 kHz image **−28.2 dBc**.
+- Verify: ERC 0; value/field change only.
