@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "STM32-Based Programmable Function Generator PCB")
-		(date "2026-07-25")
-		(rev "A")
+		(date "2026-12-06")
+		(rev "B")
 		(company "James Collier")
 		(comment 1 "STM32-Based Waveform Generation and Control")
 		(comment 2 "USB-Powered with DAC-Controlled Analog Output")

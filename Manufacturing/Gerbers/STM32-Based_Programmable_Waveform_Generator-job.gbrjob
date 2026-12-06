@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.5"
     },
-    "CreationDate": "2026-12-06T12:54:25-08:00"
+    "CreationDate": "2026-12-06T13:11:32-08:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "STM32-Based_Programmable_Waveform_Generator",
       "GUID": "53544d33-322d-4426-9173-65645f50726f",
-      "Revision": "A"
+      "Revision": "B"
     },
     "Size": {
       "X": 62.05,

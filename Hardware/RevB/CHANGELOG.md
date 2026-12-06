@@ -8,7 +8,7 @@ Plan: `REV_B_FIX_PLAN.md`. Baseline: `Hardware/RevB/baseline/SUMMARY.md`.
 | Gate | Decision | Notes |
 |---|---|---|
 | G1 Output load | **A**, high-impedance output | Spec/silk "OUT ≥10 kΩ". No 50 Ω drive (documented, not fixed). |
-| G2 Front-panel pot | **A**, Bourns PTV09A-4020F-B103 (C5848782) | Footprint to be verified against the datasheet. |
+| G2 Front-panel pot | **A**, Bourns PTV09A | Initially PTV09A-4020F-B103 (C5848782); that LCSC number is absent from the catalog, so the user approved **PTV09A-4025F-B103 (C7262626)**, see HW-12. |
 | G3 USB connector | **C**, USB-C with through-hole shell legs, R21/R22 5.1 kΩ CC pull-downs, D6 | **User approval required** of the exact part (MPN, LCSC, stock, Basic/Extended) and footprint before placement. |
 | G4 Mounting holes | **B**, outline +5 mm left and right (62 × 48 mm), 4 × M3 | Holes **non-plated** (NPTH). |
 | G5 Reset pull-up | **A**, R20 2.7 kΩ PF2 → +3.3V | |
@@ -504,3 +504,26 @@ FW-01…FW-11 are implemented in one new `main.c`/`stm32c0xx_it.c`, so they are 
 - **Memory:** FLASH **20 788 B / 32 KB (63.4 %)**, RAM **2 488 B / 12 KB (20.3 %)** including the 0x200 heap + 0x400 stack reservation. About 10 KB of flash is soft-float `sinf/powf/logf` (only used outside the ISR).
 - **ISR static check** (`tools/check_isr.sh`): source has no `HAL_` identifier; disassembly of `TIM16_IRQHandler` has **49 instructions, no `bl`/`blx`**. Vector slot 16+21 = `0x080009F5` (the handler, Thumb bit set).
 - **ISR timing estimate** (disassembly, prefetch on, 1 WS): ≈ 135–140 cycles ≈ 2.8–2.9 µs including exception entry/exit (≈ 2.3 µs handler body; /CS low ≈ 1.5 µs). ≈ 57 % CPU at 200 kS/s. At the edge of the plan's < 2.5 µs target: **measure in VER-08** (PB0 /CS period and width on a scope).
+
+## Phase 8: documentation
+
+### DOC-01: README (`README.md`)
+- Status badge "Rev B pre-production". Protection sentence now states what exists (F1 250 mA polyfuse, D6 SMF6.0A VBUS TVS, D7 SMF5.0CA output TVS); "robust power protection" removed.
+- Overview: USB-C → F1/D6 → LDL1117S33R; RC filter (63 kHz) + TLV2372 + mute MOSFETs, 10 µF AC coupling; SW1/SW3/SW2 roles and LED names; PTV09A pot.
+- Specifications per plan: 1 Hz–20 kHz (all waveforms), ≈ ±1 % (internal oscillator), 0–3.0 Vpp into ≥ 10 kΩ (G1-A), square edges ≈ 6 µs, AC-coupled 49.9 Ω / not for 50 Ω, ≈ 10 s DC settling (R9·C2), −1.5 V dip at power-off, 62 × 48 mm with 4 × M3 NPTH. Current: "Rev B: to be measured" (Rev A 28/45 mA not carried over: LED current and regulator changed).
+- Results: Rev A table (0.72 % THD, 12/14 ns, ±1.2 %) replaced by "Rev B: to be measured" with the reason.
+- Software/Programming: the FW-00 CMake project (build, flash with STM32_Programmer_CLI, option-byte check). Tech-stack badge CubeIDE → STM32CubeC0 HAL + CMake. Repository tree updated (RevB, firmware, `.gbr` Gerbers). Licence note for the vendored ST/Arm sources.
+- All relative links checked: none broken.
+
+### DOC-02: changelog, title block, silk
+- Schematic title block already rev B / 2026-12-05 (HW-22); silk "Rev B 2026-12" already on the board (HW-20).
+- **PCB title block was still rev A / 2026-07-25**: set to **B / 2026-12-06** over IPC (`set_title_block_info`, board saved by KiCad). Only the 2 title-block lines change in `.kicad_pcb`.
+- Because KiCad writes the revision into Gerber X2 `TF.ProjectId` and the job file, the VER-04 set was re-exported with the same commands (`--board-plot-params`; drill excellon/mm/separate PTH-NPTH, with Gerber X2 maps) and re-zipped (same 12 files). Diff against the VER-04 set: only `TF.ProjectId …,A` → `…,B`, `"Revision": "B"` and creation timestamps.
+- DRC with parity and zone refill after the save: 0 violations, 0 unconnected, 0 parity.
+- Gate table: G2 row corrected to the approved part (PTV09A-4025F-B103, C7262626).
+
+### DOC-03: manufacturing section (`README.md`)
+- Rev B file table; Rev A JLCPCB files marked "reference, do not order".
+- JLCPCB steps with the Rev B zip/BOM/CPL and a per-part rotation/polarity checklist (U1, U2, U5, U4, Q3/Q4, D1–D5, D6, D7, C8, J2, RV1, F1) = VER-06 list.
+- Pre-order note: U1 C5456169 not in JLCPCB assembly stock in the 2026-10-27 snapshot; recheck live stock (RV1 low). J2 (HRO TYPE-C-31-M-12, C165948) replaces the Rev A Amphenol connector that needed pre-ordering.
+- Through-hole parts: J1, J3, SW1–SW3, RV1 (J2 SMT with THT shell legs); TP1–TP4 not assembled; H1–H4 NPTH.
