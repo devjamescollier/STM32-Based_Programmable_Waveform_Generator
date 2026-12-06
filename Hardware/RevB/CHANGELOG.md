@@ -262,3 +262,25 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Verify (`phase3/drc_phase3_end.json`): links 65/65, **parity 0**. H-related DRC items: H3 `hole_clearance` vs B.Cu GND zone (stale fill; Phase 4 refill) and H1 reference silk over D6 (Phase 5 silk cleanup). Remaining violations are Phase 4 rework, as listed earlier.
 - Geometry snapshot for the final library-update check: `phase3/geom_phase3_end.json`.
 - **Phase 3 exit:** all footprints placed. The ratsnest covers the new and changed connections, plus Rev A copper that now sits under moved parts or carries re-assigned nets; this is cleared in Phase 4.
+
+## Phase 4: layout rework
+
+Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a clearance checker for planned copper (0.20 mm copper, 0.50 mm edge, 0.25 mm hole), negative-tested on deliberate violations (all 3 classes caught); apply = one undoable IPC commit; then KiCad saves; then kicad-cli DRC (`tools/drc_summary.py`). Track creation over IPC carries no 3D data, so nothing is lost. Plans are kept in `phase4/plan_*.json`.
+
+### HW-05 (PCB): SW1/SW3 button networks
+- R18 rotated to −90° and R5 to 90° (pins face their nets; incidental rotations).
+- Deleted 31 Rev A segments (old PA9→SW1, PA8→SW3→old R5, stale +3.3V/PA0/GND stubs to the moved/old RV1, R5, C3, R11 pads).
+- New routes (F.Cu unless stated):
+  - PA9 = U1.19 → C3.1 → R11.2 → R18.1.
+  - SW1_RAW = R18.2 → SW1.2, plus the SW1 pin-2 pad link.
+  - PA8 = U1.18 → trunk x 161.4 → C9.2, R19.1, R5.2.
+  - SW3_RAW = R19.2 → SW3.2, plus the SW3 pin-2 pad link.
+  - PA0 rerouted at y 116.75 to RV1.2.
+  - +3.3V: RV1.1 and R5.1 drop to the y 125.15 rail. R11.1 uses a 4.7 mm **B.Cu hop** (x 169.3, y 114.9–119.6) under the PA0/SW3_RAW traces (justified: no F.Cu corridor between the SW3 pin-2 link and R18; ≤ 5 mm).
+  - C3.2 GND to the existing via.
+- Verify: checker clean before apply. DRC: **0 unconnected items in the SW1/SW3/RV1 area**; the remaining area items are stale B.Cu zone fill (refill in HW-16).
+
+### HW-12 (PCB): RV1 tabs vs Rev A +3.3V feed
+- DRC found Rev A's J1-pin-5 +3.3V feed (x 182.25) running through RV1's new mounting-tab pads (a pre-existing copper conflict the plan checker does not see). Rerouted: x 182.25 down to y 112.7 → west to x 177.0 (above the tabs, 0.3 mm from them) → down to the +3.3V rail at y 125.15.
+- RV1.3 (GND, THT) connects to the B.Cu GND pour directly; the extra F.Cu GND jog and the old RV1 GND via were removed.
+- Verify: checker clean; the RV1-tab shorts are gone (`phase4/drc_after_hw05_hw12.json`).
