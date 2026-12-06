@@ -43,3 +43,10 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - C8: symbol `Device:C_Polarized` (pin 1 = + on +5V, unchanged net), Value `4.7u`, LCSC **C7187** (Kyocera AVX TAJA475K016RNJ, 4.7 µF 16 V A-case, 4 Ω ESR, Extended, snapshot stock 241 696). Footprint unchanged (`CP_EIA-3216-18_Kemet-A`).
 - VBUS attach capacitance with tolerance: 4.7 µF × 1.1 + C10's 0.1 µF ≈ **5.3 µF ≤ 10 µF** (USB 2.0 limit). Under G3-C, C8/C10 stay downstream of F1, so the same figure applies.
 - Verify: ERC 0; netlist pins unchanged; fields only. PCB anode-mark check follows in Phase 3.
+
+### HW-04: Q3/Q4 gate bias (R16, R17)
+- R16 100 kΩ 1 % 0805, PB5 (Q3 gate) → GND: Q3 off at reset, square path active.
+- R17 100 kΩ 1 % 0805, PB9 (Q4 gate) → +3.3V: Q4 on at reset, SIN/TRI muted. The reset state matches the firmware default (square); FW-11 keeps PB9 high.
+- Part: LCSC **C149504** (UNI-ROYAL 0805W8F1003T5E, 100 kΩ 1 % 0805, **Basic**, snapshot stock 3 671 721).
+- Placed in the signal block beside Q3/Q4, connected by global labels `PB5`/`PB9` and power symbols on the pins (no new wires).
+- Verify: ERC 0. Netlist: R16.1 = PB5, R16.2 = GND, R17.1 = PB9, R17.2 = +3.3V. Matches Appendix F.
