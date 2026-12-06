@@ -1,0 +1,15 @@
+PTH holes by diameter: {0.3: 101, 1.0: 10, 1.1: 12, 1.2: 4, 2.2: 2, 0.6: 4}  total 133
+NPTH holes by diameter: {0.65: 2, 3.2: 4}  total 6
+board: vias 101 + THT pads 32 = 133 PTH expected; NPTH pads 6 (['H1', 'H2', 'H3', 'H4', 'J2'])
+Edge.Cuts segments: 4 | all vertices degree 2 (closed): True
+Outline size: 62.00 x 48.00 mm
+F_Cu region fills (G36): 18 | B_Cu region fills: 2
+  layer F_Cu          present
+  layer B_Cu          present
+  layer F_Mask        present
+  layer B_Mask        present
+  layer F_Silkscreen  present
+  layer B_Silkscreen  present
+  layer F_Paste       present
+  layer B_Paste       present
+  layer Edge_Cuts     present

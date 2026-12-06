@@ -456,3 +456,16 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 - Columns `Designator,Mid X,Mid Y,Layer,Rotation`; **same convention as Rev A** (absolute KiCad coordinates, Y negated; C1 row identical to Rev A); rotations normalised to 0–359.
 - **57 rows; every BOM designator appears exactly once** (none missing, none extra). Oriented/polarised parts with their rotations for the VER-06 preview: `release/ver03_cpl_oriented.txt`.
 - Full position file also saved as `Manufacturing/Assembly/STM32-Based_Programmable_Waveform_Generator-RevB-all-pos.csv` (VER-05).
+
+### VER-04: Gerbers and drill (`Manufacturing/Gerbers/`, `Manufacturing/JLCPCB/Waveform_Generator_RevB_Gerbers.zip`, `release/ver04_gerber_check.txt`, `release/layer_png/`)
+- Exported with the board's **saved plot parameters** (`kicad-cli pcb export gerbers --board-plot-params`): F/B Cu, Mask, Paste, Silkscreen, Edge.Cuts plus job file. These parameters give `.gbr` extensions (`usegerberextensions no`, unchanged since Rev A, whose Protel-named files were produced differently); JLCPCB accepts `.gbr`. Drill: Excellon, mm, **separate PTH/NPTH**, with maps. Zip = 9 Gerbers + 2 drill files + job file. The Rev A Gerber set is replaced in `Manufacturing/Gerbers/` (kept in git history; the Rev A zip stays in `Manufacturing/JLCPCB/`).
+- Checks:
+  - outline **closed** (4 segments), **62.00 × 48.00 mm**;
+  - **PTH 133 = 101 vias + 32 THT pads** (exact match; J2 shield slots as 0.6 mm oval slots);
+  - **NPTH 6 = 4 × Ø3.2 (H1–H4) + 2 × Ø0.65 (J2 pegs)**, non-empty as required for G4;
+  - **F.Cu pour present** (18 regions); all 9 layers present.
+- Per-layer PNGs rendered from KiCad (`gerbv` is not installed) and inspected; silk-on-pad already excluded by DRC.
+
+### VER-05: documentation exports (`Docs/Images/`)
+- Schematic PDF + PNG, PCB layout image (F/B Cu + silk + outline), 3D render (top), Rev B position file (`Manufacturing/Assembly/…-RevB-all-pos.csv`). The README's existing image names were refreshed in place.
+- 3D render note: J2 (HRO TYPE-C-31-M-12) and RV1 (PTV09A) show no body; their STEP files are not in KiCad 10's bundled 3D library. Render only; no effect on fabrication.
