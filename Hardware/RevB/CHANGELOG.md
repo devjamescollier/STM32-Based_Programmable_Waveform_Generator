@@ -354,3 +354,9 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 ### HW-14: U5 pin-4 GND via (`phase4/plan_u5gnd.json`)
 - New GND via at (133.1, 93.3), **0.9 mm** from U5 pin 4 (Rev A via (134.0, 90.75) was 2.55 mm away; kept as extra GND).
 - Via-to-via, U5 pin 4 (133.1, 93.3) → C11 GND (143.7, 98.75): 11.9 mm, which exceeds the ≤ 6 mm target. The pins are on opposite corners of U5, and C11 sits east of the +5V pin with its GND via 1.1 mm from pad 2. The straight B.Cu return line between them passes *below* the SIN/TRI B.Cu segment at x 139.85 (y 89.95–95.45), so that segment does not cut it. The segment stays (it hops SIN/TRI under the U5A−/U5B+ F.Cu traces) and is stitched both sides in the pour step.
+
+### HW-16 item 1: F.Cu GND pour; B.Cu zone to G4-B outline (`tools/ipc_zones_hw16.py`)
+- New **F.Cu GND zone**: whole board inset 0.5 mm (126.95–187.95 × 79.55–126.55), clearance **0.25 mm**, minimum width **0.20 mm**, priority 0, islands always removed. **Thermal reliefs on PTH pads only; SMD pads solid** (plan: "thermal reliefs on through-hole pads"). That setting resolves 3 `starved_thermal` errors on SMD GND pads (R8.1, J2.A12, J2.B1) without changing any rule.
+- B.Cu GND zone outline moved from the Rev A rectangle to the G4-B board edge. Its settings are unchanged (clearance 0.5, min width 0.25, thermal 0.5/0.5, islands removed).
+- Refilled over IPC, saved by KiCad, and DRC run with `--refill-zones`.
+- **Verify (`phase4/drc_after_pour.json`): 0 errors, 0 unconnected, 0 schematic-parity issues.** Remaining: 7 `lib_footprint_mismatch` warnings (HW-18) and 52 silkscreen warnings (Phase 5). No copper-sliver or island errors reported.
