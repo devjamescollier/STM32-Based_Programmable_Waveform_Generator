@@ -20801,7 +20801,214 @@
 			)
 		)
 	)
-	(sheet_instances
+	  (symbol (lib_id "Device:C") (at 17.78 110.49 0) (unit 1)
+    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+    (uuid "d2769b1d-e421-40d4-a5b1-0ba165b7a371")
+    (property "Reference" "C15"
+      (at 18.415 113.03 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+    )
+    (property "Value" "1u"
+      (at 18.415 107.95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 18.745 106.68 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706862004473856"
+      (at 17.78 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 17.78 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "LCSC" "C28323" (at 17.78 110.49 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "CL21B105KBFNNNE" (at 17.78 110.49 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (pin "1" (uuid "37517808-8b02-45f8-991d-c25e1f3476fe"))
+    (pin "2" (uuid "95acca75-e504-44c2-8bb5-87e711b262de"))
+    (instances
+      (project "STM32-Based_Programmable_Waveform_Generator"
+        (path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
+          (reference "C15")
+          (unit 1)
+        )
+      )
+    )
+  )
+    (symbol (lib_id "power:+5V") (at 17.78 106.68 0) (unit 1)
+    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+    (uuid "1cd9ae58-3b05-415a-8c73-e7bc7553a0c4")
+    (property "Reference" "#PWR056"
+      (at 17.78 102.87 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Value" "+5V"
+      (at 17.78 101.6 0.0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					) (hide no))
+    )
+    (property "Footprint" ""
+      (at 17.78 106.68 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Datasheet" ""
+      (at 17.78 106.68 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Description" "Power symbol creates a global label with name \"+5V\""
+      (at 17.78 106.68 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (pin "1" (uuid "709e56f9-14c9-4512-b8f9-b0357e603837"))
+    (instances
+      (project "STM32-Based_Programmable_Waveform_Generator"
+        (path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
+          (reference "#PWR056")
+          (unit 1)
+        )
+      )
+    )
+  )
+    (symbol (lib_id "power:GND") (at 17.78 114.3 0) (unit 1)
+    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+    (uuid "9ef92b4e-9c26-4093-805f-de6f8580aff5")
+    (property "Reference" "#PWR057"
+      (at 17.78 107.95 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Value" "GND"
+      (at 17.78 119.38 0.0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					) (hide no))
+    )
+    (property "Footprint" ""
+      (at 17.78 114.3 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Datasheet" ""
+      (at 17.78 114.3 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 17.78 114.3 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (pin "1" (uuid "5b1af450-a8a8-49ef-a05b-f3f67d2e7106"))
+    (instances
+      (project "STM32-Based_Programmable_Waveform_Generator"
+        (path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
+          (reference "#PWR057")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (sheet_instances
 		(path "/"
 			(page "1")
 		)

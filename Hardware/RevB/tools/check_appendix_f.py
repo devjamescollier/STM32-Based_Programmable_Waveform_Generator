@@ -9,6 +9,7 @@ pa, _ = nd.parse(sys.argv[1]); pb, _ = nd.parse(sys.argv[2])
 pa = {(REN.get(r, r), p): n for (r, p), n in pa.items()}
 N = lambda s: {x.lstrip("/") for x in s} if s else None
 EXPECTED_NEW = {  # Appendix F "Added" (+ G3-C, G5-A)
+    ("C15","1"):"+5V", ("C15","2"):"GND",  # user datasheet review 2026-12-06: LDL1117 input cap (DS §6.2), not in Appendix F
     ("R16","1"):"PB5", ("R16","2"):"GND", ("R17","1"):"PB9", ("R17","2"):"+3.3V",
     ("R20","1"):"PF2", ("R20","2"):"+3.3V", ("C13","1"):"PF2", ("C13","2"):"GND",
     ("C12","1"):"+3.3V", ("C12","2"):"GND", ("D6","1"):"VBUS", ("D6","2"):"GND",
