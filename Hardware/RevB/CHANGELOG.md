@@ -315,3 +315,15 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 - **PB0**: via at the end of its U2 stub (135.36, 111.66) → B.Cu along y 113.3 → existing B.Cu hop to U1.15 (its F.Cu run under R21/R22/F1 was removed earlier).
 - Verify: checker clean (after fixing two findings: +5V vs +3.3V crossing → keep the 2 mm hop; CC2 jog 0.063 → 0.24 mm). DRC: **no non-zone errors in the power-entry area**; unconnected 30 → 16; parity 0 (`phase4/drc_after_pwr.json`).
 - D6 VBUS loop: D6.1 → J2 VBUS ≈ 5.6 mm of 0.5 mm trace; D6.2 GND via at 1.1 mm; return through the B.Cu pour to J2's shield legs.
+
+### HW-14/HW-15/HW-17 (PCB): U1-west decoupling, NRST cap, +3.3V feed (`phase4/plan_u1w.json`)
+- C13 rotated to −90° (PF2 pad toward U1 pin 6). C5 **nudged 0.35 mm south** to (146.35, 108.75) so the U1 pin-4 link passes between its pads with 0.225 mm to C5.2 (incidental move; courtyard clear).
+- **HW-17**: Rev A's 0.2 mm feed (x 145.545) replaced:
+  - U4.2 → C7.1 at **0.4 mm** (jog at y 117.4, clear of U4.3; replaces a 0.2 mm diagonal);
+  - C7.1 → C5.1 at **0.5 mm** along x 145.0 (0.375 mm from C5.2);
+  - C6.1 branch at 0.5 mm.
+  The redundant PB0 via at (144.55, 114.15) was removed (PB0 already continues on B.Cu).
+- U1.4 → C5.1 (0.3 mm); R17.2 → C5.1; U1.5/C5.2 keep the GND via (146.45, 110.60).
+- **HW-15**: C13.1 (PF2) → U1 pin 6 (0.2 mm, ≥ 0.225 mm from pin 7); C13.2 → new GND via (146.9, 113.05).
+- **HW-14**: C6.2 → new dedicated GND via (142.9, 105.5); via-to-pad edge 0.65 mm (≤ 1 mm ✓).
+- Verify: checker clean (after one finding: U1.4 link 0.03–0.08 mm from C5.2 → C5 nudge). DRC: **0 non-zone errors board-wide**; unconnected 16 → 10; parity 0 (`phase4/drc_after_u1w.json`).
