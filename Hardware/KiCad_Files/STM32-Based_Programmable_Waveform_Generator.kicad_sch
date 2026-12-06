@@ -10290,7 +10290,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "7.87k"
 			(at 67.31 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10311,7 +10311,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17810.pdf"
 			(at 67.31 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10333,6 +10333,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17810" (at 67.31 52.07 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F7871T5E" (at 67.31 52.07 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "392b131f-c623-49b2-9c76-d5569808cae1")
 		)
@@ -13701,7 +13707,7 @@
 				)
 			)
 		)
-		(property "Value" "4k7"
+		(property "Value" "5.9k"
 			(at 144.78 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13722,7 +13728,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17730.pdf"
 			(at 144.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -13744,6 +13750,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17730" (at 144.78 64.77 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F5901T5E" (at 144.78 64.77 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "5282d621-2653-45ca-af66-e64e2f14b056")
 		)

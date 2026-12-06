@@ -65,3 +65,20 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Schematic: placed in the MCU block on the PF2 wire at U1 pin 6 (the Reset box has no free space); PF2 wire split at the tap point. PCB placement near SW2/J1 per plan (Phase 3).
 - Reset release τ with ≈110 nF (C4 10 nF + C13 100 nF, HW-15) = **0.30 ms**.
 - Verify: ERC 0; netlist R20.1 = PF2, R20.2 = +3.3V (Appendix F, G5-A).
+
+### HW-07: equal path gains, 3.0 Vpp
+- R2 4.7 kΩ → **5.9 kΩ** 1 % 0805, LCSC **C17730** (UNI-ROYAL 0805W8F5901T5E, Extended (no Basic 5.9 kΩ), stock 28 766).
+- R7 10 kΩ → **7.87 kΩ** 1 % 0805, LCSC **C17810** (UNI-ROYAL 0805W8F7871T5E, Extended (no Basic 7.87 kΩ), stock 10 024). R8 stays 5.6 kΩ.
+- Recomputed from the final values (DAC codes 4…252 = 3.197 Vpp, FW-08):
+
+| Quantity | Value |
+|---|---|
+| Sine path R4/(R1+R3+R4) | 0.3897 |
+| Square path R3/(R2+R4+R3) | 0.3908 (match 0.28 %) |
+| U5B gain 1 + R7/R8 | 2.4054 |
+| Sine out, unloaded | **2.997 Vpp** |
+| Square out, unloaded | **3.005 Vpp** |
+| U5B DC level | 1.547 V (sine) / 1.551 V (square); the step is 4 mV |
+| U5B swing | 0.048 V … 3.054 V (inside the TLV2372 rail-to-rail range on 5 V) |
+
+- Verify: ERC 0; value/field changes only.
