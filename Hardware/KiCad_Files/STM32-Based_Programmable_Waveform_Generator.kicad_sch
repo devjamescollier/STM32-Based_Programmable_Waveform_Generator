@@ -15184,7 +15184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e00ec5be-77c4-491d-b99f-65cbdb4a8cfe")
-		(property "Reference" "TH1"
+		(property "Reference" "F1"
 			(at 105.41 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15218,7 +15218,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588905384618692608"
 			(at 102.87 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -15240,6 +15240,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C99561" (at 102.87 111.76 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "1206L025YR" (at 102.87 111.76 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "5a80f82e-5992-4a39-a259-eae792b320a6")
 		)
@@ -15249,7 +15255,7 @@
 		(instances
 			(project "STM32-Based_Programmable_Waveform_Generator"
 				(path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
-					(reference "TH1")
+					(reference "F1")
 					(unit 1)
 				)
 			)

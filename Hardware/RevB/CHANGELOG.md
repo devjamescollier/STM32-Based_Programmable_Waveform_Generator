@@ -117,3 +117,8 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 ### HW-14 (schematic part): U2 VREF bypass C12
 - New C12 **100 nF X7R 0402**, +3.3V ↔ GND, LCSC **C1525** (Basic, same line as C13). Drawn beside U2's Vref pin. On the schematic it shares nets with the other +3.3V bypass caps, so its function depends on the PCB placement across U2 pin 6 / pin 7 (Phase 4, HW-14).
 - Verify: ERC 0; netlist C12.1 = +3.3V, C12.2 = GND.
+
+### HW-18 (schematic part): TH1 → F1
+- Reference TH1 → **F1** (symbol and instance data; no `TH1` remains in the schematic). LCSC **C99561** (Littelfuse 1206L025YR, 250 mA hold / 500 mA trip, 16 V, 1206, Extended, stock 6 230), MPN set. Datasheet = the JLCPCB catalog link for C99561. A vendor URL was not used because one could not be verified offline.
+- Verify: ERC 0; netlist (with rename TH1=F1) F1.1 = +5V unchanged, F1.2 = /VBUS (from HW-02).
+- PCB part (Update Footprint from Library + 180° on F1/R7/C9; remove the 3 exclusions) follows in Phase 3.
