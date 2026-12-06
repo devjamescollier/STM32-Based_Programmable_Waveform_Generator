@@ -8784,7 +8784,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d4144f0-a1eb-4607-a1b2-a4301607382f")
-		(property "Reference" "D3"
+		(property "Reference" "D2"
 			(at 274.6375 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8857,7 +8857,7 @@
 		(instances
 			(project "STM32-Based_Programmable_Waveform_Generator"
 				(path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
-					(reference "D3")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -9344,7 +9344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21f962bb-f50c-405f-92d3-457ab8741b87")
-		(property "Reference" "R14"
+		(property "Reference" "R13"
 			(at 259.08 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9354,7 +9354,7 @@
 				)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "1k"
 			(at 259.08 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9397,6 +9397,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17513" (at 259.08 114.3 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F1001T5E" (at 259.08 114.3 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "0a16c398-d467-4061-9e21-365a41d6f360")
 		)
@@ -9406,7 +9412,7 @@
 		(instances
 			(project "STM32-Based_Programmable_Waveform_Generator"
 				(path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
-					(reference "R14")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -10274,7 +10280,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3dd55a52-2dc2-4e74-94d8-e51e4e52015f")
-		(property "Reference" "D2"
+		(property "Reference" "D3"
 			(at 274.6375 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10347,7 +10353,7 @@
 		(instances
 			(project "STM32-Based_Programmable_Waveform_Generator"
 				(path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
-					(reference "D2")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -12753,7 +12759,7 @@
 				)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "1k"
 			(at 259.08 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12796,6 +12802,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17513" (at 259.08 53.34 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F1001T5E" (at 259.08 53.34 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "f46371c3-e631-4a76-a62f-c6a7d8812b29")
 		)
@@ -14162,7 +14174,7 @@
 				)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "1k"
 			(at 259.08 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14205,6 +14217,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17513" (at 259.08 36.83 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F1001T5E" (at 259.08 36.83 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "e5be6903-935b-42e5-b1b3-ef5f02e85d49")
 		)
@@ -14570,7 +14588,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb53dfa3-1a90-4c85-9b75-ec541dfed3ee")
-		(property "Reference" "R13"
+		(property "Reference" "R14"
 			(at 259.08 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14580,7 +14598,7 @@
 				)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "1k"
 			(at 259.08 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14623,6 +14641,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17513" (at 259.08 97.79 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F1001T5E" (at 259.08 97.79 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "c10f9325-e83f-41c6-9159-5215db4ebb8a")
 		)
@@ -14632,7 +14656,7 @@
 		(instances
 			(project "STM32-Based_Programmable_Waveform_Generator"
 				(path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
-					(reference "R13")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -15944,7 +15968,7 @@
 				)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "1k"
 			(at 259.08 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15987,6 +16011,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C17513" (at 259.08 81.28 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805W8F1001T5E" (at 259.08 81.28 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "f49c60d3-f16b-4921-8665-ef24120f6c88")
 		)

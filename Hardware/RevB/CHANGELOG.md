@@ -122,3 +122,9 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Reference TH1 → **F1** (symbol and instance data; no `TH1` remains in the schematic). LCSC **C99561** (Littelfuse 1206L025YR, 250 mA hold / 500 mA trip, 16 V, 1206, Extended, stock 6 230), MPN set. Datasheet = the JLCPCB catalog link for C99561. A vendor URL was not used because one could not be verified offline.
 - Verify: ERC 0; netlist (with rename TH1=F1) F1.1 = +5V unchanged, F1.2 = /VBUS (from HW-02).
 - PCB part (Update Footprint from Library + 180° on F1/R7/C9; remove the 3 exclusions) follows in Phase 3.
+
+### HW-19 (schematic part): LED designators and resistor values (G6-A)
+- Designators swapped (designator only; symbols, pins and nets unchanged): Rev A D2/R13 (PB7, square) → **D3/R14**; Rev A D3/R14 (PB4, triangle) → **D2/R13**. Result: D1/R12 = sine (PB6), D2/R13 = triangle (PB4), D3/R14 = square (PB7), so the PCB order top to bottom is D1, D2, D3.
+- R6, R10, R12, R13, R14: 220 Ω → **1 kΩ** 1 % 0805, LCSC **C17513** (UNI-ROYAL 0805W8F1001T5E, **Basic**, stock 44 597 805). LED current ≈ (3.3 − 2.0) V / 1 kΩ ≈ 1.3 mA.
+- Verify: ERC 0. Netlist diff with rename map (D2↔D3, R13↔R14) shows only KiCad auto-net renames `Net-(D2-A)` ↔ `Net-(D3-A)`; PB4/PB6/PB7 pin assignments unchanged.
+- PCB silkscreen labels (SIN/TRI/SQR/AMP/FREQ) follow in Phase 5.
