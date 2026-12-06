@@ -318,7 +318,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "A"
+      "sch_revision": "B"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -775,7 +775,7 @@
   "sheets": [
     [
       "e4c4a3c5-d3cc-42f6-911d-bc313c930906",
-      "Signal_Generator_PCB"
+      "STM32-Based_Programmable_Waveform_Generator"
     ]
   ],
   "text_variables": {},

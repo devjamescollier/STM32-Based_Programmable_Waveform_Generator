@@ -173,3 +173,17 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - ERC: **0 errors, 0 warnings** (`phase2/erc.json`).
 - Netlist diff vs baseline: `phase2/netdiff.txt`. `tools/check_appendix_f.py`: **61 changes, all explained** by Appendix F / G3-C / designator renames; **0 unexplained, 0 missing** (`phase2/appendix_f_check.txt`).
 - HW-22 open item: TP1–TP4 have no LCSC/MPN/Datasheet; they are not assembled and are excluded from BOM/CPL in VER-02/03.
+
+## Phase 3 preparation (before F8)
+
+### HW-03 fix: restore C8 symbol UUID
+- Found with `tools/check_uuid_links.py`: the MCP `replace_schematic_component` (C → C_Polarized, HW-03) gave C8 a **new symbol UUID**. F8 matches footprints by UUID, so it would have deleted C8's placed and routed footprint and added an unplaced one. Restored the original UUID `f3d5e990-fa3a-4e2e-a8a7-de9af8839651` (one token, Eeschema closed).
+- After the fix, every PCB footprint resolves to its symbol except the old micro-B J2, which is meant to be deleted. Renames TH1→F1, D2↔D3, R13↔R14 resolve by UUID as intended.
+- This commit also contains the user's Eeschema normalising save (HW-22 [HUMAN] item done). That save set the project `sch_revision` to B and renamed the root sheet name in `.kicad_pro` from `Signal_Generator_PCB` to the project name (KiCad's own change; no electrical effect).
+- Verify: ERC 0; `check_appendix_f.py` 61 explained / 0 unexplained.
+
+### F8 "Add 'Do not place' fabrication attribute" on C7 and RV1, investigated
+- Schematic: C7 and RV1 have `(dnp no)`, `in_bom yes`, `on_board yes`, `in_pos_files yes`. There is no variant data in the file, and C7's block is identical to C2's apart from the reference and cosmetic justify. `.kicad_pro` has `"variants": []`. The library footprints (C_1206_3216Metric, PTV09A-1) carry only `(attr smd/through_hole)`.
+- Live board (read-only IPC audit, `tools/ipc_footprint_audit.py`): no footprint has DNP. All 49 footprints match disk in position, rotation and DNP; only TP1–TP4 are excluded from BOM/position, as expected.
+- Conclusion: no stored flag to remove. The action appears only on the two footprints F8 will **replace** (C7 Kemet-A → 1206, RV1 TC33 → PTV09A), so it comes from KiCad 10.0.5's footprint-replacement path. Check after F8: IPC audit for DNP on C7/RV1, plus `kicad-cli pcb drc --schematic-parity` (a DNP mismatch with the symbol shows as a parity issue). If set, clear it on those two footprints.
+- PCB editor "unsaved" marker after opening and cancelling C7 Footprint Properties: the IPC audit shows no position/rotation/DNP difference from disk, and disk = git HEAD. The user was advised to File → Revert.
