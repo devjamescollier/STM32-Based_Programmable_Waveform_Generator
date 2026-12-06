@@ -141,7 +141,7 @@
 		(descr "Fuse SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "fuse")
 		(property "Reference" "F1"
-			(at -3.6 0 90)
+			(at 1 2.334762 0)
 			(layer "F.SilkS")
 			(uuid "a0485f08-3933-4029-9448-4faf896e56cf")
 			(effects
@@ -226,12 +226,6 @@
 		(path "/e00ec5be-77c4-491d-b99f-65cbdb4a8cfe")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1554,7 +1548,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R8"
-			(at 0 1.8875 180)
+			(at 0 -2.22619 0)
 			(layer "F.SilkS")
 			(uuid "c764f365-d876-4af8-9be9-cd252f96dd69")
 			(effects
@@ -2019,7 +2013,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R21"
-			(at 0 -1.65 90)
+			(at 2.70325 1 0)
 			(layer "F.SilkS")
 			(uuid "97cd6265-245d-489c-a9d3-fa5a03fca503")
 			(effects
@@ -2104,12 +2098,6 @@
 		(path "/138b5fbf-5193-44f1-9ec7-7a568cd2c902")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2365,7 +2353,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C6"
-			(at 2.35 0 180)
+			(at 0 -2.256191 0)
 			(layer "F.SilkS")
 			(uuid "1482ab9d-cb6c-4542-b1a5-2fc6fb3b148d")
 			(effects
@@ -2450,12 +2438,6 @@
 		(path "/45e0e8f2-7b6e-4125-963a-76d2db35073b")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2549,7 +2531,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C10"
-			(at -2.45 -0.1 180)
+			(at 0 2.00325 90)
 			(layer "F.SilkS")
 			(uuid "09b982d1-f294-451b-bdfd-c9d920cb11e8")
 			(effects
@@ -2634,12 +2616,6 @@
 		(path "/2c42e45e-90ee-4209-9e18-c5ee8fb8f681")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2834,7 +2810,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C9"
-			(at 0 -1.68 0)
+			(at 0 -2.00325 0)
 			(layer "F.SilkS")
 			(uuid "49c61c96-7ca2-4beb-a602-8b996bc13bd9")
 			(effects
@@ -2919,12 +2895,6 @@
 		(path "/d3f5420b-9c0b-44cf-be27-bc9d8f8987bb")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3388,7 +3358,7 @@
 		(tags "resistor")
 		(property "Reference" "R7"
 			(at 0.012498 1.85 270)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "2c3d8e80-3687-43e5-9cee-dd9f5da20258")
 			(effects
 				(font
@@ -4833,7 +4803,7 @@
 		(descr "Potentiometer, vertical, Bourns PTV09A-1 Single, http://www.bourns.com/docs/Product-Datasheets/ptv09.pdf")
 		(tags "Potentiometer vertical Bourns PTV09A-1 Single")
 		(property "Reference" "RV1"
-			(at 6.05 -10.35 0)
+			(at 7.05 -11.064762 90)
 			(layer "F.SilkS")
 			(uuid "bfb5638b-683f-4b14-ad6d-a9cc73ab5889")
 			(effects
@@ -4970,12 +4940,6 @@
 		(path "/75cb8cd4-e280-4845-b6ce-1ace842dfcec")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5170,7 +5134,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C14"
-			(at 0 -1.68 90)
+			(at -1.5 2.732381 0)
 			(layer "F.SilkS")
 			(uuid "2473c4ae-f88d-4292-aa62-37fd389ed04b")
 			(effects
@@ -5338,7 +5302,7 @@
 		(tags "capacitor")
 		(property "Reference" "C12"
 			(at 0 -1.16 180)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "5764e70e-c1c3-40dd-89e7-5518835abba7")
 			(effects
 				(font
@@ -6369,7 +6333,7 @@
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U5"
-			(at 4.475 0.015 180)
+			(at 0 4 0)
 			(layer "F.SilkS")
 			(uuid "f4c10a5e-b3e7-44ea-bf23-c2bd0c3da60c")
 			(effects
@@ -6454,20 +6418,6 @@
 		(path "/bced2038-8303-492b-8ca0-d67d891056a4")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "2" "1")
-			)
-			(unit
-				(name "B")
-				(pins "5" "6" "7")
-			)
-			(unit
-				(name "C")
-				(pins "8" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6784,7 +6734,7 @@
 		(tags "mountinghole M3")
 		(property "Reference" "H1"
 			(at 0 -4.15 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "ee2f4e35-f297-4c72-8e60-9bd768285425")
 			(effects
 				(font
@@ -7142,7 +7092,7 @@
 		(tags "resistor")
 		(property "Reference" "R22"
 			(at 0 -1.65 90)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "09cac184-86d3-46b4-81cf-ffe7564b7e99")
 			(effects
 				(font
@@ -7226,12 +7176,6 @@
 		(path "/88620555-c113-4577-b3a6-e13da9c8734d")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8354,7 +8298,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R5"
-			(at 0.9875 -2.1 360)
+			(at -2.70325 0 0)
 			(layer "F.SilkS")
 			(uuid "263167bf-7821-4082-b28e-add20aaa5e45")
 			(effects
@@ -9541,7 +9485,7 @@
 		(descr "Tantalum Capacitor SMD Kemet-A (3216-18 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf)")
 		(tags "capacitor tantalum")
 		(property "Reference" "C8"
-			(at -3.4 0 0)
+			(at -1.5 2.32619 90)
 			(layer "F.SilkS")
 			(uuid "51b25256-8a8e-4f6c-ac38-2c7fb0bbf07a")
 			(effects
@@ -9626,12 +9570,6 @@
 		(path "/f3d5e990-fa3a-4e2e-a8a7-de9af8839651")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9947,7 +9885,7 @@
 		(descr "D_SOD-123F")
 		(tags "D_SOD-123F")
 		(property "Reference" "D7"
-			(at -0.126998 -1.905 -90)
+			(at 3.476191 0 90)
 			(layer "F.SilkS")
 			(uuid "ca45092b-f693-49f5-b4a3-038ae27357b0")
 			(effects
@@ -10371,7 +10309,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C13"
-			(at 0 -1.16 -90)
+			(at 0 2.212381 0)
 			(layer "F.SilkS")
 			(uuid "20c5fa5d-74d0-473b-adf3-e35493f171b7")
 			(effects
@@ -11457,7 +11395,7 @@
 		(tags "capacitor")
 		(property "Reference" "C5"
 			(at -2.45 -0.35 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "55ba272c-a099-49d0-8c14-2d96b2699861")
 			(effects
 				(font
@@ -13963,7 +13901,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R16"
-			(at 0 -1.65 90)
+			(at 0 1.97325 90)
 			(layer "F.SilkS")
 			(uuid "ffb01be9-1e7b-4e30-bbed-b3efd0489be6")
 			(effects
@@ -14048,12 +13986,6 @@
 		(path "/940b548f-7c97-4d05-808b-54f5f46def89")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14912,7 +14844,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R9"
-			(at -0.0125 -2.05 180)
+			(at -2.70325 0 0)
 			(layer "F.SilkS")
 			(uuid "24c5eb88-b311-4cda-b210-6b0dfea9014e")
 			(effects
@@ -14997,12 +14929,6 @@
 		(path "/8a37cd8b-0e70-4291-a96f-c2b8575ef5bb")
 		(sheetname "/")
 		(sheetfile "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15096,7 +15022,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R17"
-			(at 0 -1.65 180)
+			(at 0 1.97325 0)
 			(layer "F.SilkS")
 			(uuid "391b6d53-1d69-48fa-842e-33394c5dd7d9")
 			(effects

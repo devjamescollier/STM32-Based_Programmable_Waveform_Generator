@@ -391,3 +391,10 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 
 ## Phase 4 exit
 - **DRC: 0 errors, 0 unconnected, 0 schematic-parity issues** (`phase4/drc_phase4_exit.json`, with `--refill-zones`). Remaining warnings: 7 `lib_footprint_mismatch` (HW-18 + library update) and 52 silkscreen (Phase 5).
+
+## Phase 5: mechanical and silkscreen
+
+### Silkscreen designator cleanup (`tools/ipc_refplace.py`)
+- 52 silkscreen warnings after Phase 4 (from the denser Rev B placement). 16 reference designators moved automatically to the nearest spot clear of pads (+0.15), holes, silkscreen graphics, other designators and the edge: C6, C8, C9, C10, C13, C14, D7, F1, R5, R8, R9, R16, R17, R21, RV1, U5.
+- **5 designators with no clear spot moved to F.Fab** (shown in assembly drawings, not printed): C5, C12, R7, R22 (dense analog/power area) and H1 (mounting hole). Setting KiCad 10 field visibility through `kipy` had no effect, so a layer move was used.
+- Verify: DRC → **0 silkscreen warnings** (apart from the 9 accepted J1 `silk_edge_clearance` exclusions); 0 errors, 0 unconnected, parity 0.
