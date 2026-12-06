@@ -360,3 +360,34 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 - B.Cu GND zone outline moved from the Rev A rectangle to the G4-B board edge. Its settings are unchanged (clearance 0.5, min width 0.25, thermal 0.5/0.5, islands removed).
 - Refilled over IPC, saved by KiCad, and DRC run with `--refill-zones`.
 - **Verify (`phase4/drc_after_pour.json`): 0 errors, 0 unconnected, 0 schematic-parity issues.** Remaining: 7 `lib_footprint_mismatch` warnings (HW-18) and 52 silkscreen warnings (Phase 5). No copper-sliver or island errors reported.
+
+### HW-16 items 2/4/5: stitching, slivers, B.Cu report (`phase4/plan_stitch.json`, `phase4/bcu_report.txt`)
+- **50 GND stitching vias** (0.6/0.3) from `tools/stitch.py`: 13 edge-row (1.5 mm in), 15 grid (5 mm), 13 analog ring (around U2, U5, R1–R4, C1, Q3/Q4, R7/R8/C14, R15, C2, J3, C11, C12), 9 flanking B.Cu signal segments > 3 mm. Each is outside all courtyards, ≥ 0.55 mm from other-net copper, ≥ 0.8 mm from holes, ≥ 1 mm from the edge, ≥ 2 mm from other GND vias. 276 candidates; rejected: courtyard 132, track 66, pad 17, too near another GND via 11. Edge rows are partial where connectors and parts sit at the edge.
+- F.Cu pour minimum fill width raised **0.20 → 0.25 mm** after DRC reported a 0.179 mm neck (`connection_width`). HW-16 item 5 asks for no slivers < 0.25 mm. This is a zone property, not a DRC rule; rules unchanged.
+- **B.Cu signal routing, Rev A → Rev B (mm):**
+
+| Net | Rev A | Rev B | Note |
+|---|---|---|---|
+| U5B_INV | 7.9 | **0** | moved to F.Cu (HW-16 "must") |
+| SPI1_SCK | 19.0 | 11.7 | two hops (≈6.2 + 5.4 mm); see HW-16 item 4 |
+| +5V | 11.3 | 2.0 | now on F.Cu except the hop under +3.3V |
+| U5B_OUT | 12.6 | 12.6 | unchanged (east run to R15; "prefer F" not achieved) |
+| PA0 | 11.8 | 11.8 | unchanged |
+| PF2 | 21.9 | 25.6 | +3.5 mm R20 hop (HW-06), +0.2 other |
+| SPI1_MOSI | 10.5 | 17.6 | moved to B.Cu at U2 so +5V could take F.Cu through the power entry |
+| PB0 | 3.1 | 13.3 | B.Cu past MOSI / +3.3V feed / +5V (power-entry rework) |
+| PB6 / PB7 / PB4 | 9.4 / 7.0 / 6.0 | same | unchanged (low priority) |
+| SIN/TRI | 5.7 | 5.7 | kept; does not cut the U5 GND path (see HW-14) |
+| VBUS | — | 5.5 | new USB-C pair link (HW-13) |
+| +3.3V | — | 4.7 | R11 hop (HW-05) |
+| **Total** | **126.2** | **133.1** | |
+
+- Segments > 5 mm remaining (10), with justification: MOSI 8.35 (U1 approach, Rev A path); PB6 6.7, PB7 6.1, PB4 5.75 (LED fan-out, Rev A); U5B_OUT 6.59 (Rev A); PB0 6.4, MOSI ≈ 4.8 (power-entry trade); SCK 6.22 + 5.25 (blocked by +3.3V/+5V at U2 and by PB5/SWCLK at U1); PA0 5.95 + 5.87 (Rev A). All are flanked by stitching vias.
+- **Net assessment:** the analog-critical items improved (INV, SCK, +5V, U5 decoupling), but total B.Cu grew by 7 mm because MOSI and PB0 lengthened to make the USB-C power entry routable.
+
+### HW-23: clearance margin report (`phase4/hw23_gaps_before.txt`)
+- `tools/gaps.py` lists **18** copper gaps < 0.25 mm (other nets, zones excluded). KiCad DRC confirms all are ≥ 0.20 mm; the four entries the script shows below 0.20 come from its conservative full-rectangle pad model (real pads have rounded corners).
+- Breakdown: Rev A fan-outs at U5/U1/C7 pins, and new links squeezed between fine-pitch pads (C5/C6 +3.3V, U1 pin 7, J2 CC pins, PB0 via at C10). **None was nudged**: each needs a pad move or reroute (not "trivial" per HW-23). The 0.20 mm rule is unchanged.
+
+## Phase 4 exit
+- **DRC: 0 errors, 0 unconnected, 0 schematic-parity issues** (`phase4/drc_phase4_exit.json`, with `--refill-zones`). Remaining warnings: 7 `lib_footprint_mismatch` (HW-18 + library update) and 52 silkscreen (Phase 5).
