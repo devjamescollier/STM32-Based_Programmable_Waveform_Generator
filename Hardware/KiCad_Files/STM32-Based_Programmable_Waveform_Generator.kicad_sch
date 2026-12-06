@@ -10281,24 +10281,22 @@
 		(dnp no)
 		(uuid "3f769106-563d-4230-9287-8879e225c107")
 		(property "Reference" "R7"
-			(at 67.31 58.42 90)
+			(at 64.77 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (justify right))
 		)
 		(property "Value" "7.87k"
-			(at 67.31 55.88 90)
+			(at 69.85 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (justify left))
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 67.31 53.848 90)
@@ -10333,12 +10331,24 @@
 				)
 			)
 		)
-    (property "LCSC" "C17810" (at 67.31 52.07 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MPN" "0805W8F7871T5E" (at 67.31 52.07 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C17810"
+			(at 67.31 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F7871T5E"
+			(at 67.31 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "392b131f-c623-49b2-9c76-d5569808cae1")
 		)
@@ -13750,12 +13760,24 @@
 				)
 			)
 		)
-    (property "LCSC" "C17730" (at 144.78 64.77 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MPN" "0805W8F5901T5E" (at 144.78 64.77 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C17730"
+			(at 144.78 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F5901T5E"
+			(at 144.78 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "5282d621-2653-45ca-af66-e64e2f14b056")
 		)
@@ -14841,12 +14863,24 @@
 				)
 			)
 		)
-    (property "LCSC" "C77063" (at 137.16 46.99 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MPN" "GRM2165C1H472JA01D" (at 137.16 46.99 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C77063"
+			(at 137.16 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GRM2165C1H472JA01D"
+			(at 137.16 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "dad21cb1-759a-4003-84c7-54de6301f705")
 		)
@@ -17044,7 +17078,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "2.7k"
 			(at 182.118 102.87 0)
@@ -17053,7 +17089,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 185.928 101.6 90)
@@ -17088,12 +17126,24 @@
 				)
 			)
 		)
-    (property "LCSC" "C17530" (at 184.15 101.6 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MPN" "0805W8F2701T5E" (at 184.15 101.6 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C17530"
+			(at 184.15 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F2701T5E"
+			(at 184.15 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "afc75d65-dcf0-455f-9b61-444c126c2f4e")
 		)
@@ -17201,6 +17251,145 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a26f14c-cee7-46ac-aa65-6d75f237eb56")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 67.31 57.15 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ceaeedf-4f9f-4462-be71-c637a4562c19")
+		(property "Reference" "C14"
+			(at 67.31 60.452 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10p"
+			(at 67.31 62.484 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 71.12 58.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C157608.pdf"
+			(at 67.31 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 67.31 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+    (property "LCSC" "C157608" (at 67.31 57.15 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "0805CG100J500NT" (at 67.31 57.15 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+		(pin "1"
+			(uuid "76dbae06-0e33-45e8-85d8-66ca9c332d3d")
+		)
+		(pin "2"
+			(uuid "1ef4e454-83d0-4494-bc38-95017e00901d")
+		)
+		(instances
+			(project "STM32-Based_Programmable_Waveform_Generator"
+				(path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 63.5 57.15) (xy 63.5 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95ea7c07-2ae9-4e7f-a49d-8e1e8ea85a8c")
+	)
+	(junction
+		(at 63.5 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d16f5a3-7ffc-409b-a6f8-4cebd7126221")
+	)
+	(wire
+		(pts
+			(xy 71.12 57.15) (xy 71.12 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5929658f-a306-4f10-9c61-fea07c6479dc")
+	)
+	(junction
+		(at 71.12 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e3bcfcc-5744-4fa2-a7fa-71a007bdbf27")
+	)
+	(label "U5B_INV"
+		(at 74.93 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5eb90073-97fe-48de-a2b9-e4dce4b7fd30")
+	)
+	(label "U5B_OUT"
+		(at 56.388 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1776c74e-b481-45a8-aa8c-c3d94bf318f0")
 	)
 	(sheet_instances
 		(path "/"

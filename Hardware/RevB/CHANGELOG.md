@@ -89,3 +89,10 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
   - Rev A 2.2 nF: fc 135.5 kHz, image −23.4 dBc.
   - Rev B 4.7 nF: fc **63.4 kHz**, loss at 20 kHz **−0.41 dB**, 180 kHz image **−28.2 dBc**.
 - Verify: ERC 0; value/field change only.
+
+### HW-09: U5B feedback capacitor C14
+- C14 **10 pF C0G 50 V ±5 % 0805** across R7, LCSC **C157608** (Fenghua 0805CG100J500NT, Extended, stock 111 860). The only Basic 10 pF C0G is 0402 (C32949); the plan specifies 0805, so 0805 is kept.
+- Pole 1/(2π·7.87 kΩ·10 pF) = **2.02 MHz**.
+- Labels added (Appendix F recommendation): `U5B_INV` = {U5.6, R7.1, R8.2, C14.1}; `U5B_OUT` = {U5.7, R7.2, R15.2, C14.2} (renamed from `Net-(U5B--)` / `Net-(R15-Pad2)`).
+- R7 fields moved above the resistor to make room for C14.
+- Verify: ERC 0; netlist matches Appendix F.
