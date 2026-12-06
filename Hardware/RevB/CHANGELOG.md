@@ -187,3 +187,24 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Live board (read-only IPC audit, `tools/ipc_footprint_audit.py`): no footprint has DNP. All 49 footprints match disk in position, rotation and DNP; only TP1–TP4 are excluded from BOM/position, as expected.
 - Conclusion: no stored flag to remove. The action appears only on the two footprints F8 will **replace** (C7 Kemet-A → 1206, RV1 TC33 → PTV09A), so it comes from KiCad 10.0.5's footprint-replacement path. Check after F8: IPC audit for DNP on C7/RV1, plus `kicad-cli pcb drc --schematic-parity` (a DNP mismatch with the symbol shows as a parity issue). If set, clear it on those two footprints.
 - PCB editor "unsaved" marker after opening and cancelling C7 Footprint Properties: the IPC audit shows no position/rotation/DNP difference from disk, and disk = git HEAD. The user was advised to File → Revert.
+
+## Phase 3: Update PCB from Schematic ([HUMAN] F8, done by user 2026-12-05)
+- User ran F8 (re-link by reference **off**; delete footprints without symbol, replace footprints, update fields **on**): 0 errors.
+  - C8 updated in place (value only).
+  - Old micro-B J2 removed; new footprints added outside the board.
+  - Renames TH1→F1, D2↔D3, R13↔R14.
+  - KiCad listed "Add 'Do not place'" for C7 and RV1 (the two footprint swaps), but it did not stick: a second F8 showed no actions.
+- Verification (automatic):
+  - `check_uuid_links.py`: **61/61 footprints** resolve to their symbols.
+  - IPC audit: **no DNP on any footprint**; only TP1–TP4 excluded from BOM/position (as Rev A).
+  - `kicad-cli pcb drc --schematic-parity`: **0 schematic parity issues** (`phase3/drc_after_f8.json`).
+- Post-F8 DRC, the new baseline for Phase 3/4 work: 62 violations (+ 3 + 9 excluded) and 37 unconnected. All attributable to:
+  - RV1's larger PTV09A footprint at the old TC33 location (overlaps SW1 and old traces);
+  - C7's 1206 pads against old +3.3V copper;
+  - Rev A PA8/PA9 copper now on `SW1_RAW`/`SW3_RAW` (HW-05 rework);
+  - dangling leftovers at the old J2/RV1 pads;
+  - new, unplaced footprints.
+  Nothing unexplained.
+- Excluded warnings now: 3 × `lib_footprint_mismatch` (HW-18 removes them) and 9 × `silk_edge_clearance` (J1). The two J2 exclusions disappeared with the old micro-B.
+- **RV1 mounting tabs (pads "MP"):** left **unconnected**, by decision. The PTV09 shaft is insulated (datasheet), so there is no knob ESD path to ground. Tying the tabs to GND would need a symbol change and add a netlist change outside Appendix F. The two F8 warnings "No net found for component RV1 pad MP" are therefore expected and accepted.
+- `.kicad_pro`: KiCad reordered `used_designators` (no content change).
