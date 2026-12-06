@@ -103,3 +103,8 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - R9 fields moved to its left to make room.
 - Verify: ERC 0; netlist matches Appendix F.
 - **[HUMAN pending] leakage check, flagged:** the catalog gives IR = **400 µA max at VRWM = 5 V** (MDD). The datasheet is unlikely to specify 2 V. Typical leakage at ≤ 2 V is far lower (well below VBR) but not guaranteed. Bring-up should check the DC offset and distortion at J3 with D7 fitted (Appendix G step 6). If that is unacceptable, use a lower-leakage bidirectional ESD part in SOD-123F/SOD-323.
+
+### HW-11: output stage (G1-A)
+- G1-A selected: no change beyond HW-07/08/09/10. U5 stays TLV2372, C2 stays 10 µF, R9 stays 1 MΩ.
+- High-pass corner: 1/(2π·10 µF·10 kΩ) = 1.6 Hz into a 10 kΩ load; 0.016 Hz unloaded (R9 1 MΩ). Into 50 Ω the corner is 318 Hz (C2 with 50 Ω load) or 159 Hz (with R15 in series); the bottom of the swing clips. Documented, not fixed (DOC-01, silk "OUT ≥10 kΩ" in HW-20).
+- Files: changelog only.
