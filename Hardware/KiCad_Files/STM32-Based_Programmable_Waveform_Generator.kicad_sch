@@ -12098,7 +12098,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "10n"
 			(at 68.58 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12120,7 +12120,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1710.pdf"
 			(at 64.77 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -12142,6 +12142,12 @@
 				)
 			)
 		)
+    (property "LCSC" "C1710" (at 64.77 179.07 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "CL21B103KBANNNC" (at 64.77 179.07 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "e2d080f5-cda9-4b94-bb37-18a1e9ee0309")
 		)
@@ -17761,7 +17767,145 @@
 		)
 		(uuid "608a552f-fffc-404e-998d-91597643233a")
 	)
-	(sheet_instances
+	  (symbol (lib_id "Device:C") (at 184.15 113.03 0) (unit 1)
+    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+    (uuid "6585a515-be8a-45be-a52f-15090920be75")
+    (property "Reference" "C13"
+      (at 182.118 111.76 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					) (justify right))
+    )
+    (property "Value" "100n"
+      (at 182.118 114.3 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					) (justify right))
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 185.115 109.22 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
+      (at 184.15 113.03 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 184.15 113.03 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "LCSC" "C1525" (at 184.15 113.03 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "CL05B104KO5NNNC" (at 184.15 113.03 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (pin "1" (uuid "774bddff-7048-4180-92c7-b9aec2d40303"))
+    (pin "2" (uuid "abef388c-42b4-497d-87b2-3530fb49fe17"))
+    (instances
+      (project "STM32-Based_Programmable_Waveform_Generator"
+        (path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
+          (reference "C13")
+          (unit 1)
+        )
+      )
+    )
+  )
+    (symbol (lib_id "power:GND") (at 184.15 116.84 0) (unit 1)
+    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+    (uuid "4c9863e6-ece6-4097-972a-6efe5654a777")
+    (property "Reference" "#PWR047"
+      (at 184.15 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Value" "GND"
+      (at 184.15 120.65 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Footprint" ""
+      (at 184.15 116.84 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Datasheet" ""
+      (at 184.15 116.84 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 184.15 116.84 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (pin "1" (uuid "9b3a25a0-5b61-464b-a5e3-ad741e624880"))
+    (instances
+      (project "STM32-Based_Programmable_Waveform_Generator"
+        (path "/e4c4a3c5-d3cc-42f6-911d-bc313c930906"
+          (reference "#PWR047")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (sheet_instances
 		(path "/"
 			(page "1")
 		)

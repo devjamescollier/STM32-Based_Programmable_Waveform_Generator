@@ -108,3 +108,8 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - G1-A selected: no change beyond HW-07/08/09/10. U5 stays TLV2372, C2 stays 10 µF, R9 stays 1 MΩ.
 - High-pass corner: 1/(2π·10 µF·10 kΩ) = 1.6 Hz into a 10 kΩ load; 0.016 Hz unloaded (R9 1 MΩ). Into 50 Ω the corner is 1/(2π·10 µF·(49.9 + 50) Ω) = 159 Hz and the bottom of the swing clips. Documented, not fixed (DOC-01, silk "OUT ≥10 kΩ" in HW-20).
 - Files: changelog only.
+
+### HW-15: NRST capacitor at the MCU (C13), C4 → 10 nF
+- New C13 **100 nF X7R 0402**, PF2 → GND, LCSC **C1525** (Samsung CL05B104KO5NNNC, 16 V, **Basic**, stock 22 560 770). Drawn at U1 pin 6, below the PF2 tap shared with R20.
+- C4 100 nF → **10 nF X7R 50 V 0805**, LCSC **C1710** (Samsung CL21B103KBANNNC, **Basic**, stock 1 669 883). Stays at SW2/J1 for ESD and bounce. Total ≈ 110 nF, so reset timing is unchanged (τ 0.30 ms with R20).
+- Verify: ERC 0; netlist C13.1 = PF2, C13.2 = GND (Appendix F). PCB placement ≤ 1.5 mm from U1 pin 6 in Phase 3.
