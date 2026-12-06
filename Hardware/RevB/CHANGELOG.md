@@ -113,3 +113,7 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - New C13 **100 nF X7R 0402**, PF2 → GND, LCSC **C1525** (Samsung CL05B104KO5NNNC, 16 V, **Basic**, stock 22 560 770). Drawn at U1 pin 6, below the PF2 tap shared with R20.
 - C4 100 nF → **10 nF X7R 50 V 0805**, LCSC **C1710** (Samsung CL21B103KBANNNC, **Basic**, stock 1 669 883). Stays at SW2/J1 for ESD and bounce. Total ≈ 110 nF, so reset timing is unchanged (τ 0.30 ms with R20).
 - Verify: ERC 0; netlist C13.1 = PF2, C13.2 = GND (Appendix F). PCB placement ≤ 1.5 mm from U1 pin 6 in Phase 3.
+
+### HW-14 (schematic part): U2 VREF bypass C12
+- New C12 **100 nF X7R 0402**, +3.3V ↔ GND, LCSC **C1525** (Basic, same line as C13). Drawn beside U2's Vref pin. On the schematic it shares nets with the other +3.3V bypass caps, so its function depends on the PCB placement across U2 pin 6 / pin 7 (Phase 4, HW-14).
+- Verify: ERC 0; netlist C12.1 = +3.3V, C12.2 = GND.
