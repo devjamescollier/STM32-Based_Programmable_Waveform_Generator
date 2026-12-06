@@ -334,3 +334,14 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
 - **R8**: R8.1 GND → via (147.5, 104.4), 0.75 mm.
 - **C14**: across R7 in place (two 2.2 mm links; pad-to-pad ≈ 0.8 mm ≤ 1 mm ✓, HW-09).
 - Verify: checker clean for each plan. DRC (`phase4/drc_after_c14.json`): **0 non-zone errors; unconnected 2, both GND via-to-via pairs joined by the B.Cu pour after refill**; parity 0.
+
+### HW-16 item 3: U5B inverting-input node (`phase4/plan_u5.json`), user-chosen full rework
+- Moves (courtyards checked):
+  - **R7** (135.6, 100.6) **180°**, horizontal directly under U5 pins 6/7 (INV pad under pin 6, OUT pad under pin 7). 180° because R7's Rev A footprint geometry is internally flipped (HW-18); the HW-18 +180° then library update keep these absolute pads.
+  - **C14** (138.35, 101.3) 90°, beside R7.
+  - **R8** (132.9, 101.25) 90°, under U5's west end, GND via (132.4, 102.75) 0.65 mm from its pad.
+- **DAC** route shifted from x 132.7 to x 131.6 (still F.Cu only) to make room for R8. C12's GND via moved to (134.6, 102.55), ≤ 1 mm from C12.2. U2.5's GND via moved to (138.9, 103.8).
+- Removed: the old INV route (F + 7.9 mm B.Cu + 2 vias), the OUT branch to the old R7/C14, R8's old GND via.
+- Result: **`U5B_INV` = 9.2 mm, all F.Cu, 0 vias** (Rev A: 7.9 mm on B.Cu; before this step ≈ 18 mm incl. 7.9 mm B.Cu). The plan's ≤ 5 mm is **not fully met**: ~1.8 mm goes to R8 and ~5 mm to C14, which sits next to R7 because C12/U2 occupy the space below. Recorded as a deviation; the node is now short, top-only, and away from SPI/B.Cu.
+- No +5V or SPI1_SCK changes were needed (no extra vias).
+- Verify: checker clean; DRC 0 non-zone errors, unconnected 2 (GND via pairs for refill), parity 0 (`phase4/drc_after_u5.json`).
