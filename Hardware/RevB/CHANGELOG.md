@@ -208,3 +208,39 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - Excluded warnings now: 3 × `lib_footprint_mismatch` (HW-18 removes them) and 9 × `silk_edge_clearance` (J1). The two J2 exclusions disappeared with the old micro-B.
 - **RV1 mounting tabs (pads "MP"):** left **unconnected**, by decision. The PTV09 shaft is insulated (datasheet), so there is no knob ESD path to ground. Tying the tabs to GND would need a symbol change and add a netlist change outside Appendix F. The two F8 warnings "No net found for component RV1 pad MP" are therefore expected and accepted.
 - `.kicad_pro`: KiCad reordered `used_designators` (no content change).
+
+## Phase 3: outline and placement (2026-12-05)
+
+### HW-21 (outline part, moved forward from Phase 5 because placement depends on it)
+- Edge.Cuts left 131.45 → **126.45**, right 183.45 → **188.45** (62 × 48 mm). Done over IPC in one undoable commit (`tools/ipc_outline_g4b.py`); J1 (top) and J2 (bottom) stay at their edges.
+- Hole conflicts found while checking G4-B against real courtyards: TL corner blocked by TP1, TR corner blocked by J1 (its courtyard reaches past the old edge) and SW2, BR corner taken by RV1. **User chose four irregular M3 NPTH holes:** (129.95, 123.55), (129.95, 87.0), (155.5, 82.55), (184.95, 108.0). All four are checked clear of courtyards and of copper within 0.5 mm of the hole edge. To be added as H1–H4 via the schematic (Mechanical:MountingHole) + F8.
+- The MCP `add_mounting_hole` IPC handler was **not used**: it draws an Edge.Cuts circle (routed cut-out, no footprint/keep-out) and reads `x`/`y` while the tool schema sends `position.x/y`, so it would place at (0, 0).
+
+### Placement of new and changed footprints
+- Method: live geometry over IPC (`tools/ipc_geometry.py`) → offline checker (`tools/placecheck.py`: rotated courtyards, hole keep-outs, outline; self-test reproduces all 61 live courtyards) → v1 6 conflicts, v2 2, **v3 0** → applied over IPC in one undoable commit (`tools/ipc_apply_placement.py`) → saved by KiCad itself (IPC `board.save()`).
+
+| Ref | Position (rot) | Notes |
+|---|---|---|
+| RV1 | (174.90, 122.35) 0° | bottom-right corner; courtyard 173.73–188.18 × 112.96–126.73 |
+| SW1 | (173.30, 106.70) | **incidental move −0.5 mm x**, to clear the right-edge M3 hole (user-approved) |
+| C3, R11 | x 170.55 | **incidental move −0.5 mm x** (HW-05 allows up to 1.5 mm), for R18/SW1 |
+| R18 | (172.62, 114.68) 90° | between R11 and RV1, below SW1 |
+| R5 | (162.90, 121.90) −90° | moved next to C9 (HW-05) |
+| R19 | (162.90, 117.70) 90° | between C9/R5 and SW3 pin 2 |
+| R16 | (152.50, 90.63) 90° | beside Q3, pads level with Q3 gate/source (HW-04) |
+| R17 | (144.90, 105.15) 0° | west of U1, between R8 and C6 (HW-04) |
+| C5 | (146.35, 108.40) 90° | beside U1 pins 4/5 (HW-14) |
+| C13 | (146.90, 111.90) 90° | ≈1.2 mm from U1 pin 6 (HW-15) |
+| C12 | (135.995, 102.55) 0° | above U2 pins 6/7 (HW-14) |
+| C10 | (134.10, 112.25) −90° | just below U2 pin 1 (HW-14) |
+| C14 | (141.60, 102.24) 90° | beside R7 for now (HW-16 moves R7/R8/C14 to U5) |
+| D7 | (171.70, 98.60) 90° | between C2 and R9 on the OUT trace. The plan's (176.6, 99.0) is inside J3's courtyard |
+| R20 | (171.30, 88.60) 90° | left of SW2, below J1 |
+| J2 | (139.00, 122.90) 0° | USB-C, housing front flush with the bottom edge (fab/courtyard front = +4.15 mm) |
+| F1 | (142.30, 115.00) 90° | beside J2's right VBUS pad (**moved**: the deeper USB-C courtyard covers its old spot) |
+| C8 | (134.70, 115.95) 180° | **moved −3.0 mm x** to open room above J2's CC pins |
+| D6 | (131.00, 117.00) 90° | new left margin, next to J2's left shield leg. ≈5.5 mm from VBUS pad A4/B9; the plan's ~3 mm is not reachable around the USB-C courtyard (deviation) |
+| R21, R22 | (138.10 / 140.10, 115.20) 90° | ≈2 mm from CC1/CC2 pads (≤ 5 mm ✓) |
+
+- Verify (`phase3/drc_after_place.json`): **0 schematic parity issues, 0 courtyard overlaps**. 180 copper violations and 35 unconnected items, all from new and moved parts sitting on Rev A copper, which the Phase 4 rework handles.
+- Note: `lib_footprint_mismatch` now also reports **D6, D7 and J2** (fresh from the library via F8) and F1 (its exclusion is position-keyed and F1 moved). To investigate with HW-18.
