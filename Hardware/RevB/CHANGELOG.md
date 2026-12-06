@@ -305,3 +305,13 @@ Tooling (`tools/copper.py`): live copper dump over IPC; SVG/PNG region render; a
   - GND stubs and a via under R17.2;
   - the U1.4 +3.3V link now over C5.2.
 - DRC after cleanup: shorts 18 → 6, mask bridges 32 → 10, parity 0; unconnected 30 (the links to be re-made in the west-side routing).
+
+### HW-02/HW-13 (PCB): USB-C power entry; HW-16: MOSI/PB0 rework (`phase4/plan_pwr.json`)
+- **+5V now runs almost entirely on F.Cu**: C11 → x 140.2 drop, which keeps Rev A's 2 mm B.Cu hop (vias (140.2, 105.9) and new (140.2, 107.9)) under the +3.3V horizontal → y 113.0 bus → C8.1 (west), F1.1, U4.3 (east). The rest of the Rev A +5V B.Cu trunk (≈ 9 mm) and the via that sat on F1.2 are removed (Appendix C: +5V B.Cu 11.3 mm → 2 mm).
+- **VBUS**: J2 left pair → D6.1 and right pair → F1.2 on F.Cu (0.5 mm). The two pairs are joined by a **4.9 mm B.Cu link** under J2's pad row. Justified: the CC pins lie between the pairs and R21/R22 sit above them; this is the usual USB-C practice.
+- **CC1/CC2**: R21.1/R22.1 straight down into A5/B5 at 0.2 mm, ≥ 0.24 mm from the neighbouring SBU/D± pads.
+- **GND**: R21.2–R22.2 link + via (136.9, 114.29); C8.2 and C10.2 share the via (133.35, 114.60), ≤ 1 mm from C10 pad 2 (HW-14); D6.2 via (131.0, 114.5); J2 A1/B12 and B1/A12 tied to the shield legs. The Rev A GND vertical at x 134.4 (old shield → old C10) and dead micro-B GND stubs under J2 were removed.
+- **SPI1_MOSI**: drops to B.Cu directly under U2 pin 4 (via (137.9, 110.6)) and joins the existing B.Cu run. Its F.Cu run along y 112.25 is gone.
+- **PB0**: via at the end of its U2 stub (135.36, 111.66) → B.Cu along y 113.3 → existing B.Cu hop to U1.15 (its F.Cu run under R21/R22/F1 was removed earlier).
+- Verify: checker clean (after fixing two findings: +5V vs +3.3V crossing → keep the 2 mm hop; CC2 jog 0.063 → 0.24 mm). DRC: **no non-zone errors in the power-entry area**; unconnected 30 → 16; parity 0 (`phase4/drc_after_pwr.json`).
+- D6 VBUS loop: D6.1 → J2 VBUS ≈ 5.6 mm of 0.5 mm trace; D6.2 GND via at 1.1 mm; return through the B.Cu pour to J2's shield legs.
