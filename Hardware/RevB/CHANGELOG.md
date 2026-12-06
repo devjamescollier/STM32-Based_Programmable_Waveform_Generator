@@ -137,3 +137,21 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - **Open:** title block Rev B/date (no MCP tool); U5 unit B/C fields. Pending user choice: hand-edit vs [HUMAN] steps.
 - Validator note: `validate_schematic` reports an indentation-only mismatch in MCP-written field blocks (parens balanced, kicad-cli parses OK); Eeschema normalises it on save.
 - Verify: ERC 0; netlist pin assignments unchanged by this step.
+
+### HW-12: RV1 → Bourns PTV09A (G2-A, user-approved variant)
+- Planned C5848782 (PTV09A-4020F-B103) is absent from the 2026-10-27 snapshot (likely out of stock). **User chose PTV09A-4025F-B103, LCSC C7262626** (Extended, snapshot stock 91, through-hole).
+- Decoded from the Bourns PTV09 datasheet (bourns.com/docs/Product-Datasheets/PTV09.pdf, read 2026-12-05):
+  - "4" = Horizontal/Rear Mount, bushingless (shaft perpendicular to the PCB).
+  - "0" = no detent.
+  - "25" = 25 mm shaft (vs 20 mm in the plan's part; the only difference).
+  - "F" = flat insulated shaft.
+  - "103" = 10 kΩ. The taper letter "B" is not decoded in this datasheet; the user should confirm linear taper on the LCSC page.
+- Footprint `Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical` checked against the datasheet's "Recommended PCB layout (Horizontal/Rear Mount)":
+  - 3 × Ø1.0 mm at 2.5 mm pitch ✓
+  - 2 tab holes, 1.8 × 2.2 mm slots, 10.6 mm outer-to-outer = **8.8 mm c-c** ✓ (KiCad: Ø2.2 mm round at 8.8 mm c-c)
+  - 7.0 mm pin-row-to-tab-line ✓
+  - tabs centred on pin 2 ✓
+  - Tab pads (MP) have no net.
+- Connections unchanged: pin 1 → +3.3V, wiper → PA0, pin 3 → GND.
+- **[HUMAN pending, before ordering] rotation direction:** the datasheet schematic has no CW marking and the front view does not number the terminals. The KiCad footprint also appears mirrored relative to the datasheet layout (which may be drawn as a bottom view). Check a physical PTV09A with a meter: shaft toward you, turn clockwise, and confirm that resistance 1→2 *decreases* (wiper moves toward pin 1 = +3.3V, so PA0 rises). If it increases, swap the RV1 pin-1/pin-3 nets in the schematic before fabrication (plan: do not invert in firmware).
+- Verify: ERC 0; netlist pins unchanged; field/footprint change only. PCB placement and courtyard check in Phase 3.

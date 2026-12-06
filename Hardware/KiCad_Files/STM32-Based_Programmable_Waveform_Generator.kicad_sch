@@ -11711,7 +11711,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical"
 			(at 262.89 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11722,7 +11722,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/PTV09.pdf"
 			(at 262.89 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11777,6 +11777,15 @@
 				)
 			)
 		)
+    (property "LCSC" "C7262626" (at 262.89 139.7 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "MPN" "PTV09A-4025F-B103" (at 262.89 139.7 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "Manufacturer" "Bourns" (at 262.89 139.7 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "3"
 			(uuid "3069a5b7-362d-40c9-8fb3-765e155ca1dd")
 		)
