@@ -17,7 +17,7 @@ Plan: `REV_B_FIX_PLAN.md`. Baseline: `Hardware/RevB/baseline/SUMMARY.md`.
 Further decisions:
 - **D6 = SMF6.0A** (VRWM 6 V) instead of SMF5.0A; LCSC part to be looked up and verified.
 - **Keep the 11 pre-existing `silk_edge_clearance` DRC exclusions** (J1 × 9, J2 × 2). Justification: J1 is a right-angle header and J2 an edge-mount USB receptacle; both are deliberately placed at the board edge, so their footprint courtyard/silk outlines cross Edge.Cuts by design. The silk crossing the edge is clipped off by the fab and has no electrical effect. (The J2 exclusions are revisited when J2 is replaced under HW-13.)
-- **HW-22 extension:** copy every LCSC number from `Manufacturing/JLCPCB/Waveform_Generator_JLCPCB_BOM.csv` into each schematic symbol's `LCSC` field (Rev A schematic fields are empty), so the VER-02 BOM is generated from the schematic.
+- **HW-22 extension:** copy every LCSC number from `Manufacturing/JLCPCB/RevA_archive/Waveform_Generator_JLCPCB_BOM.csv` (archived in the final pre-order pass) into each schematic symbol's `LCSC` field (Rev A schematic fields are empty), so the VER-02 BOM is generated from the schematic.
 - Firmware toolchain (`arm-none-eabi-gcc`) is installed by the user before Phase 7.
 
 ## Phase 2: schematic
@@ -130,7 +130,7 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 - PCB silkscreen labels (SIN/TRI/SQR/AMP/FREQ) follow in Phase 5.
 
 ### HW-22 (partial): schematic hygiene
-- LCSC copied from `Manufacturing/JLCPCB/Waveform_Generator_JLCPCB_BOM.csv` for every unchanged assembled part (C2, C5, C6, C10, C11, D1–D5, J1, J3, Q3, Q4, R1, R3, R4, R8, R9, R15, SW1–SW3, U1, U2, U5); changed and new parts carry their Rev B LCSC numbers (entries above). MPN set on every assembled symbol from the catalog's manufacturer part number.
+- LCSC copied from `Manufacturing/JLCPCB/RevA_archive/Waveform_Generator_JLCPCB_BOM.csv` (archived in the final pre-order pass) for every unchanged assembled part (C2, C5, C6, C10, C11, D1–D5, J1, J3, Q3, Q4, R1, R3, R4, R8, R9, R15, SW1–SW3, U1, U2, U5); changed and new parts carry their Rev B LCSC numbers (entries above). MPN set on every assembled symbol from the catalog's manufacturer part number.
 - Datasheet: kept the vendor links that ship with the KiCad library symbols (U1 ST, U2 Microchip, U5 TI, Q3/Q4 Infineon); all others now use the JLCPCB catalog datasheet link for the LCSC part. This replaces the `lcsc.com/datasheet/<C#>.pdf` and `st.com/…/ldl1117.pdf` URLs written earlier in Phase 2, which were constructed and could not be verified offline.
 - C11 value normalised `100nF` → `100n`.
 - Audit (`tools/audit_fields.py`) remaining gaps: TP1–TP4 (not assembled; excluded from BOM/CPL in VER-02/03), J2 and RV1 (HW-12/HW-13 pending), **U5 units B and C** (MCP tools edit only the first unit of a multi-unit symbol).

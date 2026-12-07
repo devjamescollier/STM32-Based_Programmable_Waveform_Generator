@@ -117,7 +117,7 @@ Rev B production files are in the [`Manufacturing`](Manufacturing/) directory:
 | [`Gerbers`](Manufacturing/Gerbers/) | Individual Rev B Gerber and Excellon drill files |
 | [`Assembly/STM32-Based_Programmable_Waveform_Generator-RevB-all-pos.csv`](Manufacturing/Assembly/STM32-Based_Programmable_Waveform_Generator-RevB-all-pos.csv) | KiCad component position file (generic pick-and-place) |
 
-The Rev A files (`Waveform_Generator_Gerbers.zip`, `Waveform_Generator_JLCPCB_BOM.csv`, `Waveform_Generator_JLCPCB_CPL.csv` and `Assembly/…-all-pos.csv`) are kept for reference. **Do not order from them.**
+The Rev A JLCPCB files are archived in [`JLCPCB/RevA_archive/`](Manufacturing/JLCPCB/RevA_archive/) (with `Assembly/…-all-pos.csv` for Rev A positions) for reference only. **Do not order from them.** `Manufacturing/JLCPCB/` holds only the Rev B upload files and [`UPLOAD_CHECKLIST.md`](Manufacturing/JLCPCB/UPLOAD_CHECKLIST.md).
 
 ### Ordering from JLCPCB
 
@@ -173,7 +173,7 @@ STM32-Based_Programmable_Waveform_Generator
 ├── Manufacturing
 │   ├── Assembly                                                                Generic position files (RevB and Rev A)
 │   ├── Gerbers                                                                 Rev B Gerber (.gbr) and Excellon drill (PTH, NPTH) files
-│   └── JLCPCB                                                                  JLCPCB upload files: Waveform_Generator_RevB_* (Rev A files kept for reference)
+│   └── JLCPCB                                                                  Rev B upload files + UPLOAD_CHECKLIST.md; Rev A in RevA_archive/
 ├── Software
 │   ├── LICENSE                                                                 MIT License for firmware
 │   ├── main.c                                                                  Rev A firmware (reference only)
