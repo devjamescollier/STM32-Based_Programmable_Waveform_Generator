@@ -604,3 +604,11 @@ Tools: `tools/gnd_path.py` (rasterised 0.05 mm shortest GND copper path on one l
 
 ### HW-12: taper closed (user, 2026-12-06)
 - RV1 PTV09A-4025F-B103 is **linear**. Distributor listings for the exact part number: **RS Components stock no. 181-4488** (Electrical Taper = Linear) and **Farnell/element14 order code 2519597** (Track Taper = Linear). Bourns' datasheet numbers every B-series curve (B0–B5), and the bare "B" in this part number isn't decoded there, so these listings are the confirmation. LCSC (C7262626) lists no taper. HW-12 is fully closed.
+
+### HW-24a: KiCad-normalised schematic formatting (no content change; user-approved, 2026-12-06)
+- On quitting KiCad before the final pre-order pass, KiCad rewrote the schematic at 21:05:10 even though "Don't Save" was chosen. It re-serialised the MCP-written C15, #PWR056 and #PWR057 blocks in its own tab-indented format and order (+258 / −208 lines).
+- Checked against `896a49a`:
+  - pin → net map and components (ref, value, footprint, all fields) identical;
+  - 123 placed symbols, same UUIDs, 0 with any change in library, position, reference or properties;
+  - wires 187, junctions 31, labels 7, no-connects 20, text 15 unchanged.
+- Committed so the stored file matches what KiCad writes, which should stop the recurring rewrite.
