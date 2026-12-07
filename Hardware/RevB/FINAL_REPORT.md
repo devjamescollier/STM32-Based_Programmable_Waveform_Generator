@@ -21,9 +21,9 @@ Status: **Done**, **Partial** (done, but a plan target was not fully met), or **
 
 | ID | Status | Files | Verification evidence |
 |---|---|---|---|
-| HW-01 | Human pending | sch, pcb | U4 LDL1117S33R C435835; C7 10 µF 1206 ceramic. ERC 0. **[HUMAN]** confirm that ~14–20 µF effective ceramic on +3.3V is in the LDL1117 stable region (datasheet); otherwise C7 → 4.7 µF. |
+| HW-01 | Done | sch, pcb | U4 LDL1117S33R C435835. User datasheet review: stable for C_OUT 1–22 µF; +3.3V has 20.3 µF nominal ceramic, so **don't add more**. Pinout per Table 1 confirms the drop-in. C7 is now a 10 µF 0805 (C15850; HW-24), same nominal value. |
 | HW-02 | Partial | sch, pcb | D6 SMF6.0A, cathode on `/VBUS`. Netlist D6.1 = /VBUS, D6.2 = GND. D6 is **≈ 5.6 mm** of trace from J2 VBUS (plan ~3 mm; the USB-C courtyard prevents closer). |
-| HW-03 | Done | sch, pcb | C8 4.7 µF tantalum C7187, polarised symbol, + on +5V. VBUS capacitance ≈ 5.3 µF ≤ 10 µF. UUID restored before F8 (`tools/check_uuid_links.py`). |
+| HW-03 | Done | sch, pcb | C8 4.7 µF tantalum C7187, polarised symbol, + on +5V. +5V capacitance with C15 (HW-24) and C11: 5.8 µF nominal, **6.38 µF** with +10 % tolerance ≤ 10 µF. UUID restored before F8 (`tools/check_uuid_links.py`). |
 | HW-04 | Done | sch, pcb | R16 PB5→GND, R17 PB9→+3.3V, both 100 kΩ (C149504). Netlist per Appendix F. |
 | HW-05 | Done | sch, pcb | R5/R11 2.7 kΩ, C3/C9 330 nF, R18/R19 330 Ω; nets SW1_RAW/SW3_RAW. Contact 1.15 mA, release τ 0.83 ms. |
 | HW-06 | Done | sch, pcb | R20 2.7 kΩ at (184.0, 90.6), 3.5 mm B.Cu hop to SW2 (justified). |
@@ -32,7 +32,7 @@ Status: **Done**, **Partial** (done, but a plan target was not fully met), or **
 | HW-09 | Done | sch, pcb | C14 10 pF C0G across R7 (pole 2.02 MHz). |
 | HW-10 | Human pending | sch, pcb | D7 SMF5.0CA on `/OUT`. **[HUMAN]** leakage is 400 µA max at 5 V per the catalog; check the J3 DC offset and distortion at bring-up. |
 | HW-11 | Done | — | G1-A: no change beyond HW-07…10. HPF corner 1.6 Hz into 10 kΩ. |
-| HW-12 | Human pending | sch, pcb | RV1 PTV09A C7262626; footprint checked against the datasheet; MP tabs left unconnected (insulated shaft). **[HUMAN, before ordering]** check rotation direction (CW = increase) on a real part; also confirm "B" = linear taper on LCSC. |
+| HW-12 | Done (taper open) | sch, pcb, fw | RV1 PTV09A C7262626. **Rotation:** pin 3 is the CW end (datasheet p. 4), so the firmware inverts the averaged ADC value (`ADC_ReadFiltered`): clockwise = increase. **Footprint:** pins, pitch and the 7.0 mm tab line match; tabs 8.8 mm c-c (datasheet's 10.6 mm is outside-to-outside across the 1.8 mm slots), confirmed by LCSC's own footprint (8.6 mm c-c ovals); round Ø2.2 plated holes instead of 1.8 × 2.2 slots (JLCPCB can't plate that slot). RV1 not moved. **Taper:** LCSC lists none, so "Linear" is unconfirmed (open). MP tabs unconnected (insulated shaft). |
 | HW-13 | Done | sch, pcb | J2 USB-C C165948; R21/R22 5.1 kΩ; PWR_FLAG on GND (justified); VBUS pairs joined by a 4.9 mm B.Cu link. |
 | HW-14 | Partial | pcb | C12 at U2 VREF/GND, C10 at U2.1, C5/C6 GND vias ≤ 1 mm, U5 pin-4 via at 0.9 mm. U5 → C11 via-to-via **11.9 mm** (target ≤ 6 mm). Pre-order check: no F.Cu path (C11.2 pocket enclosed by U5B_OUT/+5V); return ≈ 14.5 mm via the unbroken B.Cu plane. **Accepted by the user.** |
 | HW-15 | Done | sch, pcb | C13 100 nF ≈ 1.2 mm from U1 pin 6; C4 → 10 nF; reset τ 0.30 ms. |
@@ -44,6 +44,7 @@ Status: **Done**, **Partial** (done, but a plan target was not fully met), or **
 | HW-21 | Partial | sch, pcb | Outline 62 × 48 mm; H1–H4 M3 NPTH at (129.95, 123.55), (129.95, 87.0), (155.5, 82.55), (184.95, 108.0). **Fiducials not added** (optional; JLCPCB doesn't need them here). |
 | HW-22 | Done | sch | LCSC/MPN/datasheet on every assembled symbol; title block Rev B; U5 units B/C fields. |
 | HW-23 | Done (report) | — | 18 gaps < 0.25 mm (all ≥ 0.20 per DRC); none trivially nudgeable, so none nudged. `phase4/hw23_gaps_before.txt`. |
+| HW-24 | Done | sch, pcb | New (user datasheet review, LDL1117 DS §6.2). C15 1 µF X7R 50 V 0805 (C28323, Basic) at U4 input: **0.92 mm from pin 3**, GND via 0.53 mm. To fit, C7 → 10 µF 0805 (C15850, Basic) between pins 2 and 1; +3.3V feed to C5/U1 via a 4.3 mm B.Cu hop. DRC 0/0/0/0. One F8 incident (stale in-memory schematic), recovered from git; see CHANGELOG. |
 | FW-00 | Done | `Software/firmware/` | CMake + arm-none-eabi-gcc 15.3.1, vendored CubeC0 HAL/CMSIS. Build: 0 errors, **0 app warnings** (`-Werror`). |
 | FW-01 | Done | main.c | HSI48 ÷1 = 48 MHz, 1 WS set **before** raising SYSCLK (CubeC0 v1.3.1 errata). |
 | FW-02 | Done | main.c | Timer clock from `HAL_RCC_GetPCLK1Freq()` (×2 if APB ≠ 1); no TIM14. |
@@ -60,9 +61,9 @@ Status: **Done**, **Partial** (done, but a plan target was not fully met), or **
 | DOC-02 | Done | CHANGELOG, pcb, Gerbers | PCB title block A → B (it had been missed); Gerbers re-exported (only revision and timestamps differ); DRC 0/0/0. |
 | DOC-03 | Done | README.md | Rev B file table, JLCPCB steps, VER-06 checklist, U1 pre-order, THT parts. |
 | VER-01 | Done | `release/` | ERC 0; DRC 0/0/0/0; Appendix F 61 explained / 0 unexplained / 0 missing. |
-| VER-02 | Done | RevB BOM | 36 lines / 57 placements, all LCSC numbers verified against MPN and package (`release/ver02_bom_check.md`). |
-| VER-03 | Done | RevB CPL | 57 rows, Rev A convention (Y negated), every designator once (`release/ver03_cpl_oriented.txt`). |
-| VER-04 | Done | Gerbers, zip | Closed 62.00 × 48.00 outline; NPTH 6. Re-exported under DOC-02 (revision B) and after the pre-order check: **PTH 135 = 103 vias + 32 pads**. |
+| VER-02 | Done | RevB BOM | 37 lines / 58 placements (after HW-24), all LCSC numbers verified against MPN and package (`release/ver02_bom_check.md`). |
+| VER-03 | Done | RevB CPL | 58 rows (after HW-24), Rev A convention (Y negated), every designator once (`release/ver03_cpl_oriented.txt`). |
+| VER-04 | Done | Gerbers, zip | Closed 62.00 × 48.00 outline; NPTH 6. Re-exported under DOC-02 (revision B) after the pre-order check and after HW-24: **PTH 138 = 106 vias + 32 pads**. Regenerated with `tools/release_outputs.sh`. |
 | VER-05 | Done | Docs/Images | Schematic PDF/PNG, layout, 3D render, position file. J2/RV1 have no 3D body (no STEP in the KiCad library). |
 | VER-06 | Human pending | — | JLCPCB preview checklist (§6 below). |
 | VER-07 | Human pending | — | Option bytes on the first board (§6). |
@@ -90,16 +91,17 @@ The remaining 9 exclusions are justified: J1 is a right-angle header deliberatel
 
 | | Rev A | Rev B |
 |---|---|---|
-| Lines / Extended lines | 25 / 10 | 36 / 18 |
-| Placements | — | 57 |
-| Parts cost per board | ≈ USD 3.94 | **≈ USD 5.78** (+1.84; mostly the PTV09A pot at 1.59) |
+| Lines / Extended lines | 25 / 10 | 37 / 18 |
+| Placements | — | 58 |
+| Parts cost per board | ≈ USD 3.94 | **≈ USD 5.85** (+1.91; mostly the PTV09A pot at 1.59) |
 
 Excluded: U1 (not in the snapshot) and JLCPCB setup and Extended-part fees (about USD 3 per Extended line per order).
 
 | Ref | Change | LCSC | Type | Stock |
 |---|---|---|---|---|
 | U4 | LM1117 → LDL1117S33R | C435835 | Ext | 23 017 |
-| C7 | tantalum → 10 µF 1206 X5R | C9807 | Ext | 210 680 |
+| C7 | tantalum → 10 µF 0805 X5R (HW-24; same part as C6) | C15850 | Basic | 3 710 191 |
+| C15 | new 1 µF 50 V X7R 0805, LDL1117 input (HW-24) | C28323 | Basic | 2 117 383 |
 | C8 | → 4.7 µF tantalum A | C7187 | Ext | 241 696 |
 | D6 | new SMF6.0A | C123790 | Ext | 116 792 |
 | D7 | new SMF5.0CA | C364279 | Ext | 131 078 |
@@ -129,7 +131,9 @@ Excluded: U1 (not in the snapshot) and JLCPCB setup and Extended-part fees (abou
 - **Sample ISR ≈ 2.8–2.9 µs (estimate)** against the < 2.5 µs target; ≈ 57 % CPU at 200 kS/s. Measure in VER-08. If it is too slow, move the ISR to RAM or lower the 200 kS/s cap.
 - **Layout targets not fully met:** D6 at 5.6 mm, U5B_INV 9.2 mm, SCK two B.Cu hops (hop 1 flanked on its north side only), U5 decoupling return ≈ 14.5 mm through the B.Cu plane (no F.Cu path; accepted by the user), total B.Cu +7 mm; 18 gaps between 0.20 and 0.25 mm.
 - **D7 leakage** (400 µA max at 5 V, unspecified at ≤ 1.55 V) may add offset or distortion. Check at bring-up.
-- **LDL1117 ceramic stability** with ≈ 14–20 µF effective: datasheet check pending (HW-01).
+- **+3.3V ceramic is near the LDL1117's characterised 22 µF limit** (20.3 µF nominal): don't add capacitance to +3.3V.
+- **RV1 taper** not confirmed as linear on LCSC (HW-12).
+- **+3.3V feed to C5/U1** now crosses a 4.3 mm B.Cu hop (HW-24), so the GND plane is cut there; stitching vias are nearby.
 - **Supply:** U1 not in JLCPCB stock at snapshot time; RV1 stock 91. Recheck live.
 - **No fiducials**; J2 and RV1 have no 3D bodies (render only).
 - **Unit metadata:** the library update removed KiCad's per-footprint `(units …)` data. It doesn't affect fabrication; one F8 ("Update unit metadata") restores it (optional).
@@ -140,7 +144,7 @@ Excluded: U1 (not in the snapshot) and JLCPCB setup and Extended-part fees (abou
 1. Before ordering:
    - Recheck live stock of U1 C5456169, RV1 C7262626 and the Extended parts.
    - Pre-order U1 into your JLCPCB parts library if it isn't in assembly stock.
-   - Do the HW-12 rotation check and the HW-01 datasheet check.
+   - Confirm RV1's taper is linear with the supplier, or check it on receipt (HW-12).
 2. jlcpcb.com → Order now → **Add Gerber file**: `Manufacturing/JLCPCB/Waveform_Generator_RevB_Gerbers.zip`. Check that it detects **2 layers, 62 × 48 mm**. Keep 1.6 mm FR-4 and HASL or ENIG.
 3. Turn on **PCB Assembly** → Assemble top side → Confirm.
 4. Upload `Waveform_Generator_RevB_JLCPCB_BOM.csv` and `Waveform_Generator_RevB_JLCPCB_CPL.csv` → Process BOM & CPL. Every line should match. TP1–TP4 and H1–H4 aren't in the files.
@@ -171,7 +175,7 @@ If a part is wrong, fix the rotation in the CPL (JLCPCB's preview offset, not th
 
 ## 7. Designators moved from silkscreen to F.Fab, and why
 
-You asked for silkscreen designators wherever they fit. Every F.Fab designator was re-tried at 1.0 mm text against pads, holes, outlines, other designators and the new labels. **J1, SW1 and SW3 went back to silkscreen.** These **11** stay on F.Fab, so they appear in assembly and fab drawings but aren't printed:
+You asked for silkscreen designators wherever they fit. Every F.Fab designator was re-tried at 1.0 mm text against pads, holes, outlines, other designators and the new labels. **J1, SW1 and SW3 went back to silkscreen.** These **13** stay on F.Fab, so they appear in assembly and fab drawings but aren't printed:
 
 | Designator(s) | Why not on silkscreen |
 |---|---|
@@ -179,14 +183,14 @@ You asked for silkscreen designators wherever they fit. Every F.Fab designator w
 | D1, D2, D3, D4, D5 | The only clear spots beside the LEDs carry the functional labels SIN / TRI / SQR / AMP / FREQ (HW-19). |
 | SW2 | The space around it holds RESET, R20, C4 and the J1 pin labels. |
 | H1 | Mounting hole with no assembly role. Its space holds D6 and the "5V USB" label. |
+| C7, R6 | Since HW-24, C7 (now 0805) sits in the pocket between U4, U1, R6 and D4. Neither designator has a clear 1.0 mm spot among the U1 pads, PB0 copper and the D4/D5 text. |
 
-16 other designators were moved on the silkscreen to clear spots; their positions are in the CHANGELOG (Phase 5).
+16 other designators were moved on the silkscreen to clear spots (CHANGELOG, Phase 5). Under HW-24, C15 and F1 were also re-placed on the silkscreen.
 
 ## 8. Human actions still open
 
-1. HW-01: LDL1117 stability check in the datasheet.
-2. HW-12: PTV09A rotation direction and "B" taper, before ordering.
-3. VER-06: JLCPCB preview checklist (§6).
-4. VER-07: option bytes on the first board.
-5. VER-08 / HW-10: bring-up per Appendix G, including D7 leakage and ISR timing.
-6. Optional: one F8 "Update unit metadata"; recheck live stock.
+1. HW-12: confirm the RV1 taper is linear (supplier or on receipt). HW-01 and the rotation check are done.
+2. VER-06: JLCPCB preview checklist (§6).
+3. VER-07: option bytes on the first board.
+4. VER-08 / HW-10: bring-up per Appendix G, including D7 leakage and ISR timing.
+5. Recheck live stock (unit metadata already restored by F8).

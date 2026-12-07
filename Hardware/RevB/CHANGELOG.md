@@ -41,7 +41,7 @@ Part data: local JLCPCB catalog snapshot dated 2026-10-27 (not live stock; reche
 
 ### HW-03: C8 → 4.7 µF tantalum, polarized symbol
 - C8: symbol `Device:C_Polarized` (pin 1 = + on +5V, unchanged net), Value `4.7u`, LCSC **C7187** (Kyocera AVX TAJA475K016RNJ, 4.7 µF 16 V A-case, 4 Ω ESR, Extended, snapshot stock 241 696). Footprint unchanged (`CP_EIA-3216-18_Kemet-A`).
-- VBUS attach capacitance with tolerance: 4.7 µF × 1.1 + C10's 0.1 µF ≈ **5.3 µF ≤ 10 µF** (USB 2.0 limit). Under G3-C, C8/C10 stay downstream of F1, so the same figure applies.
+- VBUS attach capacitance with tolerance: 4.7 µF × 1.1 + C10's 0.1 µF ≈ **5.3 µF ≤ 10 µF** (USB 2.0 limit). *Correction (HW-24): the second +5V capacitor is C11 (U5 decoupling), not C10 (+3.3V); the value is the same. Updated budget with C15 under HW-24.* Under G3-C, C8/C10 stay downstream of F1, so the same figure applies.
 - Verify: ERC 0; netlist pins unchanged; fields only. PCB anode-mark check follows in Phase 3.
 
 ### HW-04: Q3/Q4 gate bias (R16, R17)
@@ -588,3 +588,16 @@ Tools: `tools/gnd_path.py` (rasterised 0.05 mm shortest GND copper path on one l
     - C7 (151.0, 116.4) 0°: +3.3V pad ← U4.2 (up, then east); GND pad → U4.1, plus a via (152.25, 117.55).
     - The x 145.0 +3.3V feed to C5/U1 is cut at y 114.9 → via → **4.3 mm B.Cu hop** → via on U4.2's trace (148.7, 117.0).
     - Removed: old C7 +3.3V jog, old C7.2 GND run and its via (150.95, 116.0).
+- **PCB (after the user's F8 "Change C7 footprint" and the C15/C7 placement via the Properties dialog, which keeps 3D models):**
+  - Placement verified over IPC: C15 (146.7, 116.2) 0°, pads +5V 145.75 / GND 147.65; C7 (151.0, 116.4) 0°, pads +3.3V 150.05 / GND 151.95; both have their 3D models and the correct LCSC numbers.
+  - Copper plan `phase4/plan_hw24_c15_c7.json` re-checked on the live snapshot (all 9 deletions present, clean), applied in one IPC commit (deleted 9, created 9 segments + 4 vias), zones refilled, saved by KiCad.
+  - Distances (pad-edge gaps): **C15.1 (+5V) → U4 pin 3: 0.92 mm ✓**; C15.2 (GND) → its via: 0.53 mm from the pad edge to the via centre (≤ 1 mm ✓); C15.2 → U4 pin 1: 2.29 mm, because C7 sits between them (the GND return is via → plane → U4.1's via). C7: 0.73 mm to pin 2, 0.72 mm to pin 1.
+  - +3.3V feed to C5/U1 (HW-17 path) now includes a 4.3 mm B.Cu hop, 0.5 mm wide, 2 vias. Clear of the PB0/MOSI B.Cu runs.
+  - Designators: C15 → (146.7, 114.2) and F1 → (141.8, 111.52, 90°) on silkscreen. **C7 and R6 → F.Fab**: `ipc_refplace.py` found no clear 1.0 mm spot (the east pocket and the U1/D4 area are full of pads, PB0 copper and other text).
+- **DRC** (`release/drc_hw24.json`, `--schematic-parity --refill-zones`): **0 errors, 0 warnings, 0 unconnected, 0 parity**; only the 9 J1 `silk_edge_clearance` exclusions.
+- **VBUS/+5V capacitance budget:** the +5V net holds C8 4.7 µF + C15 1 µF + C11 0.1 µF = 5.8 µF nominal; with +10 % tolerance on each, **6.38 µF ≤ 10 µF** (USB 2.0). VBUS before F1 has no capacitors.
+- **Release outputs** regenerated with the new `tools/release_outputs.sh`, which records the VER-02…05 commands:
+  - BOM: **37 lines / 58 placements**. C7 joins C6 on C15850; C15 is a new line on C28323; C2 stays alone on C9807. Parts ≈ USD 5.85 per board at 10 boards.
+  - CPL: 58 rows = BOM designators.
+  - Gerbers revision B, zip 12 files. Drill **PTH 138 = 106 vias + 32 THT pads**, NPTH 6.
+  - Position file, layout PNG, 3D render, schematic PDF/PNG.

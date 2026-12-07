@@ -1,14 +1,15 @@
 | Designators | LCSC | MPN (schematic) | MPN (catalog) | Package (catalog) | Type | Stock (2026-10-27) | Unit price @10 boards (USD) | Check |
 |---|---|---|---|---|---|---|---|---|
 | C1 | C77063 | GRM2165C1H472JA01D | GRM2165C1H472JA01D | 0805 | Extended | 52271 | 0.0399 | ✓ |
-| C2, C7 | C9807 | CL31A106KAHNNNE | CL31A106KAHNNNE | 1206 | Extended | 210680 | 0.0555 | ✓ |
+| C2 | C9807 | CL31A106KAHNNNE | CL31A106KAHNNNE | 1206 | Extended | 210680 | 0.0555 | ✓ |
 | C3, C9 | C1740 | 0805B334K500NT | 0805B334K500NT | 0805 | Preferred | 117377 | 0.0207 | ✓ |
 | C4 | C1710 | CL21B103KBANNNC | CL21B103KBANNNC | 0805 | Basic | 1669883 | 0.0115 | ✓ |
 | C5, C10, C11 | C49678 | CC0805KRX7R9BB104 | CC0805KRX7R9BB104 | 0805 | Basic | 21550379 | 0.0189 | ✓ |
-| C6 | C15850 | CL21A106KAYNNNE | CL21A106KAYNNNE | 0805 | Basic | 3710191 | 0.0692 | ✓ |
+| C6, C7 | C15850 | CL21A106KAYNNNE | CL21A106KAYNNNE | 0805 | Basic | 3710191 | 0.0692 | ✓ |
 | C8 | C7187 | TAJA475K016RNJ | TAJA475K016RNJ | CASE-A-3216-18(mm) | Extended | 241696 | 0.1913 | ✓ |
 | C12, C13 | C1525 | CL05B104KO5NNNC | CL05B104KO5NNNC | 0402 | Basic | 22560770 | 0.0043 | ✓ |
 | C14 | C157608 | 0805CG100J500NT | 0805CG100J500NT | 0805 | Extended | 111860 | 0.0103 | ✓ |
+| C15 | C28323 | CL21B105KBFNNNE | CL21B105KBFNNNE | 0805 | Basic | 2117383 | 0.051 | ✓ |
 | D1, D2, D3, D4, D5 | C84256 | NCD0805R1 | NCD0805R1 | 0805 | Basic | 3971921 | 0.0135 | ✓ |
 | D6 | C123790 | SMF6.0A | SMF6.0A | SOD-123FL | Extended | 116792 | 0.0371 | ✓ |
 | D7 | C364279 | SMF5.0CA | SMF5.0CA | SOD-123FL | Extended | 131078 | 0.0368 | ✓ |
@@ -37,7 +38,4 @@
 | U4 | C435835 | LDL1117S33R | LDL1117S33R | SOT-223-4 | Extended | 23017 | 0.4229 | ✓ |
 | U5 | C27204 | TLV2372IDR | TLV2372IDR | SOIC-8 | Extended | 39823 | 0.3569 | ✓ |
 
-Lines: 36; placements: 57; Extended lines: 18; not in snapshot: ['C5456169']; parts cost per board at 10 boards ≈ USD 5.78 (excludes JLCPCB setup/Extended fees and those not in snapshot).
-
-BOM delta (snapshot prices, 10 boards): Rev A 25 lines / 10 Extended / parts ≈ USD 3.94 per board (not in snapshot: ['C2931352', 'C5456169']);
-Rev B 36 lines / 18 Extended / parts ≈ USD 5.78 per board (not in snapshot: ['C5456169']). Difference ≈ USD +1.84 per board, before U1 and JLCPCB fees.
+Lines: 37; placements: 58; Extended lines: 18; not in snapshot: ['C5456169']; parts cost per board at 10 boards ≈ USD 5.85 (excludes JLCPCB setup/Extended fees and those not in snapshot).
