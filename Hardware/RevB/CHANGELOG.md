@@ -601,3 +601,6 @@ Tools: `tools/gnd_path.py` (rasterised 0.05 mm shortest GND copper path on one l
   - CPL: 58 rows = BOM designators.
   - Gerbers revision B, zip 12 files. Drill **PTH 138 = 106 vias + 32 THT pads**, NPTH 6.
   - Position file, layout PNG, 3D render, schematic PDF/PNG.
+
+### HW-12: taper closed (user, 2026-12-06)
+- RV1 PTV09A-4025F-B103 is **linear**. Distributor listings for the exact part number: **RS Components stock no. 181-4488** (Electrical Taper = Linear) and **Farnell/element14 order code 2519597** (Track Taper = Linear). Bourns' datasheet numbers every B-series curve (B0–B5), and the bare "B" in this part number isn't decoded there, so these listings are the confirmation. LCSC (C7262626) lists no taper. HW-12 is fully closed.

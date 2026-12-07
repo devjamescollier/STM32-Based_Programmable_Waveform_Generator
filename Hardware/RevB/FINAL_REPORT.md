@@ -32,7 +32,7 @@ Status: **Done**, **Partial** (done, but a plan target was not fully met), or **
 | HW-09 | Done | sch, pcb | C14 10 pF C0G across R7 (pole 2.02 MHz). |
 | HW-10 | Human pending | sch, pcb | D7 SMF5.0CA on `/OUT`. **[HUMAN]** leakage is 400 µA max at 5 V per the catalog; check the J3 DC offset and distortion at bring-up. |
 | HW-11 | Done | — | G1-A: no change beyond HW-07…10. HPF corner 1.6 Hz into 10 kΩ. |
-| HW-12 | Done (taper open) | sch, pcb, fw | RV1 PTV09A C7262626. **Rotation:** pin 3 is the CW end (datasheet p. 4), so the firmware inverts the averaged ADC value (`ADC_ReadFiltered`): clockwise = increase. **Footprint:** pins, pitch and the 7.0 mm tab line match; tabs 8.8 mm c-c (datasheet's 10.6 mm is outside-to-outside across the 1.8 mm slots), confirmed by LCSC's own footprint (8.6 mm c-c ovals); round Ø2.2 plated holes instead of 1.8 × 2.2 slots (JLCPCB can't plate that slot). RV1 not moved. **Taper:** LCSC lists none, so "Linear" is unconfirmed (open). MP tabs unconnected (insulated shaft). |
+| HW-12 | Done | sch, pcb, fw | RV1 PTV09A C7262626. **Rotation:** pin 3 is the CW end (datasheet p. 4), so the firmware inverts the averaged ADC value (`ADC_ReadFiltered`): clockwise = increase. **Footprint:** pins, pitch and the 7.0 mm tab line match; tabs 8.8 mm c-c (datasheet's 10.6 mm is outside-to-outside across the 1.8 mm slots), confirmed by LCSC's own footprint (8.6 mm c-c ovals); round Ø2.2 plated holes instead of 1.8 × 2.2 slots (JLCPCB can't plate that slot). RV1 not moved. **Taper: linear**, confirmed by user from distributor listings for the exact part number: RS Components 181-4488 (Electrical Taper = Linear) and Farnell/element14 2519597 (Track Taper = Linear); LCSC lists no taper. MP tabs unconnected (insulated shaft). |
 | HW-13 | Done | sch, pcb | J2 USB-C C165948; R21/R22 5.1 kΩ; PWR_FLAG on GND (justified); VBUS pairs joined by a 4.9 mm B.Cu link. |
 | HW-14 | Partial | pcb | C12 at U2 VREF/GND, C10 at U2.1, C5/C6 GND vias ≤ 1 mm, U5 pin-4 via at 0.9 mm. U5 → C11 via-to-via **11.9 mm** (target ≤ 6 mm). Pre-order check: no F.Cu path (C11.2 pocket enclosed by U5B_OUT/+5V); return ≈ 14.5 mm via the unbroken B.Cu plane. **Accepted by the user.** |
 | HW-15 | Done | sch, pcb | C13 100 nF ≈ 1.2 mm from U1 pin 6; C4 → 10 nF; reset τ 0.30 ms. |
@@ -132,7 +132,6 @@ Excluded: U1 (not in the snapshot) and JLCPCB setup and Extended-part fees (abou
 - **Layout targets not fully met:** D6 at 5.6 mm, U5B_INV 9.2 mm, SCK two B.Cu hops (hop 1 flanked on its north side only), U5 decoupling return ≈ 14.5 mm through the B.Cu plane (no F.Cu path; accepted by the user), total B.Cu +7 mm; 18 gaps between 0.20 and 0.25 mm.
 - **D7 leakage** (400 µA max at 5 V, unspecified at ≤ 1.55 V) may add offset or distortion. Check at bring-up.
 - **+3.3V ceramic is near the LDL1117's characterised 22 µF limit** (20.3 µF nominal): don't add capacitance to +3.3V.
-- **RV1 taper** not confirmed as linear on LCSC (HW-12).
 - **+3.3V feed to C5/U1** now crosses a 4.3 mm B.Cu hop (HW-24), so the GND plane is cut there; stitching vias are nearby.
 - **Supply:** U1 not in JLCPCB stock at snapshot time; RV1 stock 91. Recheck live.
 - **No fiducials**; J2 and RV1 have no 3D bodies (render only).
@@ -144,7 +143,6 @@ Excluded: U1 (not in the snapshot) and JLCPCB setup and Extended-part fees (abou
 1. Before ordering:
    - Recheck live stock of U1 C5456169, RV1 C7262626 and the Extended parts.
    - Pre-order U1 into your JLCPCB parts library if it isn't in assembly stock.
-   - Confirm RV1's taper is linear with the supplier, or check it on receipt (HW-12).
 2. jlcpcb.com → Order now → **Add Gerber file**: `Manufacturing/JLCPCB/Waveform_Generator_RevB_Gerbers.zip`. Check that it detects **2 layers, 62 × 48 mm**. Keep 1.6 mm FR-4 and HASL or ENIG.
 3. Turn on **PCB Assembly** → Assemble top side → Confirm.
 4. Upload `Waveform_Generator_RevB_JLCPCB_BOM.csv` and `Waveform_Generator_RevB_JLCPCB_CPL.csv` → Process BOM & CPL. Every line should match. TP1–TP4 and H1–H4 aren't in the files.
@@ -189,8 +187,7 @@ You asked for silkscreen designators wherever they fit. Every F.Fab designator w
 
 ## 8. Human actions still open
 
-1. HW-12: confirm the RV1 taper is linear (supplier or on receipt). HW-01 and the rotation check are done.
-2. VER-06: JLCPCB preview checklist (§6).
-3. VER-07: option bytes on the first board.
-4. VER-08 / HW-10: bring-up per Appendix G, including D7 leakage and ISR timing.
-5. Recheck live stock (unit metadata already restored by F8).
+1. VER-06: JLCPCB preview checklist (§6).
+2. VER-07: option bytes on the first board.
+3. VER-08 / HW-10: bring-up per Appendix G, including D7 leakage and ISR timing.
+4. Recheck live stock (unit metadata already restored by F8).
