@@ -160,7 +160,7 @@ Excluded: U1 (not in the snapshot) and JLCPCB setup and Extended-part fees (abou
 | D7 SMF5.0CA | bidirectional: either way is fine |
 | C8 tantalum | band (+) on the + mark (+5V) |
 | J2 USB-C | opening at the board edge, shell legs in the slots |
-| RV1 | shaft toward the board edge, tabs in their holes |
+| RV1 | pins and tabs in their holes; shaft pointing straight up from the board (3D preview) |
 | F1 | on its pads (not polarised) |
 
 If a part is wrong, fix the rotation in the CPL (JLCPCB's preview offset, not the KiCad file) and note it in the CHANGELOG.

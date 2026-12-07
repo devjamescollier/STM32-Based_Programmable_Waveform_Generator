@@ -57,7 +57,7 @@ Directions are as seen in the preview with the board's top edge (the J1 SWD head
 | D7 SMF5.0CA | 270 | bidirectional: either way is fine |
 | C8 tantalum | 180 | **+ band on the right** (+5V side) |
 | J2 USB-C | 0 | opening facing the **bottom edge**, pin row toward the board centre |
-| RV1 PTV09A | 0 | pin column on the **left**, mounting tabs 7 mm to its right, shaft pointing **right, off the board edge** |
+| RV1 PTV09A | 0 | pin column on the **left**, mounting tabs 7 mm to its right; in the 3D preview the **shaft points straight up** from the board (top adjustment) |
 
 **Watch most closely:** the packages whose zero-orientation commonly differs between KiCad and JLCPCB's library are SOT-223 (U4), SOT-23 (Q3/Q4), SOD-123F (D6), tantalum (C8), LEDs, and USB-C (J2). These offsets can't be verified offline; the preview decides.
 

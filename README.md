@@ -136,7 +136,7 @@ The Rev A files (`Waveform_Generator_Gerbers.zip`, `Waveform_Generator_JLCPCB_BO
 | D7 SMF5.0CA | Bidirectional: either way round is electrically fine |
 | C8 tantalum | Band (+) toward the + mark (+5V) |
 | J2 USB-C | Opening faces the board edge; shell legs in their slots |
-| RV1 PTV09A | Shaft toward the board edge |
+| RV1 PTV09A | Pins and tabs in their holes; shaft points straight up from the board |
 | F1 polyfuse | Not polarized; check it sits on its pads |
 
 > **Pre-order:** U1 (STM32C031K6T6, LCSC C5456169) was not in JLCPCB's assembly stock in the 2026-10-27 catalog snapshot. Pre-order it into your JLCPCB parts library before ordering, and recheck live stock for all Extended parts (RV1 had low stock).
