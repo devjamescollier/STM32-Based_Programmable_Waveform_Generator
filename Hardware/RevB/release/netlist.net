@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "/Users/jamescollier/Desktop/STM32-Based_Programmable_Waveform_Generator/Hardware/KiCad_Files/STM32-Based_Programmable_Waveform_Generator.kicad_sch")
-		(date "2026-12-06T12:52:51")
+		(source "Hardware/KiCad_Files/STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+		(date "2026-12-06T20:38:06")
 		(tool "Eeschema 10.0.5")
 		(sheet
 			(number "1")
@@ -453,18 +453,18 @@
 		(comp
 			(ref "C7")
 			(value "10u")
-			(footprint "Capacitor_SMD:C_1206_3216Metric")
-			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178540106887168")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424")
 			(description "Unpolarized capacitor")
 			(fields
 				(field
-					(name "LCSC") "C9807")
+					(name "LCSC") "C15850")
 				(field
-					(name "MPN") "CL31A106KAHNNNE")
+					(name "MPN") "CL21A106KAYNNNE")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
-					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178540106887168")
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424")
 				(field
 					(name "Description") "Unpolarized capacitor")
 			)
@@ -475,11 +475,11 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C9807")
+				(value "C15850")
 			)
 			(property
 				(name "MPN")
-				(value "CL31A106KAHNNNE")
+				(value "CL21A106KAYNNNE")
 			)
 			(property
 				(name "Sheetname")
@@ -964,6 +964,72 @@
 				(tstamps "/")
 			)
 			(tstamps "4ceaeedf-4f9f-4462-be71-c637a4562c19")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "1u")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706862004473856")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC") "C28323")
+				(field
+					(name "MPN") "CL21B105KBFNNNE")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706862004473856")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C28323")
+			)
+			(property
+				(name "MPN")
+				(value "CL21B105KBFNNNE")
+			)
+			(property
+				(name "Sheetname")
+				(value "STM32-Based_Programmable_Waveform_Generator")
+			)
+			(property
+				(name "Sheetfile")
+				(value "STM32-Based_Programmable_Waveform_Generator.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d2769b1d-e421-40d4-a5b1-0ba165b7a371")
 			(units
 				(unit
 					(name "A")
@@ -5632,6 +5698,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "C8")
 				(pin "1")
 				(pintype "passive")
@@ -5853,6 +5924,11 @@
 			)
 			(node
 				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
 				(pin "2")
 				(pintype "passive")
 			)

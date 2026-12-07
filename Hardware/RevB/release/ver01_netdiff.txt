@@ -1,4 +1,3 @@
-Found 0 violations
 == Pin/net changes (ref.pin: old -> new)
   C12.1: - -> ['+3.3V']
   C12.2: - -> ['GND']
@@ -6,6 +5,8 @@ Found 0 violations
   C13.2: - -> ['GND']
   C14.1: - -> ['/U5B_INV']
   C14.2: - -> ['/U5B_OUT']
+  C15.1: - -> ['+5V']
+  C15.2: - -> ['GND']
   C2.1: ['Net-(J3-Pin_2)'] -> ['/OUT']
   D2.2: ['Net-(D3-A)'] -> ['Net-(D2-A)']
   D3.2: ['Net-(D2-A)'] -> ['Net-(D3-A)']
@@ -68,12 +69,13 @@ Found 0 violations
   + C12: 100n Capacitor_SMD:C_0402_1005Metric LCSC=C1525
   + C13: 100n Capacitor_SMD:C_0402_1005Metric LCSC=C1525
   + C14: 10p Capacitor_SMD:C_0805_2012Metric LCSC=C157608
+  + C15: 1u Capacitor_SMD:C_0805_2012Metric LCSC=C28323
   ~ C2: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178540106887168'; LCSC: None->'C9807'; MPN: None->'CL31A106KAHNNNE'
   ~ C3: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770988565012455424'; LCSC: None->'C1740'; MPN: None->'0805B334K500NT'; Value: '100n'->'330n'
   ~ C4: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706770736144384'; LCSC: None->'C1710'; MPN: None->'CL21B103KBANNNC'; Value: '100n'->'10n'
   ~ C5: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8785639247583477760'; LCSC: None->'C49678'; MPN: None->'CC0805KRX7R9BB104'
   ~ C6: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424'; LCSC: None->'C15850'; MPN: None->'CL21A106KAYNNNE'
-  ~ C7: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178540106887168'; Footprint: 'Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A'->'Capacitor_SMD:C_1206_3216Metric'; LCSC: None->'C9807'; MPN: None->'CL31A106KAHNNNE'
+  ~ C7: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424'; Footprint: 'Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A'->'Capacitor_SMD:C_0805_2012Metric'; LCSC: None->'C15850'; MPN: None->'CL21A106KAYNNNE'
   ~ C8: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579713910142275584'; LCSC: None->'C7187'; MPN: None->'TAJA475K016RNJ'; Value: '10u'->'4.7u'
   ~ C9: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770988565012455424'; LCSC: None->'C1740'; MPN: None->'0805B334K500NT'; Value: '100n'->'330n'
   ~ D1: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192'; LCSC: None->'C84256'; MPN: None->'NCD0805R1'

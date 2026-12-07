@@ -3,7 +3,8 @@
 grouped by LCSC + footprint, plus a verification table against the local JLCPCB catalog snapshot."""
 import csv, json, sqlite3, sys, collections
 raw, out_bom, out_rep = sys.argv[1:4]
-DB = "/Users/jamescollier/Library/Application Support/kicad-mcp/jlcpcb_parts.db"
+import os
+DB = os.environ.get("JLCPCB_DB", os.path.expanduser("~/Library/Application Support/kicad-mcp/jlcpcb_parts.db"))  # local JLCPCB catalog snapshot (SQLite)
 rows = list(csv.DictReader(open(raw)))
 grp = collections.OrderedDict()
 for r in rows:

@@ -60,7 +60,7 @@ Status: **Done**, **Partial** (done, but a plan target was not fully met), or **
 | DOC-01 | Done | README.md | Specs, "Rev B: to be measured", protection wording, programming via FW-00; links checked. |
 | DOC-02 | Done | CHANGELOG, pcb, Gerbers | PCB title block A → B (it had been missed); Gerbers re-exported (only revision and timestamps differ); DRC 0/0/0. |
 | DOC-03 | Done | README.md | Rev B file table, JLCPCB steps, VER-06 checklist, U1 pre-order, THT parts. |
-| VER-01 | Done | `release/` | ERC 0; DRC 0/0/0/0; Appendix F 61 explained / 0 unexplained / 0 missing. |
+| VER-01 | Done | `release/` | ERC 0; DRC 0/0/0/0; Appendix F 61 explained / 0 unexplained / 0 missing; refreshed after HW-24: **63 / 0 / 0** (C15 registered as a user-requested addition). |
 | VER-02 | Done | RevB BOM | 37 lines / 58 placements (after HW-24), all LCSC numbers verified against MPN and package (`release/ver02_bom_check.md`). |
 | VER-03 | Done | RevB CPL | 58 rows (after HW-24), Rev A convention (Y negated), every designator once (`release/ver03_cpl_oriented.txt`). |
 | VER-04 | Done | Gerbers, zip | Closed 62.00 × 48.00 outline; NPTH 6. Re-exported under DOC-02 (revision B) after the pre-order check and after HW-24: **PTH 138 = 106 vias + 32 pads**. Regenerated with `tools/release_outputs.sh`. |
