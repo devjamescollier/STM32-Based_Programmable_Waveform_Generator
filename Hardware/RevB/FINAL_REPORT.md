@@ -133,7 +133,7 @@ Excluded: U1 (not in the snapshot) and JLCPCB setup and Extended-part fees (abou
 - **D7 leakage** (400 µA max at 5 V, unspecified at ≤ 1.55 V) may add offset or distortion. Check at bring-up.
 - **+3.3V ceramic is near the LDL1117's characterised 22 µF limit** (20.3 µF nominal): don't add capacitance to +3.3V.
 - **+3.3V feed to C5/U1** now crosses a 4.3 mm B.Cu hop (HW-24), so the GND plane is cut there; stitching vias are nearby.
-- **Supply:** U1 not in JLCPCB stock at snapshot time; RV1 stock 91. Recheck live.
+- **Supply (live 2026-12-07):** RV1 C7262626 only **19** at LCSC/JLCPCB, accepted as a documented risk with a hand-solder fallback (see §10). U1 is now in JLCPCB stock (908).
 - **No fiducials**; J2 and RV1 have no 3D bodies (render only).
 - **Unit metadata:** the library update removed KiCad's per-footprint `(units …)` data. It doesn't affect fabrication; one F8 ("Update unit metadata") restores it (optional).
 - Nothing was skipped at a gate.
@@ -187,7 +187,72 @@ You asked for silkscreen designators wherever they fit. Every F.Fab designator w
 
 ## 8. Human actions still open
 
-1. VER-06: JLCPCB preview checklist (§6).
-2. VER-07: option bytes on the first board.
-3. VER-08 / HW-10: bring-up per Appendix G, including D7 leakage and ISR timing.
-4. Recheck live stock (unit metadata already restored by F8).
+1. Pre-order U1 only if the JLCPCB BOM page shows it short (assembly quantity + 2 spares).
+2. Upload the three files (`Manufacturing/JLCPCB/UPLOAD_CHECKLIST.md`; check the SHA-256 values).
+3. Check that every BOM line is matched with stock; RV1 short → "do not place" + hand-solder.
+4. VER-06 preview checks (cheat sheet in the checklist).
+5. Save to cart; send a screenshot of the preview to your reviewer.
+6. Pay.
+7. After assembly: VER-07 option bytes, then VER-08 bring-up (firmware image in `Hardware/RevB/release/firmware/`).
+
+## 10. Final pre-order pass (2026-12-07): GO
+
+| Step | Result |
+|---|---|
+| 0 State | pass: KiCad closed; rev-b clean; local = origin = PR head. KiCad's quit-time schematic rewrite committed as HW-24a (formatting only, verified identical) |
+| 1 Design checks | pass: ERC 0/0 (project files); DRC 0 errors / 0 warnings / 0 unconnected / 0 parity (9 J1 exclusions); Appendix F + HW-24: 63 explained / 0 unexplained |
+| 2 Release = board | pass: BOM, CPL and position file byte-identical; Gerbers, drill and zip identical except dates; all layers; 62.00 × 48.00 mm; PTH 138 (106 + 32); NPTH 6 |
+| 3 Rev A trap | done: Rev A JLCPCB files moved to `Manufacturing/JLCPCB/RevA_archive/` |
+| 4 BOM / CPL | pass: 37 / 58; both directions match; all Top; no H/TP; MPNs match; unchanged since 896a49a |
+| 5 Live stock | pass with **accepted risk: RV1 = 19** (< 50 floor for through-hole parts); hand-solder fallback documented |
+| 6 Firmware | pass: clean build, 0 app warnings, FLASH 20 784 B / RAM 2 488 B, ISR check pass; image + SHA-256 in `release/firmware/` |
+| 7 Order sheet | done: `UPLOAD_CHECKLIST.md` |
+| 8 Tag | `rev-b-order1` on the final commit |
+
+Upload-file SHA-256: Gerbers zip `1545e1dc…c1f4d9`, BOM `8763ff69…51c91eb6f`, CPL `49445cf2…ffedc5e`; firmware hex `a7ea0bf3…72ac6a` (full values in the checklist, `release/firmware/SHA256SUMS` and the tag message).
+
+### Live stock (all 37 lines)
+LCSC public product data 2026-12-07 05:09:03Z → 2026-12-07 05:09:31Z; JLCPCB public parts search, same date 05:09:49Z → 05:10:55Z (C17513 retried 05:10:55Z). No login.
+Flag rule: stock < 5 boards × qty × 1.2, or < 50 for ICs / through-hole parts.
+
+| # | LCSC | Part | Designators | Qty/board | LCSC stock | JLCPCB stock | JLCPCB library | Flag |
+|---|---|---|---|---|---|---|---|---|
+| 1 | C77063 | GRM2165C1H472JA01D | C1 | 1 | 14960 | 21173 | Extended |  |
+| 2 | C9807 | CL31A106KAHNNNE | C2 | 1 | 2362110 | 2668532 | Extended |  |
+| 3 | C1740 | 0805B334K500NT | C3, C9 | 2 | 3150 | 102038 | Extended |  |
+| 4 | C1710 | CL21B103KBANNNC | C4 | 1 | 793700 | 2815587 | Basic |  |
+| 5 | C49678 | CC0805KRX7R9BB104 | C5, C10, C11 | 3 | 3376720 | 17210081 | Basic |  |
+| 6 | C15850 | CL21A106KAYNNNE | C6, C7 | 2 | 1760880 | 9097814 | Basic |  |
+| 7 | C7187 | TAJA475K016RNJ | C8 | 1 | 104335 | 109601 | Extended |  |
+| 8 | C1525 | CL05B104KO5NNNC | C12, C13 | 2 | 12739000 | 43035408 | Basic |  |
+| 9 | C157608 | 0805CG100J500NT | C14 | 1 | 74200 | 110491 | Extended |  |
+| 10 | C28323 | CL21B105KBFNNNE | C15 | 1 | 123640 | 3841609 | Basic |  |
+| 11 | C84256 | NCD0805R1 | D1, D2, D3, D4, D5 | 5 | 1651500 | 2943298 | Basic |  |
+| 12 | C123790 | SMF6.0A | D6 | 1 | 64760 | 64773 | Extended |  |
+| 13 | C364279 | SMF5.0CA | D7 | 1 | 217960 | 219713 | Extended |  |
+| 14 | C99561 | 1206L025YR | F1 | 1 | 17240 | 17242 | Extended |  |
+| 15 | C492413 | PZ254R-11-05P | J1 | 1 | 38030 | 39942 | Extended |  |
+| 16 | C165948 | TYPE-C-31-M-12 | J2 | 1 | 332265 | 354541 | Extended |  |
+| 17 | C158012 | B2B-XH-A(LF)(SN) | J3 | 1 | 356220 | 356223 | Extended |  |
+| 18 | C67272 | IRLML0030TRPBF | Q3, Q4 | 2 | 59800 | 59804 | Extended |  |
+| 19 | C28636 | 0805W8F5600T5E | R1 | 1 | 232700 | 481156 | Basic |  |
+| 20 | C17730 | 0805W8F5901T5E | R2 | 1 | 24800 | 24897 | Extended |  |
+| 21 | C17772 | 0805W8F6801T5E | R3 | 1 | 140700 | 404879 | Basic |  |
+| 22 | C17673 | 0805W8F4701T5E | R4 | 1 | 2382500 | 6012017 | Basic |  |
+| 23 | C17530 | 0805W8F2701T5E | R5, R11, R20 | 3 | 1309800 | 1528517 | Basic |  |
+| 24 | C17513 | 0805W8F1001T5E | R6, R10, R12, R13, R14 | 5 | 28479100 | 35273676 | Basic |  |
+| 25 | C17810 | 0805W8F7871T5E | R7 | 1 | 7300 | 7304 | Extended |  |
+| 26 | C4382 | 0805W8F5601T5E | R8 | 1 | 128900 | 307717 | Basic |  |
+| 27 | C17514 | 0805W8F1004T5E | R9 | 1 | 617500 | 1715600 | Basic |  |
+| 28 | C17720 | 0805W8F499JT5E | R15 | 1 | 339900 | 444241 | Basic |  |
+| 29 | C149504 | 0805W8F1003T5E | R16, R17 | 2 | 1130500 | 3023133 | Basic |  |
+| 30 | C17630 | 0805W8F3300T5E | R18, R19 | 2 | 257700 | 1121019 | Basic |  |
+| 31 | C27834 | 0805W8F5101T5E | R21, R22 | 2 | 1571300 | 3150604 | Basic |  |
+| 32 | C7262626 | PTV09A-4025F-B103 | RV1 | 1 | 19 | 19 | Extended | < 50 (IC/THT) |
+| 33 | C93157 | B3F-1000 | SW1, SW2, SW3 | 3 | 6575 | 6576 | Extended |  |
+| 34 | C5456169 | STM32C031K6T6 | U1 | 1 | 863 | 908 | Extended |  |
+| 35 | C623655 | MCP4901T-E/SN | U2 | 1 | 1068 | 1068 | Extended |  |
+| 36 | C435835 | LDL1117S33R | U4 | 1 | 3543 | 3473 | Extended |  |
+| 37 | C27204 | TLV2372IDR | U5 | 1 | 27900 | 27902 | Extended |  |
+
+**RV1 (C7262626) at 19 < 50: accepted by the user as a documented risk** (ordering right after this pass; parts are reserved at payment; 5 boards need ≈ 6). Fallback: if the JLCPCB BOM page can't cover the assembly quantity, mark RV1 "do not place" and hand-solder a PTV09A-4025F-B103 from RS, Farnell/element14 or Digi-Key.
