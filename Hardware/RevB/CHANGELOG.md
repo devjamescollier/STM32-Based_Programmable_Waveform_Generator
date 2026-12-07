@@ -612,3 +612,8 @@ Tools: `tools/gnd_path.py` (rasterised 0.05 mm shortest GND copper path on one l
   - 123 placed symbols, same UUIDs, 0 with any change in library, position, reference or properties;
   - wires 187, junctions 31, labels 7, no-connects 20, text 15 unchanged.
 - Committed so the stored file matches what KiCad writes, which should stop the recurring rewrite.
+
+## Final pre-order pass (2026-12-07)
+- Steps 0–4 pass: ERC 0/0; DRC 0 errors, 0 warnings, 0 unconnected, 0 parity (9 J1 exclusions); Appendix F 63/0/0; release files equal the board (BOM/CPL byte-identical); 37 lines / 58 placements; MPNs match. Rev A JLCPCB files archived (`c6b91e1`).
+- Step 5 live stock (`release/stock_preorder.md`, LCSC + JLCPCB public data, no login): every line OK except **RV1 C7262626 = 19** (LCSC and JLCPCB), under the 50 floor for through-hole parts. **Accepted by the user as a documented risk**: ordering immediately, parts reserved at payment, 5 boards need ≈ 6. Fallback in `UPLOAD_CHECKLIST.md`: if the BOM page can't cover the assembly quantity, mark RV1 "do not place" and hand-solder a PTV09A-4025F-B103 from RS, Farnell/element14 or Digi-Key.
+- U1 C5456169 is now in JLCPCB's own stock (908; LCSC 863), so pre-order U1 only if the BOM page shows it short.
