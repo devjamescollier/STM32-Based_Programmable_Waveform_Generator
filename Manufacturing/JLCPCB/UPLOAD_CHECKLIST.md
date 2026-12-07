@@ -1,43 +1,52 @@
-# Rev B: JLCPCB upload checklist
+# Rev B: JLCPCB order sheet
 
-Board: STM32-Based Programmable Waveform Generator, **Rev B** (branch `rev-b`). Files are in this folder.
-**Save to cart. Don't pay until every preview check below passes.**
+Board: STM32-Based Programmable Waveform Generator, **Rev B** (branch `rev-b`, tag `rev-b-order1`). Upload only the three files below from this folder.
+**Save to cart. Don't pay until the preview checks out (§3) and every BOM line is matched with stock.**
 
-## 0. Before you start: check live stock (catalog snapshot was 2026-10-27)
+## Upload files (verify before uploading: `shasum -a 256 <file>`)
 
-| Check | Part | LCSC |
+| Step | File | SHA-256 |
 |---|---|---|
-| **Pre-order if not in assembly stock** | U1 STM32C031K6T6 | C5456169 (wasn't in the snapshot) |
-| Low stock (91) | RV1 Bourns PTV09A-4025F-B103 | C7262626 |
-| Low stock | U2 MCP4901 (1 090), F1 polyfuse (6 230), SW1–SW3 B3F-1000 (7 121), R7 7.87 kΩ (10 024) | C623655, C99561, C93157, C17810 |
-| Other Extended lines | C1, C2, C8, C14, D6, D7, J1, J2, J3, Q3/Q4, R2, U4, U5 | see `Hardware/RevB/release/ver02_bom_check.md` |
+| §1 PCB | `Waveform_Generator_RevB_Gerbers.zip` | `1545e1dcaa5934772a8e4b92d2e0e0f5b0704d19d680b581e9d9f992e8c1f4d9` |
+| §2 Assembly: BOM | `Waveform_Generator_RevB_JLCPCB_BOM.csv` | `8763ff69e7210ee10445c4082fd894d07b9f914a091f050f9788d6a51c91eb6f` |
+| §2 Assembly: CPL | `Waveform_Generator_RevB_JLCPCB_CPL.csv` | `49445cf22a4501a9f79e3fd712c29eb3fe618163ed500938759864ed5ffedc5e` |
 
-**U1 pre-order** (a separate parts purchase, your decision): jlcpcb.com → Parts Manager (or "Order Parts") → search **C5456169** → order (number of boards + a few spare) → wait until it shows in **My Parts** / your private library. JLCPCB then uses it for C5456169 in the BOM step. The exact menu names may differ on the live site.
+Rev A files are in `RevA_archive/`: **do not upload them.**
+
+## 0. Stock (live check 2026-12-07 05:09 UTC; full table: `Hardware/RevB/release/stock_preorder.md`)
+
+| Part | LCSC | LCSC / JLCPCB stock | Action |
+|---|---|---|---|
+| RV1 PTV09A-4025F-B103 | C7262626 | **19 / 19** | **Accepted risk.** Parts are reserved at payment, so order promptly. **Fallback:** if the BOM page can't cover your assembly quantity, mark RV1 **"do not place"** and hand-solder a PTV09A-4025F-B103 bought from RS (181-4488), Farnell/element14 (2519597) or Digi-Key. |
+| U1 STM32C031K6T6 | C5456169 | 863 / **908** | Now in JLCPCB's own stock. **Pre-order only if the BOM page shows it short**: Parts Manager / "Order Parts" → C5456169 → quantity = **assembly quantity + 2 spares** → wait until it shows in your private library (menu names may differ). |
+| All other 35 lines | | ≥ 1 068 each | none |
 
 ## 1. PCB order (Order now → Add Gerber file)
 
-1. Upload **`Waveform_Generator_RevB_Gerbers.zip`**. JLCPCB should detect **2 layers, 62 × 48 mm**. If it doesn't, stop.
+1. Upload **`Waveform_Generator_RevB_Gerbers.zip`**. JLCPCB must detect **2 layers, 62 × 48 mm**; if it doesn't, stop.
 2. Settings:
 
-| Setting | Value | Source |
-|---|---|---|
-| Layers | 2 | board / plan |
-| Dimensions | 62 × 48 mm | board outline |
-| Thickness | 1.6 mm | board stack-up / plan |
-| Material | FR-4 | board stack-up |
-| Outer copper | 1 oz (35 µm) | board stack-up |
-| Min track / spacing, vias | 0.2 / 0.2 mm, 0.3 drill / 0.6 pad | design rules (within standard capability) |
-| Surface finish | HASL (lead-free) or ENIG | **my choice** |
-| Solder mask / silk colour | green / white | **my choice** |
-| Quantity | ___ | **my choice** |
-| Remove order number | — | **my choice** |
+| Setting | Value |
+|---|---|
+| Layers / material | 2 / FR-4 |
+| Thickness | 1.6 mm |
+| Outer copper | 1 oz |
+| Surface finish | **HASL lead-free** |
+| Solder mask / silkscreen | **green** / white |
+| PCB quantity | **5** |
+| Tooling holes, panel rails, order-number marking | JLCPCB defaults, unless the site asks |
+
+(Design minimums 0.2 / 0.2 mm track/space and 0.3 / 0.6 mm via are within JLCPCB's standard 2-layer process.)
 
 ## 2. Assembly (PCB Assembly toggle)
 
-3. **PCB Assembly: on → Assemble top side** (all 58 parts are on the top) → Confirm. Assembly type (Economic/Standard) and quantity: **my choice**.
-4. Upload **`Waveform_Generator_RevB_JLCPCB_BOM.csv`** (BOM) and **`Waveform_Generator_RevB_JLCPCB_CPL.csv`** (CPL) → Process BOM & CPL.
-   - Expect **37 lines, 58 parts**, every line matched; parts ≈ USD 5.85 per board before fees. TP1–TP4 and H1–H4 aren't in the files.
-   - Through-hole parts (J1, J3, SW1–SW3, RV1): keep JLCPCB THT assembly or deselect them to hand-solder (**my choice**). J2 is SMT with through-hole shell legs.
+3. **PCB Assembly: on.** Assembly side **top only** (all 58 parts are on the top). Assembly quantity: **my choice: 2 or 5**.
+   - **PCBA type: try Economic first.** If Economic refuses the through-hole parts (RV1, SW1–SW3, J1, J3), switch to **Standard**.
+   - **"Confirm Parts Placement" = Yes** if offered.
+4. Upload **`Waveform_Generator_RevB_JLCPCB_BOM.csv`** and **`Waveform_Generator_RevB_JLCPCB_CPL.csv`** → Process BOM & CPL.
+   - Expect **37 lines, 58 parts**, every line matched and **in stock for your assembly quantity**. Parts ≈ USD 5.85 per board before fees. TP1–TP4 and H1–H4 aren't in the files.
+   - If any line is short, apply §0: RV1 → "do not place" + hand-solder; U1 → pre-order. Anything else short: stop; don't substitute without a review.
+   - J2 is SMT with through-hole shell legs.
 
 ## 3. Placement preview (VER-06): every row must pass
 
@@ -63,5 +72,7 @@ Directions are as seen in the preview with the board's top edge (the J1 SWD head
 
 ## 4. Finish
 
-- All rows pass? → **Save to cart. Don't pay** until you have also re-checked stock (§0) and the totals.
-- After the boards arrive: VER-07 (read the option bytes, check NRST_MODE) and VER-08 (bring-up, plan Appendix G).
+1. All §3 rows pass and every BOM line is matched with stock → **save to cart. Don't pay yet.**
+2. Send a screenshot of the placement preview to your reviewer.
+3. Pay.
+4. After the boards arrive: **VER-07** (read the option bytes, check NRST_MODE; then flash `Hardware/RevB/release/firmware/waveform_generator.hex`, SHA-256 in `SHA256SUMS`) and **VER-08** (bring-up, plan Appendix G).
