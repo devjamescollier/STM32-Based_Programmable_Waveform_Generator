@@ -78,26 +78,6 @@
       ],
       "drc_exclusions": [
         [
-          "lib_footprint_mismatch|140500000|118600000|058e094a-c769-45f2-85cf-5173adbf290f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|143800000|102237500|545695a8-da92-4d58-8ce8-521c07a9a66c|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|159350000|120275000|4dd9d780-62c3-40b4-b741-99be2fcb0fc2|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "silk_edge_clearance|134240000|127050000|e7e07aa2-3d51-43be-9960-4ff4ff0775a0|241bc96c-a634-4e55-95f9-123c80805ed4",
-          ""
-        ],
-        [
-          "silk_edge_clearance|141960000|127050000|e7e07aa2-3d51-43be-9960-4ff4ff0775a0|52dc0261-2c32-4d4d-9df1-abd5d24c11eb",
-          ""
-        ],
-        [
           "silk_edge_clearance|171470000|79050000|aae98596-56b0-41a5-a7ad-d4189d4520e1|41389472-fb67-4f8e-8051-f5c33538fe30",
           ""
         ],
@@ -318,7 +298,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "A"
+      "sch_revision": "B"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -775,7 +755,7 @@
   "sheets": [
     [
       "e4c4a3c5-d3cc-42f6-911d-bc313c930906",
-      "Signal_Generator_PCB"
+      "STM32-Based_Programmable_Waveform_Generator"
     ]
   ],
   "text_variables": {},

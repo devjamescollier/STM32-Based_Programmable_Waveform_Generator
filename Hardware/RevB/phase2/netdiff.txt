@@ -1,0 +1,121 @@
+Found 0 violations
+== Pin/net changes (ref.pin: old -> new)
+  C12.1: - -> ['+3.3V']
+  C12.2: - -> ['GND']
+  C13.1: - -> ['PF2']
+  C13.2: - -> ['GND']
+  C14.1: - -> ['/U5B_INV']
+  C14.2: - -> ['/U5B_OUT']
+  C2.1: ['Net-(J3-Pin_2)'] -> ['/OUT']
+  D2.2: ['Net-(D3-A)'] -> ['Net-(D2-A)']
+  D3.2: ['Net-(D2-A)'] -> ['Net-(D3-A)']
+  D6.1: - -> ['/VBUS']
+  D6.2: - -> ['GND']
+  D7.1: - -> ['GND']
+  D7.2: - -> ['/OUT']
+  F1.2: ['Net-(J2-VBUS)'] -> ['/VBUS']
+  J2.1: ['Net-(J2-VBUS)'] -> -
+  J2.2: ['unconnected-(J2-D--Pad2)'] -> -
+  J2.3: ['unconnected-(J2-D+-Pad3)'] -> -
+  J2.4: ['unconnected-(J2-ID-Pad4)'] -> -
+  J2.5: ['GND'] -> -
+  J2.A1: - -> ['GND']
+  J2.A12: - -> ['GND']
+  J2.A4: - -> ['/VBUS']
+  J2.A5: - -> ['Net-(J2-CC1)']
+  J2.A6: - -> ['unconnected-(J2-D+-PadA6)']
+  J2.A7: - -> ['unconnected-(J2-D--PadA7)']
+  J2.A8: - -> ['unconnected-(J2-SBU1-PadA8)']
+  J2.A9: - -> ['/VBUS']
+  J2.B1: - -> ['GND']
+  J2.B12: - -> ['GND']
+  J2.B4: - -> ['/VBUS']
+  J2.B5: - -> ['Net-(J2-CC2)']
+  J2.B6: - -> ['unconnected-(J2-D+-PadB6)']
+  J2.B7: - -> ['unconnected-(J2-D--PadB7)']
+  J2.B8: - -> ['unconnected-(J2-SBU2-PadB8)']
+  J2.B9: - -> ['/VBUS']
+  J3.2: ['Net-(J3-Pin_2)'] -> ['/OUT']
+  R13.2: ['Net-(D3-A)'] -> ['Net-(D2-A)']
+  R14.2: ['Net-(D2-A)'] -> ['Net-(D3-A)']
+  R15.2: ['Net-(R15-Pad2)'] -> ['/U5B_OUT']
+  R16.1: - -> ['PB5']
+  R16.2: - -> ['GND']
+  R17.1: - -> ['PB9']
+  R17.2: - -> ['+3.3V']
+  R18.1: - -> ['PA9']
+  R18.2: - -> ['/SW1_RAW']
+  R19.1: - -> ['PA8']
+  R19.2: - -> ['/SW3_RAW']
+  R20.1: - -> ['PF2']
+  R20.2: - -> ['+3.3V']
+  R21.1: - -> ['Net-(J2-CC1)']
+  R21.2: - -> ['GND']
+  R22.1: - -> ['Net-(J2-CC2)']
+  R22.2: - -> ['GND']
+  R7.1: ['Net-(U5B--)'] -> ['/U5B_INV']
+  R7.2: ['Net-(R15-Pad2)'] -> ['/U5B_OUT']
+  R8.2: ['Net-(U5B--)'] -> ['/U5B_INV']
+  R9.1: ['Net-(J3-Pin_2)'] -> ['/OUT']
+  SW1.2: ['PA9'] -> ['/SW1_RAW']
+  SW3.2: ['PA8'] -> ['/SW3_RAW']
+  U5.6: ['Net-(U5B--)'] -> ['/U5B_INV']
+  U5.7: ['Net-(R15-Pad2)'] -> ['/U5B_OUT']
+== Component changes
+  ~ C1: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588907468591783936'; LCSC: None->'C77063'; MPN: None->'GRM2165C1H472JA01D'; Value: '2.2n'->'4.7n'
+  ~ C10: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8785639247583477760'; LCSC: None->'C49678'; MPN: None->'CC0805KRX7R9BB104'
+  ~ C11: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8785639247583477760'; LCSC: None->'C49678'; MPN: None->'CC0805KRX7R9BB104'; Value: '100nF'->'100n'
+  + C12: 100n Capacitor_SMD:C_0402_1005Metric LCSC=C1525
+  + C13: 100n Capacitor_SMD:C_0402_1005Metric LCSC=C1525
+  + C14: 10p Capacitor_SMD:C_0805_2012Metric LCSC=C157608
+  ~ C2: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178540106887168'; LCSC: None->'C9807'; MPN: None->'CL31A106KAHNNNE'
+  ~ C3: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770988565012455424'; LCSC: None->'C1740'; MPN: None->'0805B334K500NT'; Value: '100n'->'330n'
+  ~ C4: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706770736144384'; LCSC: None->'C1710'; MPN: None->'CL21B103KBANNNC'; Value: '100n'->'10n'
+  ~ C5: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8785639247583477760'; LCSC: None->'C49678'; MPN: None->'CC0805KRX7R9BB104'
+  ~ C6: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424'; LCSC: None->'C15850'; MPN: None->'CL21A106KAYNNNE'
+  ~ C7: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178540106887168'; Footprint: 'Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A'->'Capacitor_SMD:C_1206_3216Metric'; LCSC: None->'C9807'; MPN: None->'CL31A106KAHNNNE'
+  ~ C8: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579713910142275584'; LCSC: None->'C7187'; MPN: None->'TAJA475K016RNJ'; Value: '10u'->'4.7u'
+  ~ C9: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770988565012455424'; LCSC: None->'C1740'; MPN: None->'0805B334K500NT'; Value: '100n'->'330n'
+  ~ D1: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192'; LCSC: None->'C84256'; MPN: None->'NCD0805R1'
+  ~ D2: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192'; LCSC: None->'C84256'; MPN: None->'NCD0805R1'
+  ~ D3: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192'; LCSC: None->'C84256'; MPN: None->'NCD0805R1'
+  ~ D4: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192'; LCSC: None->'C84256'; MPN: None->'NCD0805R1'
+  ~ D5: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192'; LCSC: None->'C84256'; MPN: None->'NCD0805R1'
+  + D6: SMF6.0A Diode_SMD:D_SOD-123F LCSC=C123790
+  + D7: SMF5.0CA Diode_SMD:D_SOD-123F LCSC=C364279
+  ~ F1: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588905384618692608'; LCSC: None->'C99561'; MPN: None->'1206L025YR'
+  ~ J1: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770706766814289920'; LCSC: None->'C492413'; MPN: None->'PZ254R-11-05P'
+  ~ J2: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8550723676069908480'; Description: 'USB Micro Type B connector'->'USB 2.0-only 16P Type-C Receptacle connector'; Footprint: 'Connector_USB:USB_Micro-B_Amphenol_10104110_Horizontal'->'Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12'; LCSC: None->'C165948'; MPN: None->'TYPE-C-31-M-12'; Manufacturer: None->'Korean Hroparts Elec'; Value: 'USB_B_Micro'->'TYPE-C-31-M-12'
+  ~ J3: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588890092073467904'; LCSC: None->'C158012'; MPN: None->'B2B-XH-A(LF)(SN)'
+  ~ Q3: LCSC: None->'C67272'; MPN: None->'IRLML0030TRPBF'
+  ~ Q4: LCSC: None->'C67272'; MPN: None->'IRLML0030TRPBF'
+  ~ R1: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706707788304384'; LCSC: None->'C28636'; MPN: None->'0805W8F5600T5E'
+  ~ R10: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352'; LCSC: None->'C17513'; MPN: None->'0805W8F1001T5E'; Value: '220'->'1k'
+  ~ R11: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706514447122432'; LCSC: None->'C17530'; MPN: None->'0805W8F2701T5E'; Value: '10k'->'2.7k'
+  ~ R12: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352'; LCSC: None->'C17513'; MPN: None->'0805W8F1001T5E'; Value: '220'->'1k'
+  ~ R13: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352'; LCSC: None->'C17513'; MPN: None->'0805W8F1001T5E'; Value: '220'->'1k'
+  ~ R14: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352'; LCSC: None->'C17513'; MPN: None->'0805W8F1001T5E'; Value: '220'->'1k'
+  ~ R15: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706609121497088'; LCSC: None->'C17720'; MPN: None->'0805W8F499JT5E'
+  + R16: 100k Resistor_SMD:R_0805_2012Metric LCSC=C149504
+  + R17: 100k Resistor_SMD:R_0805_2012Metric LCSC=C149504
+  + R18: 330 Resistor_SMD:R_0805_2012Metric LCSC=C17630
+  + R19: 330 Resistor_SMD:R_0805_2012Metric LCSC=C17630
+  ~ R2: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177721966084096'; LCSC: None->'C17730'; MPN: None->'0805W8F5901T5E'; Value: '4k7'->'5.9k'
+  + R20: 2.7k Resistor_SMD:R_0805_2012Metric LCSC=C17530
+  + R21: 5.1k Resistor_SMD:R_0805_2012Metric LCSC=C27834
+  + R22: 5.1k Resistor_SMD:R_0805_2012Metric LCSC=C27834
+  ~ R3: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706637797543936'; LCSC: None->'C17772'; MPN: None->'0805W8F6801T5E'
+  ~ R4: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706611944128512'; LCSC: None->'C17673'; MPN: None->'0805W8F4701T5E'
+  ~ R5: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706514447122432'; LCSC: None->'C17530'; MPN: None->'0805W8F2701T5E'; Value: '10k'->'2.7k'
+  ~ R6: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352'; LCSC: None->'C17513'; MPN: None->'0805W8F1001T5E'; Value: '220'->'1k'
+  ~ R7: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177529837465600'; LCSC: None->'C17810'; MPN: None->'0805W8F7871T5E'; Value: '10k'->'7.87k'
+  ~ R8: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706617560436736'; LCSC: None->'C4382'; MPN: None->'0805W8F5601T5E'
+  ~ R9: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706502699421696'; LCSC: None->'C17514'; MPN: None->'0805W8F1004T5E'
+  ~ RV1: Datasheet: None->'https://www.bourns.com/docs/Product-Datasheets/PTV09.pdf'; Footprint: 'Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical'->'Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical'; LCSC: None->'C7262626'; MPN: None->'PTV09A-4025F-B103'; Manufacturer: None->'Bourns'
+  ~ SW1: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8565918004061241344'; LCSC: None->'C93157'; MPN: None->'B3F-1000'
+  ~ SW2: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8565918004061241344'; LCSC: None->'C93157'; MPN: None->'B3F-1000'
+  ~ SW3: Datasheet: None->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8565918004061241344'; LCSC: None->'C93157'; MPN: None->'B3F-1000'
+  ~ U1: LCSC: None->'C5456169'; MPN: None->'STM32C031K6T6'
+  ~ U2: LCSC: None->'C623655'; MPN: None->'MCP4901T-E/SN'
+  ~ U4: Datasheet: 'https://www.ti.com/lit/gpn/lm1117'->'https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893317665075200'; LCSC: None->'C435835'; MPN: None->'LDL1117S33R'; Value: 'LM1117IMP-3.3/NOPB'->'LDL1117S33R'
+  ~ U5: LCSC: None->'C27204'; MPN: None->'TLV2372IDR'
